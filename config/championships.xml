@@ -685,6 +685,7 @@ descr="Greece championship, Part 2.">
 		<t name="Grc13-YeleyStunts"/>
 		<t name="Grc14-SquazeloLakes"/>
 		<t name="Grc15-Bottle"/>
+		<t name="Grc16-JumpCentre"/>
 	</champ>
 
 	<champ name="Finland and Spring" ver="1" difficulty="1" type="6"
@@ -778,6 +779,7 @@ descr="Toxic championship.">
 		<t name="Tox3-ToxicSludge"/>
 		<t name="Apo1-TarFields"/>
 		<t name="Apo2-Toxicity"/>
+		<t name="Apo3-PipeBoard"/>
 	</champ>
 	<champ name="Crystals" ver="1" difficulty="3" type="7"
 descr="Crystals championship.">
