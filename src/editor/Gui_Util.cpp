@@ -354,7 +354,7 @@ void CGui::Status(String s, float r,float g,float b)
 
 
 ///  🖼️ Preview Camera mode  - - - - - - - - - - - - - - - - - - - - - - - -
-void App::togPrvCam()
+void App::TogPrvCam()
 {
 	static bool oldV = false, oldI = false;
 	if (edMode == ED_PrvCam)  // leave
@@ -369,7 +369,8 @@ void App::togPrvCam()
 		pSet->bWeather = oldI;
 		if (!pSet->bEmitters)
 			scn->DestroyEmitters(false);
-
+		FldShowAll(1);
+	
 		scn->sc->camPos = mCamera->getPosition();
 		scn->sc->camDir = mCamera->getDirection();
 		mCamera->setPosition( mCamPosOld);
@@ -391,6 +392,7 @@ void App::togPrvCam()
 		if (!pSet->bTrees)  {  bVegetGrsUpd = true;  oldV = true;  }
 		oldI = pSet->bWeather;  pSet->bWeather = true;
 		bRecreateEmitters = true;
+		FldShowAll(0);  // hide invis
 
 		mCamPosOld = mCamera->getPosition();
 		mCamDirOld = mCamera->getDirection();

@@ -681,7 +681,8 @@ void App::BltWorldInit()
 	solver = new btSequentialImpulseConstraintSolver();
 	world = new btDiscreteDynamicsWorld(dispatcher, broadphase, solver, config);
 
-	world->setGravity(btVector3(0.0, 0.0, -9.81)); ///~
+	world->setGravity(btVector3(0.0, 0.0, -scn->sc->gravity)); ///~
+	// world->setGravity(btVector3(0.0, 0.0, -9.81)); ///~ ed
 	world->getSolverInfo().m_restitution = 0.0f;
 	world->getDispatchInfo().m_enableSPU = true;
 	world->setForceUpdateAllAabbs(false);  //+

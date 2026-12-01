@@ -1368,6 +1368,10 @@ common:  sc - "short scenery name" (name color)
 <o o="obstacle_twisted3R" mats="obstacles" />
 <o o="obstacleRing" mats="obstacles" />
 
+<o o="sphere1k" mats="obstacles" />
+<o o="sphere20k" mats="obstacles" />
+<o o="sphere82k" mats="obstacles" />
+
 <mats n="barrel_oil" m="barrel_oil_red|barrel_oil_green" />
 
 <o o="barrel_oil" mats="barrel_oil" />

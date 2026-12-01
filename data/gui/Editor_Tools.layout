@@ -776,7 +776,7 @@
 
 		<Widget type="TextBox" skin="TextBoxS" position="270 180 20 30" name="fldKey7">
 			<Property key="InheritsAlpha" value="false"/>
-			<Property key="TextColour" value="0.8 0.9 0.9"/>
+			<Property key="TextColour" value="0.7 0.8 0.8"/>
 			<Property key="Caption" value="8"/>
 		</Widget>
 		<Widget type="TextBox" skin="TextBoxS" position="270 210 20 30" name="fldKey8">

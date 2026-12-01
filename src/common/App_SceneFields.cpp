@@ -117,9 +117,9 @@ if (f.vis)
 		///  🏢 static  . . . . . . . . . . . . 
 		btCollisionShape* bshp = 0;
 		if (f.shape == FS_Sphere)
-			bshp = new btSphereShape(f.size.x * 0.5f);  //par
+			bshp = new btSphereShape(f.size.x * 0.5f);
 		else
-			bshp = new btBoxShape(btVector3(f.size.x,f.size.z,f.size.y) * 0.5f);  //par
+			bshp = new btBoxShape(btVector3(f.size.x,f.size.z,f.size.y) * 0.5f);
 
 		size_t id = SU_Collect + i;
 		bshp->setUserPointer((void*)id);
@@ -317,6 +317,12 @@ void App::UpdFldNewNode()
 	fldNew.nd->_getFullTransformUpdated();
 }
 
+void App::FldShowAll(bool show)
+{
+	for (const auto& f : scn->sc->fields)
+		if (f.nd)
+			f.nd->setVisible(show || f.vis);
+}
 #endif  // ed
 
 void SField::UpdScale()

@@ -219,7 +219,7 @@ public:
 
 	void CreateBox(BoxCur& box, Ogre::String sMat, Ogre::String sMesh, int x = 0, bool shadow =false);
 
-	void togPrvCam();
+	void TogPrvCam();
 
 	//  pick utils
 	void GetCam(Ogre::Vector3& pos, Ogre::Vector3& dir, Ogre::Ray& ray);
@@ -289,7 +289,7 @@ public:
 	
 	void SetFldNewType(int tnew), UpdFldNewNode();
 	void AddNewFld();
-	void PickFields(), UpdFldPick();
+	void PickFields(), UpdFldPick(), FldShowAll(bool show);
 
 	SField fldNew;
 	void SetFldType(int add), TogFldVis(), SetFldShape(int add);

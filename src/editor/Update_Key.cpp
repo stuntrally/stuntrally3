@@ -33,7 +33,7 @@ void App::keyPressed(const SDL_KeyboardEvent &arg)
 	{
 		switch (skey)
 		{
-			case key(ESCAPE):  case key(F7):  togPrvCam();  break;  // exit
+			case key(ESCAPE):  case key(F7):  TogPrvCam();  break;  // exit
 
 			case key(KP_ENTER):  case key(RETURN):  // save screen
 			{
@@ -425,7 +425,7 @@ void App::keyPressed(const SDL_KeyboardEvent &arg)
 		//  🖼️🎥 prv cam
 		case key(F7):
 			if (ctrl){  if (ror)  ror->ExportTrack();  }
-			else      togPrvCam();  break;
+			else      TogPrvCam();  break;
 
 
 		//  💧 fluids

@@ -559,9 +559,6 @@ void App::LoadScene()  // 3
 		scn->refl.CreateFluids();
 	}
 
-	if (dstTrk)
-		pGame->collision.world->setGravity(btVector3(0.0, 0.0, -scn->sc->gravity));
-
 
 	//  🔝 create arrows
 	bool col = pSet->game.collect_num >= 0;
@@ -621,7 +618,7 @@ void App::LoadCar()
 	if (!dstTrk)  // reset objects if same track
 		pGame->bResetObj = true;
 	
-	
+
 	///  📽️ Init Replay  header, once
 	///----------------------------------
 	ReplayHeader2& rh = replay.header, &gh = ghost.header;
@@ -789,6 +786,9 @@ void App::LoadTrees()
 //  Preload all resources, ensure visible
 void App::LoadView(int c)
 {
+	if (dstTrk)
+		pGame->collision.world->setGravity(btVector3(0.0, 0.0, -scn->sc->gravity));
+
 	Quaternion q;  Vector3 p{0,0,0};  // stat pos-
 	auto* ter = scn->ter;
 	float t = sc->tds[0].fTerWorldSize*0.3;  // *0.5

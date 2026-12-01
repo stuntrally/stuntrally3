@@ -279,7 +279,8 @@ COLLISION_WORLD::COLLISION_WORLD() : pApp(0),
 	broadphase = new bt32BitAxisSweep3(btVector3(-ws,-ws,-ws), btVector3(ws,ws,ws));
 	world = new DynamicsWorld(dispatcher, broadphase, solver, config);
 #endif
-	world->setGravity(btVector3(0.0, 0.0, -9.81)); ///~
+	// world->setGravity(btVector3(0.0, 0.0, 0)); ///~
+	// world->setGravity(btVector3(0.0, 0.0, -pApp->scn->sc->gravity));  ///~  set later too!
 	//world->getSolverInfo().m_numIterations = 36;  //-
 	//world->getSolverInfo().m_splitImpulse = true;
 	//world->getSolverInfo().m_splitImpulsePenetrationThreshold = -0.12f;

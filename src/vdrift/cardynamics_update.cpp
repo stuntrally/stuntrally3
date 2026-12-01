@@ -62,24 +62,36 @@ void CARDYNAMICS::Update()
 void CARDYNAMICS::UpdateFields()
 {
 	auto m = chassis->getMass();
-	for (auto* fld : inFields)
-	switch (fld->type)
+	for (auto* f : inFields)
+	switch (f->type)
 	{
 		case TF_Gravity:
-		{	auto f = m * sc->gravity * fld->factor;
-			chassis->applyCentralForce( btVector3(0,0,f) );
+		{	if (f->shape == FS_Sphere)
+			{	//  const val, to/from center
+				btVector3 fp = btVector3(f->pos.x,-f->pos.z,f->pos.y);
+				const auto& p = GetPosition(); //? GetCenterOfMassPosition()
+				btVector3 vp = btVector3(p[0],p[1],p[2]);
+				btVector3 dir = fp - vp;
+				auto len = dir.length();  dir /= len;
+				auto g = m * f->factor * 6.f;  //par
+				// if (len < f->size.x)
+				chassis->applyCentralForce( g * dir );
+			}else
+			{	auto g = m * sc->gravity * f->factor;
+				chassis->applyCentralForce( btVector3(0,0,g) );
+			}
 		}	break;
 		
 		case TF_Accel:
-		{	auto f = m * fld->factor * 10.f;
+		{	auto a = m * f->factor * 10.f;
 		
-			chassis->applyCentralForce( f * fld->dir );
+			chassis->applyCentralForce( a * f->dir );
 		}	break;
 		
 		case TF_Teleport:
 		{
 			// pCar->SetPosition(fld->pos2, fld->dir2)
-			SetPosition(fld->pos2);  // destination
+			SetPosition(f->pos2);  // destination
 			camFirst = true;  // cam reset
 			
 			// SetOrientation(fld->dir2);  // todo..
@@ -87,12 +99,13 @@ void CARDYNAMICS::UpdateFields()
 		
 		case TF_Damp:
 		{	btVector3 v = chassis->getLinearVelocity();
-			chassis->applyCentralForce(v * -1000.f * fld->factor);
+			chassis->applyCentralForce(v * -1000.f * f->factor);
 		}	break;
 		
 		case TF_All:
 			break;
 	}
+	inFieldsCpy = inFields;
 	inFields.clear();
 }
 
@@ -283,7 +296,15 @@ void CARDYNAMICS::DebugPrint( std::ostream & out, bool p1, bool p2, bool p3, boo
 		if (cnt > 1)
 		{	out << "in fluids: " << inFluids.size() << " wh:";
 			for (w=0; w < numWheels; ++w)  out << " " << inFluidsWh[w].size();
+
+			const static string csFld[TF_All] = {
+				"Grav", "Accel", "Telep", "Damp"};
+			//  fields
+			out << "  fields " << inFieldsCpy.size() << " ";
+			for (const auto& fld : inFieldsCpy)
+				out << " t " << fld->type << " f " << fToStr(fld->factor,1,3) << ",";
 			out << endl;
+
 			out << "wh fl H:";
 			for (w=0; w < numWheels; ++w)  out << " " << fToStr(whH[w],1,3);
 			out << " \n\n";
