@@ -477,7 +477,7 @@ void App::KeyTxtFields()
 
 	const char* strFld[TF_All] = {
 		"Gravity", "Accel", "Teleport", "Damp" };
-	fldTxt[1]->setCaption(TR("#{CarType}  ") +strFld[f.type]);
+	fldTxt[1]->setCaption(TR("#{CarType}  ") +TR(UString("#{Field") +strFld[f.type]+"}" ));
 
 	//  pos, rot, scale
 if (end) {
@@ -492,7 +492,11 @@ if (end) {
 	fldTxt[5]->setCaption( tlp ? "" : TR("#{scale}  ") +fToStr(f.factor,2,4));
 
 	fldTxt[6]->setCaption( !tlp ? "" :
-		TR(iEnd ? "#{FogEnd}" : "#{FogStart}")+ "  Enter");
+		TR(iEnd ? "#{FogEnd}" : "#{FogStart}")+ "   Enter");
+
+	fldTxt[7]->setCaption(TR("#{Brush_Shape}: ") + toStr((int)f.shape));
+	fldTxt[8]->setCaption(TR("#{Hidden}:  ") + TR(!f.vis?"#{Yes}":"#{No}"));
+
 
 	if (isKey(LEFTBRACKET) ||isKey(O)){  f.factor  *= 1.f - 0.04f;  }
 	if (isKey(RIGHTBRACKET)||isKey(P)){  f.factor  *= 1.f + 0.04f;  }

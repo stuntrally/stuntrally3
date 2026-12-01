@@ -292,7 +292,7 @@ public:
 	void PickFields(), UpdFldPick();
 
 	SField fldNew;
-	void SetFldType(int add);
+	void SetFldType(int add), TogFldVis(), SetFldShape(int add);
 
 
 	//  ⚫ Surfaces  ----

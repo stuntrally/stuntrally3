@@ -24,6 +24,7 @@
 #include <BulletCollision/CollisionDispatch/btCollisionObject.h>
 #include <BulletCollision/CollisionShapes/btCollisionShape.h>
 #include <BulletCollision/CollisionShapes/btBoxShape.h>
+#include <BulletCollision/CollisionShapes/btSphereShape.h>
 #include <LinearMath/btSerializer.h>
 
 #include <OgreCommon.h>
@@ -56,8 +57,14 @@ void App::CreateField(int i)
 	}*/
 
 	//  add to ogre 🟢
+#ifndef SR_EDITOR  // ed always shows
+if (f.vis)
+{
+#endif
 	try 
-	{	f.it = mSceneMgr->createItem("cube.mesh");  //-
+	{	f.it = mSceneMgr->createItem(
+			f.shape == FS_Sphere ? "sphere1k.mesh" // "sphere.mesh"
+			: "cube.mesh");  //-
 		f.it->setDatablockOrMaterialName(
 			f.type == TF_Accel ? "checkpoint_lap" :  // cyan
 			f.type == TF_Gravity ? "checkpoint_lastlap" :  // yellow
@@ -78,7 +85,7 @@ void App::CreateField(int i)
 	//  pos, scale  ----
 	f.nd = mSceneMgr->getRootSceneNode(SCENE_DYNAMIC)->createChildSceneNode();
 	f.nd->setPosition(f.pos);
-	f.nd->setScale(f.size);
+	f.UpdScale();
 	f.nd->attachObject(f.it);  f.it->setVisibilityFlags(RV_Objects);  //?
 
 	//  particles
@@ -95,9 +102,11 @@ void App::CreateField(int i)
 
 	f.nd->attachObject(f.ps);
 	f.nd->_getFullTransformUpdated();  //?
-
+#ifndef SR_EDITOR
+}
+#endif
 #ifdef SR_EDITOR  // ed hide
-	bool vis = edMode == ED_Fields && !bMoveCam;
+	// bool vis = edMode == ED_Fields && !bMoveCam;
 	// c.nd->setVisible(vis);  //?
 #endif
 
@@ -107,7 +116,10 @@ void App::CreateField(int i)
 	{
 		///  🏢 static  . . . . . . . . . . . . 
 		btCollisionShape* bshp = 0;
-		bshp = new btBoxShape(btVector3(f.size.x,f.size.z,f.size.y) * 0.5f);  //par
+		if (f.shape == FS_Sphere)
+			bshp = new btSphereShape(f.size.x * 0.5f);  //par
+		else
+			bshp = new btBoxShape(btVector3(f.size.x,f.size.z,f.size.y) * 0.5f);  //par
 
 		size_t id = SU_Collect + i;
 		bshp->setUserPointer((void*)id);
@@ -226,6 +238,33 @@ void App::SetFldType(int add)
 		CreateField(iFldCur);
 }
 
+void App::SetFldShape(int add)
+{
+	auto& fld = scn->sc->fields;
+	bool out = iFldCur < 0 || iFldCur >= fld.size();
+	auto& shp = out ? fldNew.shape : fld[iFldCur].shape;
+
+	int sh = (shp +FS_All +add) % FS_All;  // add
+	if (!out)
+		DestroyField(iFldCur);
+	shp = (FieldShapes)sh;
+	if (!out)
+		CreateField(iFldCur);
+}
+
+void App::TogFldVis()
+{
+	auto& fld = scn->sc->fields;
+	bool out = iFldCur < 0 || iFldCur >= fld.size();
+	bool& vis = out ? fldNew.vis : fld[iFldCur].vis;
+
+	if (!out)
+		DestroyField(iFldCur);
+	vis = !vis;
+	if (!out)
+		CreateField(iFldCur);
+}
+
 
 ///  🆕 add new field
 void App::AddNewFld()
@@ -250,7 +289,10 @@ void App::SetFldNewType(int tnew)
 	if (fldNew.it)	{	mSceneMgr->destroyItem(fldNew.it);  fldNew.it = 0;  }
 	
 	try
-	{	fldNew.it = mSceneMgr->createItem("cube.mesh");
+	{
+		fldNew.it = mSceneMgr->createItem(
+				fldNew.shape == FS_Sphere ? "sphere1k.mesh" // "sphere.mesh"
+				: "cube.mesh");  //-
 		fldNew.nd = mSceneMgr->getRootSceneNode()->createChildSceneNode();
 		fldNew.nd->attachObject(fldNew.it);  fldNew.it->setVisibilityFlags(RV_Vegetation);
 		UpdFldNewNode();
@@ -271,8 +313,17 @@ void App::UpdFldNewNode()
 	
 	Vector3 p = scn->road->posHit;  p.y += fldNew.pos[2];
 	fldNew.nd->setPosition(p);
-	fldNew.nd->setScale(fldNew.size);
+	fldNew.UpdScale();
 	fldNew.nd->_getFullTransformUpdated();
 }
 
 #endif  // ed
+
+void SField::UpdScale()
+{
+	if (!nd)  return;
+	if (shape == FS_Sphere)
+		nd->setScale(size.x * Vector3::UNIT_SCALE);
+	else
+		nd->setScale(size);
+}

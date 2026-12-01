@@ -435,6 +435,10 @@ bool Scene::SaveXml(String file)
 			const SField* f = &fields[i];
 			XMLElement* fe = xml.NewElement("f");
 			fe->SetAttribute("t",	toStrC(f->type));
+			if (f->shape != FS_Box)
+				fe->SetAttribute("shp",	toStrC(f->shape));
+			if (!f->vis)
+				fe->SetAttribute("vis",	f->vis ? 1 : 0);
 
 			fe->SetAttribute("pos",	toStrC(f->pos));
 			fe->SetAttribute("sz",	toStrC(f->size));

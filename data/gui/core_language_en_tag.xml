@@ -1284,7 +1284,7 @@
 	<Tag name="Tile">Tile</Tag>
 
 
-	<!--  Editor Objects  verious  -->
+	<!--  Editor Objects  various  -->
 	<Tag name="CarStart">Car Start</Tag>
 	<Tag name="Fluids">Fluids</Tag>
 
@@ -1296,9 +1296,15 @@
 	<Tag name="ObjRocks">Rocks</Tag>
 	<Tag name="Group">Group</Tag>
 
+	<!--  Editor Fields  -->
 	<Tag name="Fields">Fields</Tag>
 	<Tag name="InputFieldsTelepEnd">Enter - toggle teleport end edit</Tag>
+	<Tag name="FieldGravity">Gravity</Tag>
+	<Tag name="FieldAccel">Acceleration</Tag>
+	<Tag name="FieldTeleport">Teleport</Tag>
+	<Tag name="FieldDamp">Damping</Tag>
 
+	<!--  Editor  not done  -->
 	<Tag name="Sounds">Sounds</Tag>
 	<Tag name="Entities">Entities</Tag>
 

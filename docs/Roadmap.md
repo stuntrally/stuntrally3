@@ -13,7 +13,7 @@ add new tracks to champs, challs
 add collects  
 add fields
 
-track tab: add fields ico, halfpipes%
+fields how to video
 
 ### 3.5
 
@@ -22,8 +22,6 @@ track tab: add fields ico, halfpipes%
 
 ! `auto` road/ter Surface: **Particles**, trail, fix clr, **sounds**, from `presets.xml` not per track  
 new road particles  
-
-rem *tire trails* clr, no uv tex-  
 
 fix *tracks*:  
 MogFoss waterfalls up, Preyth bld up-  

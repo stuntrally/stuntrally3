@@ -248,6 +248,10 @@ enum FieldTypes     //  🎆 Field ⏫⏩
 {
 	TF_Gravity, TF_Accel, TF_Teleport, TF_Damp, TF_All
 };
+enum FieldShapes
+{
+	FS_Box, FS_Sphere, FS_All
+};
 class SField
 {
 public:
@@ -255,8 +259,12 @@ public:
 
 	Ogre::Vector3 pos{0,0,0}, /*dir{0,1,0},*/ size{1,1,1};
 	float factor = 1.f;  // par for grav, accel, damp
+
 	Ogre::Real yaw = 0.f, pitch = 90.f;  // accel dir
 	btVector3 dir;
+
+	bool vis = true;  // 0 invisible
+	FieldShapes shape = FS_Box;
 	
 	//  teleport destination
 	MATHVECTOR <float,3> pos2;
@@ -266,7 +274,7 @@ public:
 	Ogre::Item* it = 0;
 
 	Ogre::ParticleSystem* ps = 0;
-	void UpdEmitter();
+	void UpdEmitter(), UpdScale();
 
 	btCollisionObject* co = 0;  // 🎳 bullet trigger
 };
