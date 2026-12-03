@@ -297,10 +297,10 @@ void App::KeyTxtStart(Real q)
 	stTxt[4]->setCaption(TR(road->isLooped ? "" : iEnd ? "#{FogEnd}" : "#{FogStart}"));
 
 	//  edit
-	if (isKey(LEFTBRACKET) ||isKey(O)){  road->AddBoxH(-q*0.2);  UpdStartPos();  }
-	if (isKey(RIGHTBRACKET)||isKey(P)){  road->AddBoxH( q*0.2);  UpdStartPos();  }
-	if (isKey(SEMICOLON)   ||isKey(K)){  road->AddBoxW(-q*0.2);  UpdStartPos();  }
-	if (isKey(APOSTROPHE)  ||isKey(L)){  road->AddBoxW( q*0.2);  UpdStartPos();  }
+	if (isKey(LEFTBRACKET) ||isKey(O)){  road->AddBoxH(-q*0.2f);  UpdStartPos();  }
+	if (isKey(RIGHTBRACKET)||isKey(P)){  road->AddBoxH( q*0.2f);  UpdStartPos();  }
+	if (isKey(SEMICOLON)   ||isKey(K)){  road->AddBoxW(-q*0.2f);  UpdStartPos();  }
+	if (isKey(APOSTROPHE)  ||isKey(L)){  road->AddBoxW( q*0.2f);  UpdStartPos();  }
 	//if (mz > 0 && bEdit())	// snap rot by 15 deg ..
 }
 
@@ -460,14 +460,14 @@ void App::KeyTxtCollects()
 
 ///  🎆 Fields
 //----------------------------------------------------------------
-void App::KeyTxtFields()
+void App::KeyTxtFields(Real q)
 {
-	Txt* fldTxt = gui->fldTxt;
+	Txt* fldTxt = gui->fldTxt, *fldKey = gui->fldKey;
 	int flds = scn->sc->fields.size();
 	bool bNew = iFldCur == -1;
 	SField& f = bNew || scn->sc->fields.empty() ? fldNew : scn->sc->fields[iFldCur];
-	bool tlp = f.type == TF_Teleport, end = tlp && iEnd;
-	bool acc = f.type == TF_Accel;
+	bool tlp = f.type == FT_Teleport, end = tlp && iEnd;
+	bool acc = f.type == FT_Accel, grv = f.type == FT_Gravity, sph = f.shape == FS_Sphere;
 
 	UString s = bNew
 		? UString("#80FF80")+TR("#{Road_New}")+"#B0D0B0     "
@@ -475,9 +475,10 @@ void App::KeyTxtFields()
 	s = s + (bNew ? "-" : toStr(iFldCur+1)+" / "+toStr(flds));
 	fldTxt[0]->setCaption(s);
 
-	const char* strFld[TF_All] = {
-		"Gravity", "Accel", "Teleport", "Damp" };
-	fldTxt[1]->setCaption(TR("#{CarType}  ") +TR(UString("#{Field") +strFld[f.type]+"}" ));
+	const char
+		*strFld[FT_All] = { "Gravity", "Accel", "Teleport", "Damp" },
+		*clrFld[FT_All] = {	"#FFFF60", "#60C0FF", "#FF6060", "#60FF60"};
+	fldTxt[1]->setCaption(TR("#{CarType}  ") + clrFld[f.type] + TR(UString("#{Field") +strFld[f.type]+"}" ));
 
 	//  pos, rot, scale
 if (end) {
@@ -489,17 +490,29 @@ if (end) {
 						  String(fldEd==EO_Rotate?"#FFA0A0":"")+ sRot +fToStr(f.yaw,1,3)+" "+fToStr(f.pitch,1,3));
 }
 	fldTxt[4]->setCaption(String(fldEd==EO_Scale ?"#60F0FF":"")+ sScl +fToStr(f.size.x,2,4)+" "+fToStr(f.size.y,2,4)+" "+fToStr(f.size.z,2,4));
-	fldTxt[5]->setCaption( tlp ? "" : TR("#{scale}  ") +fToStr(f.factor,2,4));
 
-	fldTxt[6]->setCaption( !tlp ? "" :
-		TR(iEnd ? "#{FogEnd}" : "#{FogStart}")+ "   Enter");
+	fldTxt[5]->setCaption( tlp ? "" : TR("#{scale}  ") +fToStr(f.factor * 100.f,2,4));  //par
+	fldKey[5]->setCaption( tlp ? "" : "O P");
 
+	//  grav dist, telep start/end
+	if (grv && sph)
+	{	fldTxt[6]->setCaption(TR("#{Distance}: ") + fToStr(f.dist,1,4));
+		fldKey[6]->setCaption("   K L");
+	}else if (tlp)
+	{	fldTxt[6]->setCaption(TR(iEnd ? "#{FogEnd}" : "#{FogStart}"));
+		fldKey[6]->setCaption("Enter");
+	}else
+	{	fldTxt[6]->setCaption("");
+		fldKey[6]->setCaption("");
+	}
 	fldTxt[7]->setCaption(TR("#{Brush_Shape}: ") + toStr((int)f.shape));
 	fldTxt[8]->setCaption(TR("#{Hidden}:  ") + TR(!f.vis?"#{Yes}":"#{No}"));
 
-
-	if (isKey(LEFTBRACKET) ||isKey(O)){  f.factor  *= 1.f - 0.04f;  }
-	if (isKey(RIGHTBRACKET)||isKey(P)){  f.factor  *= 1.f + 0.04f;  }
+	//  keys
+	if (isKey(LEFTBRACKET) ||isKey(O)){  f.factor -= 0.04f*q;  }
+	if (isKey(RIGHTBRACKET)||isKey(P)){  f.factor += 0.04f*q;  }
+	if (isKey(SEMICOLON) ||isKey(K)){  f.dist *= 1.f - 0.04f*q;  }
+	if (isKey(APOSTROPHE)||isKey(L)){  f.dist *= 1.f + 0.04f*q;  }
 
 	//  edit
 	if (mz != 0 && bEdit() && flds > 0)  // wheel prev/next
@@ -561,7 +574,7 @@ void App::FocusCam()
 		int flds = scn->sc->fields.size();
 		bool bNew = iFldCur == -1;
 		SField& f = bNew || scn->sc->fields.empty() ? fldNew : scn->sc->fields[iFldCur];
-		BoxCur& end = f.type == TF_Teleport && iEnd ? boxTelep : boxField;
+		BoxCur& end = f.type == FT_Teleport && iEnd ? boxTelep : boxField;
 
 		dist = end.nd->getScale().y * 10.f;
 		pos = end.nd->getPosition();  SetCam();

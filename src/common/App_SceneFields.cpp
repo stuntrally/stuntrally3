@@ -66,9 +66,9 @@ if (f.vis)
 			f.shape == FS_Sphere ? "sphere1k.mesh" // "sphere.mesh"
 			: "cube.mesh");  //-
 		f.it->setDatablockOrMaterialName(
-			f.type == TF_Accel ? "checkpoint_lap" :  // cyan
-			f.type == TF_Gravity ? "checkpoint_lastlap" :  // yellow
-			f.type == TF_Teleport ? "checkpoint_finish" :  // red
+			f.type == FT_Accel ? "checkpoint_lap" :  // cyan
+			f.type == FT_Gravity ? "checkpoint_lastlap" :  // yellow
+			f.type == FT_Teleport ? "checkpoint_finish" :  // red
 				"checkpoint_normal"  // green
 		);
 		// c.it->setName("cE"+s);
@@ -90,9 +90,9 @@ if (f.vis)
 
 	//  particles
 	f.ps = mSceneMgr->createParticleSystem(
-		f.type == TF_Accel ? "FieldAccel" :  // cyan
-		f.type == TF_Gravity ? "FieldGravity" :  // yellow
-		f.type == TF_Teleport ? "FieldTeleport" :  // red
+		f.type == FT_Accel ? "FieldAccel" :  // cyan
+		f.type == FT_Gravity ? "FieldGravity" :  // yellow
+		f.type == FT_Teleport ? "FieldTeleport" :  // red
 			"FieldDamp"  // green
 	);  // todo par?
 	f.ps->setVisibilityFlags(RV_Particles);
@@ -231,7 +231,7 @@ void App::SetFldType(int add)
 	bool out = iFldCur < 0 || iFldCur >= fld.size();
 	auto& type = out ? fldNew.type : fld[iFldCur].type;
 
-	int t = (type +TF_All +add) % TF_All;  // add
+	int t = (type +FT_All +add) % FT_All;  // add
 	if (!out)
 		DestroyField(iFldCur);
 	type = (FieldTypes)t;
@@ -322,7 +322,23 @@ void App::FldShowAll(bool show)
 {
 	for (const auto& f : scn->sc->fields)
 		if (f.nd)
-			f.nd->setVisible(show || f.vis);
+			f.nd->setVisible(show && f.vis);  // ||
+}
+
+//  set pos from obj
+void CGui::btnFldObjSetPos(WP)
+{
+	auto& i = app->iFldCur;
+	bool out = i < 0 || i >= scn->sc->fields.size();
+	if (out)  return;
+	auto& io = app->iObjCur;
+	out = io < 0 || io >= scn->sc->objects.size();
+	if (out)  return;
+
+	auto& fld = scn->sc->fields[i];
+	auto& obj = scn->sc->objects[io];
+	fld.pos = obj.nd->getPosition();
+	app->UpdFldPick();
 }
 #endif  // ed
 

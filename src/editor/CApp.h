@@ -82,7 +82,7 @@ public:
 
 	void KeyTxtRoad(Ogre::Real q), KeyTxtTerrain(Ogre::Real q), KeyTxtStart(Ogre::Real q);
 	void KeyTxtFluids(Ogre::Real q), KeyTxtObjects(), KeyTxtEmitters(Ogre::Real q);
-	void KeyTxtCollects(), KeyTxtFields();
+	void KeyTxtCollects(), KeyTxtFields(Ogre::Real q);
 	
 
 	//  🆕 Create  . . . . . . . . . . . . . . . . . . . . . . . . 

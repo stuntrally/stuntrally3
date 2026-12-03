@@ -385,7 +385,8 @@ public:
 	void btnCopySun(WP), btnCopyTerHmap(WP), btnCopyTerLayers(WP);
 	void btnCopyVeget(WP), btnCopyRoad(WP), btnCopyRoadPars(WP);
 	//  delete
-	void btnDeleteRoad(WP),btnDeleteFluids(WP),btnDeleteObjects(WP),btnDeleteParticles(WP);
+	void btnDeleteRoad(WP),btnDeleteFluids(WP),btnDeleteObjects(WP);
+	void btnDeleteParticles(WP), btnDeleteFields(WP), btnFldObjSetPos(WP);
 	//  scale
 	float fScale =1.f, fScaleTer =1.f;
 	SV svScaleAllMul, svScaleTerHMul;

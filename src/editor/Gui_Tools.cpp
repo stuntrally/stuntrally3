@@ -17,7 +17,6 @@ using namespace std;
 ///  tools  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 /// . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-
 void CGui::btnTrkCopySel(WP)  // set copy source
 {
 	sCopyTrack = gcom->sListTrack;
@@ -193,6 +192,10 @@ void CGui::btnDeleteObjects(WP)
 void CGui::btnDeleteParticles(WP)
 {
 	scn->DestroyEmitters(true);
+}
+void CGui::btnDeleteFields(WP)
+{
+	app->DestroyFields(true);
 }
 
 

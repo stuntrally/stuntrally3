@@ -6,8 +6,9 @@ WIP means work in progress, unfinished, still being developed.
 - **24 New tracks**
 - 1 new car: [LF](../data/cars/_previews/LF.jpg)
 - New Gameplay: **Fields**🎆, on few SciFi tracks  
-  Few types of areas, that will affect vehicle (if it's inside), by color:  
+  - Few types of areas, that will affect vehicle (if it's inside), by color:  
   🟦blue: accelerate, 🟨yellow: antigravity, 🟩green: damping, 🟥red: teleport, to other location.
+  - Gravity can be spherical (pull or push), e.g. on MiniMoons or Test-Fields tracks.
 - Renewed vehicle preview images
 - Hud
   - New **gauges** (for speed, rpm), recolored and with glow, now 14 total
@@ -19,11 +20,13 @@ WIP means work in progress, unfinished, still being developed.
   - Fixed **pick** (Space) for Objects, Emitters, Collectibles, added for Fields, Fluids
     - added: shift-Space to pick none, for placing new (Objects, Collectibles)
   - possible to put trees and bushes as Objects (e.g. for HugeTree track), added all into lists
+  - Objects editing
+    - added **duplicate** - alt-Ins, for current or selection
+    - toggle keys for: 6 - hide, 7 - collision, 8 - shadow  
+      hide removes (big, on FloatingIslands) Objects  
+      from roadDensity for vegetation, and from road preview for minimap
   - manual world size, in scene.xml <terrains size=""
     - e.g. for FloatingIslands, hard to edit, also game has bad minimap
-  - Objects edit, toggle keys for: 6 - hide, 7 - collision, 8 - shadow
-    - hide removes (big, on FloatingIslands) Objects  
-      from roadDensity for vegetation, and from road preview for minimap
 - Added game command line arguments: prv, prvfar, prvnear
   - to start with preview camera setup for making vehicle preview images
 - Updated **docs** (a lot) and screenshots
