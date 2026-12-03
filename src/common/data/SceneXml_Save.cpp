@@ -439,16 +439,18 @@ bool Scene::SaveXml(String file)
 				fe->SetAttribute("shp",	toStrC(f->shape));
 			if (!f->vis)
 				fe->SetAttribute("vis",	f->vis ? 1 : 0);
+			if (f->dist != 100.f)
+				fe->SetAttribute("d", toStrC(f->dist));
 
 			fe->SetAttribute("pos",	toStrC(f->pos));
 			fe->SetAttribute("sz",	toStrC(f->size));
-			if (f->type == TF_Accel)
+			if (f->type == FT_Accel)
 			{
 				fe->SetAttribute("yaw",	toStrC(f->yaw));
 				fe->SetAttribute("pt",	toStrC(f->pitch));
 			}
 			fe->SetAttribute("f",	toStrC(f->factor));
-			if (f->type == TF_Teleport)
+			if (f->type == FT_Teleport)
 			{
 				string s = toStr(f->pos2[0])+" "+toStr(f->pos2[1])+" "+toStr(f->pos2[2]);
 				fe->SetAttribute("pos2",	s.c_str());

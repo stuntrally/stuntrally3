@@ -82,7 +82,7 @@ void App::UpdTelepEnd()
 	int flds = scn->sc->fields.size();
 	bool bNew = iFldCur == -1;
 	SField& f = bNew || scn->sc->fields.empty() ? fldNew : scn->sc->fields[iFldCur];
-	bool tlp = f.type == TF_Teleport;
+	bool tlp = f.type == FT_Teleport;
 	bool vis = tlp && iEnd;
 	boxTelep.nd->setVisible(vis);
 

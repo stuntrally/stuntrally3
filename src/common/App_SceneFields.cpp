@@ -106,8 +106,9 @@ if (f.vis)
 }
 #endif
 #ifdef SR_EDITOR  // ed hide
-	// bool vis = edMode == ED_Fields && !bMoveCam;
-	// c.nd->setVisible(vis);  //?
+	// bool vis = edMode == ED_Fields && !bMoveCam && f.vis;
+	bool vis = f.vis;
+	f.nd->setVisible(vis);  //?
 #endif
 
 

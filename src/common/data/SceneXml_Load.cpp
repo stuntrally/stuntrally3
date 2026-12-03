@@ -390,6 +390,7 @@ bool Scene::LoadXml(String file, bool bTer)
 			a = u->Attribute("t");		if (a)  f.type = (FieldTypes)s2i(a);
 			a = u->Attribute("shp");	if (a)  f.shape = (FieldShapes)s2i(a);
 			a = u->Attribute("vis");	if (a)  f.vis = s2i(a) > 0;
+			a = u->Attribute("d");		if (a)  f.dist = s2r(a);
 
 			a = u->Attribute("pos");	if (a)  f.pos = s2v(a);
 			a = u->Attribute("sz");		if (a)  f.size = s2v(a);

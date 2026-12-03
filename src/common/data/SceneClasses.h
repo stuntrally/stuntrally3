@@ -246,7 +246,7 @@ public:
 
 enum FieldTypes     //  🎆 Field ⏫⏩
 {
-	TF_Gravity, TF_Accel, TF_Teleport, TF_Damp, TF_All
+	FT_Gravity, FT_Accel, FT_Teleport, FT_Damp, FT_All
 };
 enum FieldShapes
 {
@@ -265,6 +265,15 @@ public:
 
 	bool vis = true;  // 0 invisible
 	FieldShapes shape = FS_Box;
+	float dist = 60.f;  // in m, inside sphere radius
+		// 	distance after which gravity reaches max, factor
+		//  if < 0, means push out, while inside sphere
+	
+	//  stats, only for dbg txt
+	struct FStats
+	{
+		float len=0.f, dist=0.f, grv=0.f;
+	} st;
 	
 	//  teleport destination
 	MATHVECTOR <float,3> pos2;

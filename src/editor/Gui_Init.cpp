@@ -190,7 +190,10 @@ void CGui::InitGui()
 		if (i < OBJ_TXT)  objTxt[i]= fTxt("objTxt"+s);
 		if (i < EMT_TXT)  emtTxt[i]= fTxt("emtTxt"+s);
 		if (i < COL_TXT)  colTxt[i]= fTxt("colTxt"+s);
-		if (i < FLD_TXT)  fldTxt[i]= fTxt("fldTxt"+s);
+
+		if (i < FLD_TXT)  {
+			fldTxt[i] = fTxt("fldTxt"+s);
+			fldKey[i] = fTxt("fldKey"+s);  }
 	}
 
 

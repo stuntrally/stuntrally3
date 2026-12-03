@@ -65,30 +65,39 @@ void CARDYNAMICS::UpdateFields()
 	for (auto* f : inFields)
 	switch (f->type)
 	{
-		case TF_Gravity:
-		{	if (f->shape == FS_Sphere)
-			{	//  const val, to/from center
-				btVector3 fp = btVector3(f->pos.x,-f->pos.z,f->pos.y);
-				const auto& p = GetPosition(); //? GetCenterOfMassPosition()
-				btVector3 vp = btVector3(p[0],p[1],p[2]);
+		case FT_Gravity:
+		{	if (f->shape == FS_Sphere)  //  sphere  ( )
+			{
+				btVector3 fp = btVector3(f->pos.x,-f->pos.z,f->pos.y);  // field
+				const auto& p = GetPosition(); //GetCenterOfMassPosition()
+				btVector3 vp = btVector3(p[0],p[1],p[2]);  // vehicle
 				btVector3 dir = fp - vp;
-				auto len = dir.length();  dir /= len;
-				auto g = m * f->factor * 6.f;  //par
-				// if (len < f->size.x)
-				chassis->applyCentralForce( g * dir );
+				auto len = dir.length();  dir /= len;  // normalized +-
+				float r = f->size.x * 0.5f;
+
+				if (len < r)  // l0 > 0.f,  factor < 0.f push away
+				{
+					float d = r - len,
+						// grv = l0 / r;  // dist to end of sphere, factor of radius
+						grv = fmin(1.f, d / f->dist);  // scaled by dist, from sphere's end, inside
+					grv *= f->factor * 100.f;  // par
+					auto g = m * grv;
+					f->st.len = len;  f->st.dist = d;  f->st.grv = grv;  //stats
+					chassis->applyCentralForce( g * dir );
+				}
 			}else
 			{	auto g = m * sc->gravity * f->factor;
 				chassis->applyCentralForce( btVector3(0,0,g) );
 			}
 		}	break;
 		
-		case TF_Accel:
+		case FT_Accel:
 		{	auto a = m * f->factor * 10.f;
 		
 			chassis->applyCentralForce( a * f->dir );
 		}	break;
 		
-		case TF_Teleport:
+		case FT_Teleport:
 		{
 			// pCar->SetPosition(fld->pos2, fld->dir2)
 			SetPosition(f->pos2);  // destination
@@ -97,12 +106,12 @@ void CARDYNAMICS::UpdateFields()
 			// SetOrientation(fld->dir2);  // todo..
 		}	break;
 		
-		case TF_Damp:
+		case FT_Damp:
 		{	btVector3 v = chassis->getLinearVelocity();
 			chassis->applyCentralForce(v * -1000.f * f->factor);
 		}	break;
 		
-		case TF_All:
+		case FT_All:
 			break;
 	}
 	inFieldsCpy = inFields;
@@ -297,17 +306,19 @@ void CARDYNAMICS::DebugPrint( std::ostream & out, bool p1, bool p2, bool p3, boo
 		{	out << "in fluids: " << inFluids.size() << " wh:";
 			for (w=0; w < numWheels; ++w)  out << " " << inFluidsWh[w].size();
 
-			const static string csFld[TF_All] = {
-				"Grav", "Accel", "Telep", "Damp"};
-			//  fields
-			out << "  fields " << inFieldsCpy.size() << " ";
-			for (const auto& fld : inFieldsCpy)
-				out << " t " << fld->type << " f " << fToStr(fld->factor,1,3) << ",";
+			out << "  wh fl H:";
+			for (w=0; w < numWheels; ++w)  out << " " << fToStr(whH[w],1,3);
 			out << endl;
 
-			out << "wh fl H:";
-			for (w=0; w < numWheels; ++w)  out << " " << fToStr(whH[w],1,3);
-			out << " \n\n";
+			const static string csFld[FT_All] = { "Grav", "Accel", "Telep", "Damp"};
+			//  fields
+			out << "  fields " << inFieldsCpy.size() << " ";
+			for (const auto& f : inFieldsCpy)
+			{	out << " t " << csFld[f->type] << " f " << fToStr(f->factor,1,3) << " d " << fToStr(f->dist,1,3) << " ";
+				if (f->shape == FS_Sphere && f->type == FT_Gravity)
+					out << " len: " << fToStr(f->st.len,1,3) << " dist " << fToStr(f->st.dist,1,3) << " grv " << fToStr(f->st.grv,1,5);
+				out << endl;
+			}
 		}
 
 		if (cnt > 3)

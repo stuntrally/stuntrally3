@@ -444,7 +444,7 @@ void App::MouseFields()
 	if (i < scn->sc->fields.size())
 	{
 		SField& f = i == -1 ? fldNew : scn->sc->fields[i];
-		if (f.type == TF_Teleport && iEnd)
+		if (f.type == FT_Teleport && iEnd)
 		{
 			MouseStart(f.pos2, f.dir2);
 			UpdTelepEnd();

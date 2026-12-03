@@ -83,7 +83,8 @@ public:
 		rdTxt[RD_TXT], rdVal[RD_TXT], rdKey[RD_TXT],
 		rdTxtSt[RDS_TXT], rdValSt[RDS_TXT],
 		stTxt[ST_TXT], flTxt[FL_TXT], objTxt[OBJ_TXT],
-		emtTxt[EMT_TXT], colTxt[COL_TXT], fldTxt[FLD_TXT];
+		emtTxt[EMT_TXT], colTxt[COL_TXT],
+		fldTxt[FLD_TXT], fldKey[FLD_TXT];
 	WP objPan =0;
 	Img brImg =0, rdImg[RD_TXT];  Tab wndTabs =0;
 

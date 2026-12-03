@@ -429,7 +429,7 @@ void CHud::Create()
 	for (int i=0; i < 4; ++i)
 	{
 		auto txt = app->mGui->createWidget<TextBox>("TextBox",
-			i*270,80, 600,1100, Align::Left, "Back");
+			i*270,80, 900,1100, Align::Left, "Back");
 		DbgTxt(txt);  txDbgCar[i] = txt;
 	}
 
