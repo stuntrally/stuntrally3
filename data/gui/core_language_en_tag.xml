@@ -1479,8 +1479,10 @@
 	<Tag name="TipCollectExamples">crystals, gems, resources, etc.</Tag>
 	<Tag name="InputCollectGroup">Collectible group (for more sets)</Tag>
 
+	<!-- Fields edit -->
 	<Tag name="InputFieldsMode">edit Fields</Tag>
 	<Tag name="TipFieldExamples">acceleration, gravity lift, etc.</Tag>
+	<Tag name="FieldSetPosFromObject">Set position from current object</Tag>
 
 
 	<!--  ..........................................................  -->
@@ -1643,6 +1645,7 @@
 	<Tag name="InputObjectsCopySel">ctrl-Ins - copy selection</Tag>
 	<Tag name="InputObjectsPaste">shift-Ins - paste copied</Tag>
 	<Tag name="InputObjectsPick">Space - pick one, shift-Space - none</Tag>
+	<Tag name="InputObjectsDuplicate">alt-Ins - duplicate</Tag>
 		
 
 	<!--  Particles  Input  -->

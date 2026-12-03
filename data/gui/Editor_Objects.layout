@@ -82,19 +82,20 @@
 
 			</Widget>
 
-
-			<!-- NEW todo -->
 <!-- ............................................................................................................................................. -->
 			<!-- 🎆 Fields -->
 			<Widget type="TabItem" skin="" position="2 24 794 562">
 				<Property key="Caption" value="#C080FF#{Fields}"/>
 
-				<!-- <Widget type="TextBox" skin="TextBox" position="260 16 190 24">
-					<Property key="Caption" value="#{NotDone}"/>
-					<Property key="TextColour" value="0.95 0.7 0.7"/>
-				</Widget> -->
+				<Widget type="Button" skin="Button" position="12 40 380 24" name="FldObjSetPos">
+					<Property key="Caption" value="#{FieldSetPosFromObject}"/>
+					<Property key="TextColour" value="0.8 0.8 1"/>
+					<Property key="FontName" value="font.big"/>
+				</Widget>
 			</Widget>
 
+
+			<!-- meh no- todo -->
 <!-- ............................................................................................................................................. -->
 			<!-- 💡 Lights -->
 			<!-- <Widget type="TabItem" skin="" position="2 24 794 562">

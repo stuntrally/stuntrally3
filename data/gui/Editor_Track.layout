@@ -586,6 +586,11 @@
 					<Property key="TextColour" value="0.8 0.8 0.5"/>
 					<Property key="Caption" value="#{Particles}"/>
 				</Widget>
+				<Widget type="Button" skin="Button" position="640 330 108 24" name="DeleteFields">
+					<Property key="Colour" value="0.7 0.7 1.0"/>
+					<Property key="TextColour" value="0.7 0.7 1.0"/>
+					<Property key="Caption" value="#{Fields}"/>
+				</Widget>
 
 				<Widget type="TextBox" skin="TextBox" position="168 198 240 24">
 					<Property key="Caption" value="#{ScaleMul}"/>

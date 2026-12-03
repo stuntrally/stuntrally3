@@ -114,9 +114,31 @@ void App::keyPressObjects(SDL_Scancode skey)
 			
 			//  ins
 			case key(INSERT):	case key(KP_0):
-			if (alt)
-			{
-				//  todo: duplicate ..
+			if (alt)  //  duplicate
+			{	//  copy
+				vObjCopy.clear();
+				if (!vObjSel.empty())  // sel
+				{
+					for (auto it : vObjSel)
+						vObjCopy.push_back(obj[it]);
+				}else  // cur
+				if (iObjCur != -1 && iObjCur < objs)
+					vObjCopy.push_back(obj[iObjCur]);
+				
+				//  paste
+				if (!vObjCopy.empty())
+				{
+					vObjSel.clear();  // unsel
+					Object o = objNew;
+					for (auto i : vObjCopy)
+					{
+						objNew = i;
+						AddNewObj(false);
+						vObjSel.insert(obj.size()-1);  // add it to sel
+					}
+					objNew = o;
+					UpdObjSel();  UpdObjPick();
+				}
 			}
 			else if (ctrl)  // copy selected
 			{
@@ -124,9 +146,8 @@ void App::keyPressObjects(SDL_Scancode skey)
 				{
 					vObjCopy.clear();
 					for (auto it : vObjSel)
-					{
 						vObjCopy.push_back(obj[it]);
-					}
+
 					gui->Status("#{Copy}", 0.6,0.8,1.0);
 			}	}
 			else if (shift)  // paste copied
