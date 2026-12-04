@@ -1368,9 +1368,14 @@ common:  sc - "short scenery name" (name color)
 <o o="obstacle_twisted3R" mats="obstacles" />
 <o o="obstacleRing" mats="obstacles" />
 
-<o o="sphere1k" mats="obstacles" />
-<o o="sphere20k" mats="obstacles" />
-<o o="sphere82k" mats="obstacles" />
+<mats n="moons" m="moonDesert|moonGreen|moonRed|moonVolcanic|moonIce|obstaclesGrey|obstaclesMarble|obstaclesGreen|obstaclesCrystal|obstaclesBlack|obstaclesBrown|obstaclesWhite|obstaclesWhite2" />
+
+<o o="sphere1k" mats="moons" />
+<o o="sphere20k" mats="moons" />
+<o o="sphere50k" mats="moons" />
+<o o="sphere82k" mats="moons" />
+<o o="sphere327k" mats="moons" />
+<o o="sphere327kbump" mats="moons" />
 
 <mats n="barrel_oil" m="barrel_oil_red|barrel_oil_green" />
 
