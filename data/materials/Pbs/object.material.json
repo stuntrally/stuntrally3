@@ -2993,6 +2993,249 @@
             }
 		},
 
+		"moonGreen" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [0.65, 1, 0.96],
+				"background" : [1, 1, 1, 1],
+				"texture" : "desert_wet_d.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.2, 0.2, 0.2],
+				"texture" : "desert_wet_s.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [0.6, 0.6, 0.6],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.36
+			},
+            "detail_diffuse0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "grass_green2y_d.jpg",
+                "sampler" : "Sampler_10"
+            },
+            "detail_normal0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "grass_green2y_n.jpg",
+                "sampler" : "Sampler_10"
+            }
+		},
+
+		"moonDesert" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 0.96],
+				"background" : [1, 1, 1, 1],
+				"texture" : "desert_wet_d.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.2, 0.2, 0.2],
+				"texture" : "desert_wet_s.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [0.6, 0.6, 0.6],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.46
+			},
+            "detail_diffuse0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "desert_rocky_d.jpg",
+                "sampler" : "Sampler_10"
+            },
+            "detail_normal0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "desert_rocky_n.jpg",
+                "sampler" : "Sampler_10"
+            }
+		},
+
+		"moonRed" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "adesert_mntn4_d.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.2,
+				"texture" : "mntn_black_n.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.2, 0.2, 0.2],
+				"texture" : "desert_wet_s.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [0.6, 0.6, 0.6],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.42
+			},
+            "detail_diffuse0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "mntn_canyon2o_d.jpg",
+                "sampler" : "Sampler_10"
+            },
+            "detail_normal0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "mntn_canyon_n.jpg",
+                "sampler" : "Sampler_10"
+            }
+		},
+
+
+		"moonVolcanic" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 0.96],
+				"background" : [1, 1, 1, 1],
+				"texture" : "desert_wet_d.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"emissive":
+			{
+				"value" : [0.2, 0.2, 0.2],
+				"texture" : "lava2_s.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.2, 0.2, 0.2],
+				"texture" : "desert_wet_s.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [0.6, 0.6, 0.6],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.46
+			},
+            "detail_diffuse0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "lava_mars_d.jpg",
+                "sampler" : "Sampler_10"
+            },
+            "detail_normal0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "lava_n.jpg",
+                "sampler" : "Sampler_10"
+            }
+		},
+
+		"moonIce" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "snow1_d.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.2, 0.2, 0.2],
+				"texture" : "snow2_s.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [0.6, 0.6, 0.6],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.33
+			},
+            "detail_diffuse0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [16, 16],
+                "value" : 0.9,
+                "texture" : "snow2_d.jpg",
+                "sampler" : "Sampler_10"
+            },
+            "detail_normal0" :
+            {
+                "mode" : "Multiply",
+                "scale" : [12, 12],
+                "value" : 0.6,
+                "texture" : "mntn_dark2_n.jpg",
+                "sampler" : "Sampler_10"
+            }
+		},
+
 		"oil_pump" :
 		{
 			"macroblock" : "Macroblock_0",
