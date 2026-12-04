@@ -12,7 +12,7 @@ enum ETracksView
 {	TV_List=0, TV_ListUser, TV_ListWide, /*TV_GalleryList,*/ TV_GalleryBig, TV_ALL  };
 
 const static int
-	COL_VIS = 21, COL_FIL = 16;
+	COL_VIS = 22, COL_FIL = 17;
 
 const static int NumTexSizes = 6;
 const static int cTexSizes[NumTexSizes] = {

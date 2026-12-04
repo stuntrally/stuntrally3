@@ -205,14 +205,14 @@ SETcom::SETcom()   ///  Defaults
 
 //  🏞️📃🏛️ tracks list views columns  --
 const bool SETcom::colVisDef[TV_ALL][COL_VIS] =
-	{{0,0,1, 0,0,0, 1,1, 0,0,0,0,0,0,0,0,0,0,0,0,0},
-	 {0,0,1, 0,0,0, 1,0, 0,0,0,0,0,0,0,0,0,0,0,1,1},
-	 {1,0,1, 1,1,1, 1,1, 1,1,1,1,1,1,1,1,1,1,1,0,0},
-	 {0,0,1, 0,0,0, 0,0, 0,0,0,0,0,0,0,0,0,0,0,0,0}};  // unused
+	{{0,0,1, 0,0,0, 1,1, 0,0,0,0,0,0,0,0,0,0,0,0,0,0},
+	 {0,0,1, 0,0,0, 1,0, 0,0,0,0,0,0,0,0,0,0,0,0,1,1},
+	 {1,0,1, 1,1,1, 1,1, 1,1,1,1,1,1,1,1,1,1,1,1,0,0},
+	 {0,0,1, 0,0,0, 0,0, 0,0,0,0,0,0,0,0,0,0,0,0,0,0}};  // unused
 	
 const char SETcom::colFilDef[2][COL_FIL] =
-// ver diff rating  objects obstacles  fluids bumps  jumps loops pipes  banked frenzy  sum longn
-	// v  ! *   o c  w ~  J L P  b s  E l    * +
-	{{01, 0,0,  0,0, 0,0, 0,0,0, 0,0, 0,0,   0,0},  // min
-	 {34, 7,6,  4,4, 5,5, 4,6,4, 5,5, 35,35, 6,1}}; // max
+// ver diff rating  objects obstacles  fluids bumps  jumps loops pipes  banked frenzy fields  sum longn
+	// v  ! *   o c  w ~  J L P  b s :  E l    * + usr
+	{{01, 0,0,  0,0, 0,0, 0,0,0, 0,0,0, 0,0,   0,0},  // min
+	 {34, 7,6,  4,4, 5,5, 4,6,4, 5,5,5, 35,35, 6,1}}; // max
 	///^ up in next ver, also in *default.cfg

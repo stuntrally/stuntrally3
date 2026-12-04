@@ -63,7 +63,7 @@ const String CGuiCom::getClrSum(int i)    {  return clrsSum   [std::min(iClrsSum
 
 //  column widths in MultiList2,  track detailed
 const int wi = 15;            // id name nm   N  scn ver
-const int CGuiCom::colTrk[35] = {40, 90, 80, 25, 76, 25, wi, wi, wi, wi, wi, wi, wi, wi, wi, wi, wi, 22, 22, wi, wi, 24};
+const int CGuiCom::colTrk[35] = {40, 90, 80, 25, 76, 25, wi, wi, wi, wi, wi, wi, wi, wi, wi, wi, wi, wi, 22, 22, wi, wi, 24};
 #ifndef SR_EDITOR
 const int CGui::colCar[16] = {34, 80, 27, wi, wi, wi, wi, 37, 45, 24};  // car
 //  column widths  games lists
@@ -181,12 +181,13 @@ void CGuiCom::AddTrkL(std::string name, int user,
 	li->setSubItemNameAt(4,l, c+ TR("#{SC_"+ti->scenery+"}"));
 	li->setSubItemNameAt(5,l, c+ fToStr(ti->crtver,1,3));
 
-	//list->setSubItemNameAt(4,l, ti->created);  list->setSubItemNameAt(5,l, ti->modified);
+	//list->setSubItemNameAt(4,l, ti->created);  list->setSubItemNameAt(5,l, ti->modified);  // dates..
 	#define toS(clr,v)  (v > 0) ? (String(clr)+"  "+toStr(v)) : " "
 	li->setSubItemNameAt(6,l, toS(getClrDiff(ti->diff), ti->diff));
 	li->setSubItemNameAt(7,l, toS(getClrRating(ti->rating), ti->rating));
 	
-	// todo: driven laps, date last-
+	// todo: new, driven laps, date last-
+	// not on gui: ti->narrow, underwater..
 	li->setSubItemNameAt(8,l, toS("#D070A0",ti->objects));
 	li->setSubItemNameAt(9,l, toS("#C09060",ti->obstacles));
 	li->setSubItemNameAt(10,l,toS("#80C0FF",ti->fluids));
@@ -195,12 +196,13 @@ void CGuiCom::AddTrkL(std::string name, int user,
 	li->setSubItemNameAt(13,l,toS("#00FFFF",ti->loops));
 	li->setSubItemNameAt(14,l,toS("#FFFF00",ti->pipes));
 	li->setSubItemNameAt(15,l,toS("#C0C0C0",ti->banked));
-	li->setSubItemNameAt(16,l,toS("#C080FF",ti->frenzy));  //.. not: ti->narrow  ti->underwater
-	li->setSubItemNameAt(17,l,toS(getClrSum(ti->sum/2), ti->sum));
-	li->setSubItemNameAt(18,l,toS(getClrLong(ti->longn), ti->longn));
+	li->setSubItemNameAt(16,l,toS("#C080FF",ti->frenzy));
+	li->setSubItemNameAt(17,l,toS("#C0FF00",ti->fields));
+	li->setSubItemNameAt(18,l,toS(getClrSum(ti->sum/2), ti->sum));
+	li->setSubItemNameAt(19,l,toS(getClrLong(ti->longn), ti->longn));
 	if (ui)  {  // user
-	li->setSubItemNameAt(19,l,toS(getClrRating(ui->rating), ui->rating));
-	li->setSubItemNameAt(20,l,toS(getClrRating(ui->bookm ? 4 : 0), ui->bookm));
+	li->setSubItemNameAt(20,l,toS(getClrRating(ui->rating), ui->rating));
+	li->setSubItemNameAt(21,l,toS(getClrRating(ui->bookm ? 4 : 0), ui->bookm));
 	}
 	//li->setSubItemNameAt(18,l,clrsDiff[std::min(8, 5*ti->sum/10)]+" "+toStr(ti->sum));
 }
@@ -253,7 +255,7 @@ void CGuiCom::GuiInitTrack()
 	imgTrkIco2 = fImg("TrkView2icons2");
 	
 	//  🔻 filter
-	BtnC("TrkFilter", btnTrkFilter);
+	BtnC("TrkFilter", btnTrkFilter);  btTrkFilter = btn;
 	BtnC("TrkFilterClose", btnTrkFilter);
 	ck= &ckTrkFilter;  ck->Init("TracksFilter", &pSet->tracks_filter);  CevC(TrkFilter);
 	txtTracksFAll = fTxt("TracksFAll");
@@ -262,31 +264,32 @@ void CGuiCom::GuiInitTrack()
 	
 	//  🏞️🏛️ columns  ----
 	li->removeAllColumns();  int c=0;
-	li->addColumn("#C0E0C0""id", colTrk[c++]);  // prefix
-	li->addColumn("#D0FFD0"+TR("#{Name}"), colTrk[c++]);  // full
-	li->addColumn("#E0FFE0"+TR("#{Name}"), colTrk[c++]);  // short
+	li->addColumn("#C0E0C0""id", colTrk[c++]);  // 0 prefix
+	li->addColumn("#D0FFD0"+TR("#{Name}"), colTrk[c++]);  // 1 full
+	li->addColumn("#E0FFE0"+TR("#{Name}"), colTrk[c++]);  // 2 short
 
-	li->addColumn("#80FF80""N", colTrk[c++]);
-	li->addColumn("#80FFC0"+TR("#{Scenery}"), colTrk[c++]);
-	li->addColumn("#80FF80""ver", colTrk[c++]);  // created- modified-
+	li->addColumn("#80FF80""N", colTrk[c++]);   // 3
+	li->addColumn("#80FFC0"+TR("#{Scenery}"), colTrk[c++]); // 4
+	li->addColumn("#80FF80""ver", colTrk[c++]);  // 5 created- modified-
 
-	li->addColumn("#C0D0FF""!", colTrk[c++]);   // diff
-	li->addColumn("#C0E0FF""*", colTrk[c++]);   // rating
+	li->addColumn("#C0D0FF""!", colTrk[c++]);   // 6 diff
+	li->addColumn("#C0E0FF""*", colTrk[c++]);   // 7 rating
 
-	li->addColumn("#FF80C0""o", colTrk[c++]);   // objects
-	li->addColumn("#C09060""c", colTrk[c++]);   // obstacles
-	li->addColumn("#80C0FF""f", colTrk[c++]);   //  fluids
-	li->addColumn("#40FF00""B", colTrk[c++]);   //  Bumps
-	li->addColumn("#FFA030""J", colTrk[c++]);   // Jumps
-	li->addColumn("#00FFFF""L", colTrk[c++]);   // Loops
-	li->addColumn("#FFFF00""P", colTrk[c++]);   // Pipes
-	li->addColumn("#C0C0C0""b", colTrk[c++]);   //  banked
-	li->addColumn("#C080FF""f", colTrk[c++]);   //  frenzy
-	li->addColumn("#C0C0F0""E", colTrk[c++]);   //  sum
-	li->addColumn("#FFA0A0""l", colTrk[c++]);   // longn
+	li->addColumn("#FF80C0""o", colTrk[c++]);   // 8 objects
+	li->addColumn("#C09060""c", colTrk[c++]);   // 9 obstacles
+	li->addColumn("#80C0FF""f", colTrk[c++]);   // 10  fluids
+	li->addColumn("#40FF00""B", colTrk[c++]);   // 11  Bumps
+	li->addColumn("#FFA030""J", colTrk[c++]);   // 12 Jumps
+	li->addColumn("#00FFFF""L", colTrk[c++]);   // 13 Loops
+	li->addColumn("#FFFF00""P", colTrk[c++]);   // 14 Pipes
+	li->addColumn("#C0C0C0""b", colTrk[c++]);   // 15  banked
+	li->addColumn("#C080FF""f", colTrk[c++]);   // 16  frenzy
+	li->addColumn("#C0FF00"":", colTrk[c++]);   // 17 fields
+	li->addColumn("#C0C0F0""E", colTrk[c++]);   // 18  sum
+	li->addColumn("#FFA0A0""l", colTrk[c++]);   // 19  longn
 
-	li->addColumn("#FFFFA0""*", colTrk[c++]);   // user rate
-	li->addColumn("#A0FFFF""+", colTrk[c++]);   // user bookm
+	li->addColumn("#FFFFA0""*", colTrk[c++]);   // 20 user rate
+	li->addColumn("#A0FFFF""+", colTrk[c++]);   // 21 user bookm
 	li->addColumn(" ", colTrk[c++]);
 	
 	//  🔻 columns, filters  ---

@@ -135,11 +135,12 @@ void CGuiCom::TrackListUpd(bool resetNotFound)
 			ti->pipes    >= pSet->col_fil[0][9]  && ti->pipes    <= pSet->col_fil[1][9]  &&
 			ti->banked   >= pSet->col_fil[0][10] && ti->banked   <= pSet->col_fil[1][10] &&
 			ti->frenzy   >= pSet->col_fil[0][11] && ti->frenzy   <= pSet->col_fil[1][11] &&
-			ti->sum      >= pSet->col_fil[0][12] && ti->sum      <= pSet->col_fil[1][12] &&
-			ti->longn    >= pSet->col_fil[0][13] && ti->longn    <= pSet->col_fil[1][13] &&
+			ti->fields   >= pSet->col_fil[0][12] && ti->fields   <= pSet->col_fil[1][12] &&
 
-			ui->rating   >= pSet->col_fil[0][14] && ui->rating   <= pSet->col_fil[1][14] &&
-			ui->bookm    >= pSet->col_fil[0][15] && ui->bookm    <= pSet->col_fil[1][15])
+			ti->sum      >= pSet->col_fil[0][13] && ti->sum      <= pSet->col_fil[1][13] &&
+			ti->longn    >= pSet->col_fil[0][14] && ti->longn    <= pSet->col_fil[1][14] &&
+			ui->rating   >= pSet->col_fil[0][15] && ui->rating   <= pSet->col_fil[1][15] &&
+			ui->bookm    >= pSet->col_fil[0][16] && ui->bookm    <= pSet->col_fil[1][16])
 		{
 			AddTrkL(name, 0, (*i).ti, (*i).ui);
 			if (!pSet->gui.track_user && name == pSet->gui.track)  {  si = ii;
@@ -154,6 +155,9 @@ void CGuiCom::TrackListUpd(bool resetNotFound)
 	txtTracksFCur->setCaption(TR("#{Road_Cur}: ")+toStr(a) +"     "+
 		getClrSum((iClrsSum-1) * a/all)+ fToStr(100.f * a/all, 1,4)+"%");
 	txtTracksFAll->setCaption(TR("#{RplAll}: "+toStr(all)));
+	
+	//  btn clr Y, if not all
+	btTrkFilter->setColour(a == all ? Colour(1,1,1) : Colour(0.2,0.2,1));
 	
 	//  user
 	for (auto i = liTracksUser.begin(); i != liTracksUser.end(); ++i)

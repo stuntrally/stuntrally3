@@ -190,7 +190,7 @@ public:
 
 	//  📰 track views
 	Cmb cmbTrkView =0;  void comboTrkView(CMB);	
-	void btnTrkFilter(WP);
+	void btnTrkFilter(WP);  Btn btTrkFilter =0;
 	void ChangeTrackView(), updTrkListDim();
 
 
