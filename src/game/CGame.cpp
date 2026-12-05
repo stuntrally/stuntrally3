@@ -69,7 +69,9 @@ void App::destroyScene()
 {
 	LogO("DD-- destroyScene ------DD");
 	
+	#ifdef GI
 	DestroyGI();
+	#endif
 
 	delete dbgdraw;  dbgdraw = 0;
 	

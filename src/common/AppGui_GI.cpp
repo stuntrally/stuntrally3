@@ -1,4 +1,6 @@
 #include "pch.h"
+
+#ifdef GI
 #include "AppGui.h"
 #include "Def_Str.h"
 #include "SceneXml.h"
@@ -381,3 +383,5 @@ HlmsPbs* AppGui::getHlmsPbs()
 	assert( dynamic_cast<HlmsPbs *>(hlms->getHlms(HLMS_PBS)) );
 	return static_cast<HlmsPbs *>(hlms->getHlms(HLMS_PBS));
 }
+
+#endif

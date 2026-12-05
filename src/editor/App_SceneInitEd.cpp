@@ -197,7 +197,9 @@ void App::destroyScene()
 {
 	delete ror;
 
+	#ifdef GI
 	DestroyGI();
+	#endif
 
 	DestroyEdHud();
 	
@@ -298,7 +300,9 @@ void App::LoadTrackEv()
 	NewCommon(false);  // full destroy
 	iObjCur = -1;  iEmtCur = -1;
 
+	#ifdef GI
 	DestroyGI();  // 🌇
+	#endif
 
 	scn->DestroyRoads();
 	scn->DestroyPace();
@@ -381,8 +385,10 @@ void App::LoadTrackEv()
 		scn->CreateVegets();  // trees after objects so they aren't inside them
 		scn->grass->Create(this);  // 🌿
 
+		#ifdef GI
         if (pSet->gi)
 			InitGI();  // 🌇
+		#endif
 	}
 
 

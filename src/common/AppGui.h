@@ -228,6 +228,7 @@ public:
 
 
 	//  🌇 GI  ----------------
+#ifdef GI
 	void InitGI(), UpdateGI(), DestroyGI();
 	void GIVoxelizeScene();
 
@@ -269,4 +270,5 @@ public:
 	void GInextVctVis(int add), GInextIfdProbeVis(int add);
 	int iIfdVisSphereVert = 4;  // quality, vertex tessellation
 	void GIIfdVisUpd();
+#endif
 };

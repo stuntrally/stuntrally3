@@ -272,7 +272,9 @@ void App::LoadCleanUp()
 	LogO("DD-- LoadCleanUp ------DD");
 	updMouse();
 
+	#ifdef GI
 	DestroyGI();  // 🌇
+	#endif
 	
 	if (dstTrk)
 	{
@@ -759,8 +761,10 @@ void App::LoadTrees()
 		scn->CreateVegets();
 		scn->grass->Create(this);  // 🌿
 
-        if (pSet->gi)
+        #ifdef GI
+		if (pSet->gi)
 			InitGI();  // 🌇
+		#endif
 	}	
 		
 	//  check for cars inside terrain ___

@@ -127,12 +127,15 @@ public:
 		bool ssao =0;  // 🕳️
 		bool lens_flare =0;  // 🔆
 		bool sunbeams =0;  // 🌄
-		bool hdr =0;  // 🌅 bloom
+		bool hdr =0;  // 🌅 bloom  //not done
 	} g;
 
 	//  🪄 effects params  --------
 	float ssao_radius = 1.f, ssao_scale = 1.5f;
-	bool gi =0;  // not in presets-
+
+	#ifdef GI
+	bool gi =0;  //no-
+	#endif
 
 	// bool all_effects =0;  //?
 	// bool soft_particles, motion_blur;

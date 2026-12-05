@@ -45,8 +45,10 @@ void SETcom::SerializeCommon(bool w, CONFIGFILE & c)
 	Param(c,w, "video_eff.lens_flare", g.lens_flare);
 	Param(c,w, "video_eff.sunbeams", g.sunbeams);
 
-	Param(c,w, "video_eff.hdr", g.hdr);
+	// Param(c,w, "video_eff.hdr", g.hdr);
+	#ifdef GI
 	Param(c,w, "video_eff.gi", gi);
+	#endif
 
 	// Param(c,w, "video_eff.all_effects", all_effects);
 	// Param(c,w, "video_eff.softparticles", softparticles);

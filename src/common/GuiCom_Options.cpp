@@ -243,11 +243,13 @@ void CGuiCom::GuiInitGraphics()  // ? not yet: called on preset change with bGI 
 	ck= &ckSunbemas;		ck->Init("SunBeams",	&pSet->g.sunbeams);  // 🌄
 	// ck= &ckHDR;			ck->Init("HDR",			&pSet->g.hdr);  // 🌅 HDR
 
+#ifdef GI
 	ck= &ckGI;				ck->Init("GI",			&pSet->gi);  // 🌇 GI
 	txGIinfo = fTxt("GItext");
 	BtnC("GInext", btnGInext);  BtnC("GIhq", btnGIhq);  BtnC("GIiso", btnGIiso);
 	BtnC("GIvis", btnGIvis);  BtnC("GIvis2", btnGIvis2);
 	BtnC("GIbncInc", btnGIbncInc);  BtnC("GIbncDec", btnGIbncDec);
+#endif
 
 	// ck= &ckAllEffects;	ck->Init("AllEffects",	&pSet->all_effects);  Cev(AllEffects);
 
@@ -350,6 +352,7 @@ void CGuiCom::slFps(SV*)
 //  events
 //. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 //  🌇 GI
+#ifdef GI
 void CGuiCom::btnGInext(WP)
 {
 	app->GInextMethod(1);
@@ -396,6 +399,7 @@ void CGuiCom::btnGIiso(WP)
 		app->mVCT->update( app->mSceneMgr, app->iVctBounces, app->fVctThinWall );
 	}app->GIupdText();
 }
+#endif
 	/*  more -
 	auto giMode = getGiMode();
 	if (giMode == IfdVct || giMode == IfdOnly)

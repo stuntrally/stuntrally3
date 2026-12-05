@@ -250,10 +250,12 @@ public:
 	Ck ckLensFlare, ckSunbemas;
 	Ck ckHDR;
 	
+	#ifdef GI
 	Ck ckGI;
 	Txt txGIinfo =0;
 	void btnGInext(WP), btnGIhq(WP), btnGIvis(WP), btnGIvis2(WP);
-	void btnGIbncInc(WP), btnGIbncDec(WP), btnGIiso(WP);
+	void btnGIbncInc(WP), btnGIbncDec(WP), btnGIiso(WP);*/
+	#endif
 
 	// CK(AllEffects);
 	// Ck ckSoftPar, ckHDR, ckBloom, ckMotBlur, ckGodRays;

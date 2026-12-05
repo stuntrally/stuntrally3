@@ -269,6 +269,8 @@ void AppGui::UpdateEffects(Camera *cam)
 	if (pSet->g.sunbeams)
 		UpdSunbeams();  // 🌄
 	
+	#ifdef GI
 	if (pSet->gi)
 		UpdateGI();  // 🌇
+	#endif
 }
