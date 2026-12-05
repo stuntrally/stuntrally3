@@ -312,11 +312,11 @@ void CARDYNAMICS::DebugPrint( std::ostream & out, bool p1, bool p2, bool p3, boo
 
 			const static string csFld[FT_All] = { "Grav", "Accel", "Telep", "Damp"};
 			//  fields
-			out << "  fields " << inFieldsCpy.size() << " ";
+			out << "in fields: " << inFieldsCpy.size() << "\n";
 			for (const auto& f : inFieldsCpy)
-			{	out << " t " << csFld[f->type] << " f " << fToStr(f->factor,1,3) << " d " << fToStr(f->dist,1,3) << " ";
+			{	out << " t " << csFld[f->type] << " sc " << fToStr(f->factor,2,4) << " dist " << fToStr(f->dist,1,3) << " ";
 				if (f->shape == FS_Sphere && f->type == FT_Gravity)
-					out << " len: " << fToStr(f->st.len,1,3) << " dist " << fToStr(f->st.dist,1,3) << " grv " << fToStr(f->st.grv,1,5);
+					out << " len: " << fToStr(f->st.len,1,3) << " d " << fToStr(f->st.dist,1,3) << " grv " << fToStr(f->st.grv,1,4);
 				out << endl;
 			}
 		}
