@@ -147,8 +147,9 @@ bool TracksIni::LoadIni(string file, bool check)
 			{	scns.insert(scenery);
 				++scn_trks[scenery];
 			}
-			t.sum = t.objects +t.obstacles + t.fluids +t.bumps +
-				 t.jumps +t.loops +t.pipes + t.banked +t.frenzy;
+			//  sigma, sum of all difficulties
+			t.sum = t.objects +t.obstacles +t.fluids +t.bumps +
+				 t.jumps +t.loops +t.pipes +t.banked +t.frenzy +t.fields;
 
 			string shrt;  //-  name short  (without prefix)
 			size_t p = t.name.find("-");
