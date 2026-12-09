@@ -80,9 +80,9 @@ public:
 		//  all info for this car's minimap
 		std::vector<SMiniPos> vMiniPos;  // const size: 6
 		
-		//  center position .
+		//  gauges, center position . scale
 		Ogre::Vector2 vcRpm{0,0}, vcVel{0,0};  // -1..1
-		Ogre::Real fScale = 0.19f;
+		Ogre::Real fScale = 0.19f, scRpm = 0.55f, scVel = 0.85f;
 
 		WP parent =0;
 		Hud();
@@ -153,7 +153,7 @@ public:
 	void Size(), Show(bool hideAll=false); //, ShowVp(bool vp);
 
 	///  💫 update
-	void Update(int carId, float time);
+	void Update(int carId, float dt);
 	//  update internal
 	void UpdPosElems(int cnt, int cntC, int carId),
 		 UpdRotElems(int baseCarId, int carId, float vel, float rpm),  // rpm < 0.f to hide

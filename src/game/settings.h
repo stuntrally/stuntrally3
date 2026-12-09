@@ -70,7 +70,7 @@ public:
 	//  🎚️ sizes
 	float size_gauges = 0.19f, size_minimap = 0.2f;
 	float size_minipos = 0.1f, size_arrow = 0.2f, zoom_minimap = 4.f;
-	int gauges_type = 1; //, gauges_layout = 1;
+	int gauges_type = 1, gauges_layout = 0, layout_minimap = 0;
 
 	//  🎥 camera
 	bool show_cam =1, cam_tilt =1;  // info

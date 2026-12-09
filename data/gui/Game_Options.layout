@@ -616,7 +616,7 @@
 						<Widget type="Slider" skin="Slider" position="344 136 236 16" name="TypeGaug">
 							<Property key="Colour" value="0.9 0.7 0.7"/>
 						</Widget>
-						<!--<Widget type="TextBox" skin="TextBox" position="232 176 64 24">
+						<Widget type="TextBox" skin="TextBox" position="232 176 64 24">
 							<Property key="Caption" value="#{Layout}"/>
 							<Property key="TextColour" value="0.8 0.35 0.5"/>
 						</Widget>
@@ -625,7 +625,7 @@
 						</Widget>
 						<Widget type="Slider" skin="Slider" position="344 176 216 16" name="LayoutGaug">
 							<Property key="Colour" value="0.9 0.7 0.8"/>
-						</Widget>-->
+						</Widget>
 
 						<Widget type="Button" skin="CheckBox" position="32 256 246 24" name="Times">
 							<Property key="Caption" value="#{TimesBar} #8098B0 F7"/>
@@ -767,10 +767,11 @@
 							<Property key="TextColour" value="0.6 1.0 1.0"/>
 							<Property key="Caption" value="#{Size}"/>
 						</Widget>
-						<!-- <Widget type="Button" skin="CheckBox" position="32 96 140 24" name="MiniZoom">
-							<Property key="Caption" value="#{MinimapZoom} -"/>
+						<!-- <Widget type="Button" skin="CheckBox" position="32 96 140 24" name="MiniZoom"> -->
+						<Widget type="TextBox" skin="TextBox" position="232 96 140 24" name="MiniZoom">
+							<Property key="Caption" value="#{MinimapZoom}"/>
 							<Property key="TextColour" value="0.5 0.9 0.9"/>
-						</Widget> -->
+						</Widget>
 						<Widget type="Button" skin="CheckBox" position="232 136 140 24" name="MiniRot">
 							<Property key="Caption" value="#{MinimapRotate}"/>
 							<Property key="TextColour" value="0.85 0.8 0.75"/>
@@ -789,6 +790,16 @@
 							<Property key="Caption" value="#{MinimapTerrain} ="/>
 							<Property key="TextColour" value="0.6 0.9 0.75"/>
 						</Widget> -->
+						<Widget type="TextBox" skin="TextBox" position="232 176 64 24">
+							<Property key="Caption" value="#{Layout}"/>
+							<Property key="TextColour" value="0.35 0.8 0.7"/>
+						</Widget>
+						<Widget type="TextBox" skin="TextBox" position="296 176 48 24" name="LayoutMiniVal">
+							<Property key="TextColour" value="0.4 0.8 0.6"/>
+						</Widget>
+						<Widget type="Slider" skin="Slider" position="344 176 216 16" name="LayoutMini">
+							<Property key="Colour" value="0.7 0.9 0.8"/>
+						</Widget>
 
 						<Widget type="Button" skin="CheckBox" position="32 256 364 24" name="ChkBeam">
 							<Property key="Caption" value="#{CheckBeam} #587858 shift-F6"/>

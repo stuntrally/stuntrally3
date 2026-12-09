@@ -37,7 +37,7 @@ using namespace Ogre;
 ///---------------------------------------------------------------------------------------------------------------
 //  ⏱️💫 Update HUD
 ///---------------------------------------------------------------------------------------------------------------
-void CHud::Update(int carId, float time)
+void CHud::Update(int carId, float dt)
 {
 	if (!pSet->hud_on)  return;
 	// if (carId >= app->carModels.size())
@@ -84,7 +84,7 @@ void CHud::Update(int carId, float time)
 
 	///  multiplayer
 	if (app->mClient)
-		UpdMultiplayer(app->gui, cnt, time);
+		UpdMultiplayer(app->gui, cnt, dt);
 
 
 	///  opponents list
@@ -94,12 +94,12 @@ void CHud::Update(int carId, float time)
 
 
 	///  gear, vel texts
-	UpdCarTexts(carId, h, time, pCar);
+	UpdCarTexts(carId, h, dt, pCar);
 
 	
 	///  Times, race pos
 	if (pSet->show_times && pCar)
-		UpdTimes(carId, h, time, pCar, pCarM);
+		UpdTimes(carId, h, dt, pCar, pCarM);
 
 
 	//  camera cur
@@ -244,7 +244,7 @@ void CHud::UpdRotElems(int baseCarId, int carId, float vel, float rpm)
 	}
 	    
     //  ⏲️ rpm,vel needles
-    const float r = 0.55f, v = 0.85f;
+    const float r = h.scRpm, v = h.scVel;
 	const bool bRpm = app->carModels[id]->hasRpm();
 
 	//  rpm,vel gauges backgr

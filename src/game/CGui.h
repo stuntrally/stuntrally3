@@ -313,7 +313,7 @@ public:
 	//  🌍 Minimap
 	CK(Minimap);  void chkMiniUpd(Ck*);
 	Ck ckMiniZoom, ckMiniRot, ckMiniTer, ckMiniBorder;
-	SV svSizeMinimap, svZoomMinimap;
+	SV svSizeMinimap, svZoomMinimap, svLayoutMini;
 	void slHudSize(SV*), slHudCreate(SV*);
 
 	//  🎥 Camera

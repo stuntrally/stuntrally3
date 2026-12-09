@@ -51,15 +51,37 @@ void CHud::Size()
 		asp = wx/wy;
 
 		//  ⏲️ gauges
-		Real xcRpm=0.f,ycRpm=0.f, xcRpmL=0.f,
+		Real xcRpm=0.f,ycRpm=0.f, xcRpmL=0.f,  //L boost,dmg
 			 xcVel=0.f,ycVel=0.f, ygMax=0.f, xBFuel=0.f;  // -1..1
 		{
-			Real sc = pSet->size_gauges * dim.avgsize1;
+			Real sc = pSet->size_gauges * dim.avgsize1, yb = -dim.bottom1;
 			Real spx = sc * 1.1f, spy = spx*asp;
-			xcRpm = dim.right1 - spx*0.5f;  ycRpm = -dim.bottom1 + spy*2.f;
-			xcRpmL= dim.right1 - spx;
-			xcVel = dim.right1 - spx;       ycVel = -dim.bottom1 + spy*0.9f;
-			ygMax = ycVel - sc;  xBFuel = xcVel - sc;
+
+			switch (pSet->gauges_layout)
+			{
+			case 2:  // center both  Oo
+				xcRpm = 0.f;  ycRpm = yb + spy*0.9f;
+				xcRpmL= -spx*0.2f;
+				xcVel = 0.f;  ycVel = yb + spy*0.9f;
+				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
+				h.scRpm = 0.55f;  h.scVel = 0.85f;
+				break;
+			case 1:  // center  o o
+				xcRpm = -spx*0.7f;  ycRpm = yb + spy*0.9f;
+				xcRpmL= -spx;
+				xcVel = +spx*0.7f;  ycVel = yb + spy*0.9f;
+				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
+				h.scRpm = 0.85f;  h.scVel = 0.85f;
+				break;
+			default:
+			case 0:  // right  O^  old
+				xcRpm = dim.right1 - spx*0.5f;  ycRpm = yb + spy*2.f;
+				xcRpmL= dim.right1 - spx;
+				xcVel = dim.right1 - spx;       ycVel = yb + spy*0.9f;
+				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
+				h.scRpm = 0.55f;  h.scVel = 0.85f;
+				break;
+			}
 
 			// LogO(toStr(c)+" =>  x "+fToStr(dim.left1)+"  "+fToStr(dim.right1)+"  y "+fToStr(dim.top1)+"  "+fToStr(dim.bottom1));
 			// LogO(toStr(c)+" =>  vel x "+fToStr(xcVel)+" y "+fToStr(ycVel)+"  rpm x "+fToStr(xcRpm)+" y "+fToStr(ycRpm));
@@ -71,8 +93,23 @@ void CHud::Size()
 		//  🌍 minimap
 		Real sc = pSet->size_minimap * dim.avgsize1;
 		const Real marg = 1.3f; //1.05f;  // from border
-		Real fMiniX = dim.left1 + sc * marg;  //(dim.right - sc * marg);
-		Real fMiniY =-dim.bottom1 + sc*asp * marg;  //-dim.top - sc*asp * marg;
+		Real fMiniX, fMiniY;
+		switch (pSet->layout_minimap)
+		{
+		case 1:
+			fMiniX = 0.f;  // center
+			fMiniY =-dim.top1 - sc*asp * marg;  // top
+			break;
+		case 2:
+			fMiniX = dim.right1 - sc * marg;  // right
+			fMiniY =-dim.top1 - sc*asp * marg;  // top
+			break;
+		default:
+		case 0:
+			fMiniX = dim.left1 + sc * marg;  // left  old
+			fMiniY =-dim.bottom1 + sc*asp * marg;  // bottom
+			break;
+		}
 		Real miniTopY = fMiniY + sc*asp;
 
 		if (h.ndMap)

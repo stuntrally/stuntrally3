@@ -140,11 +140,12 @@ void SETTINGS::Serialize(bool w, CONFIGFILE & c)
 	Param(c,w, "gui.paint_filter", paint_filter);
 	//  🎚️ hud size
 	Param(c,w, "hud_size.gauges", size_gauges);			Param(c,w, "hud_size.arrow", size_arrow);
+	Param(c,w, "hud_size.gauges_type", gauges_type);	Param(c,w, "hud_size.gauges_layout", gauges_layout);
+
 	Param(c,w, "hud_size.minimap", size_minimap);		Param(c,w, "hud_size.minipos", size_minipos);
 	Param(c,w, "hud_size.mini_zoom", zoom_minimap);		Param(c,w, "hud_size.mini_zoomed", mini_zoomed);
 	Param(c,w, "hud_size.mini_rotated", mini_rotated);	Param(c,w, "hud_size.mini_terrain", mini_terrain);
-	Param(c,w, "hud_size.mini_border", mini_border);
-	Param(c,w, "hud_size.gauges_type", gauges_type);	//Param(c,w, "hud_size.gauges_layout", gauges_layout);
+	Param(c,w, "hud_size.mini_border", mini_border);	Param(c,w, "hud_size.layout_minimap", layout_minimap);
 	//  🎥 camera
 	Param(c,w, "hud_size.cam_loop_chng", cam_loop_chng);	Param(c,w, "hud_size.cam_in_loop", cam_in_loop);
 	Param(c,w, "hud_size.fov", fov_min);					Param(c,w, "hud_size.fov_boost", fov_boost);
