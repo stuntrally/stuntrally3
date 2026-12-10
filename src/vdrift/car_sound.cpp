@@ -42,7 +42,7 @@ bool CAR::LoadSounds(const std::string & carpath)
 	//  gear shift
 	s.gearChg = snd->createInstance(dynamics.gear_sound);  s.gearChg->set2D(ss);
 
-	//  ⚫ wheels, tires
+	//  🛞 wheels, tires
 	int i;  float fw = numWheels;
 	for (i = 0; i < numWheels; ++i)
 	{
@@ -247,7 +247,7 @@ void CAR::UpdateSounds(float dt)
 			if (dynamics.whP[w] >= 1)  mud = true;
 		}
 
-		//  ⚫ wheels in mud, spinning intensity
+		//  🛞 wheels in mud, spinning intensity
 		float mudSpin = 0.f;
 		for (int w=0; w < numWheels; ++w)
 		{
@@ -350,7 +350,7 @@ if (bSound)
 	}
 
 
-	///  ⚫ Tires  oooo
+	///  🛞 Tires  oooo
 	for (int i = 0; i < numWheels; ++i)
 	{
 		Vector3 wh = Axes::toOgre(whPos[i]);

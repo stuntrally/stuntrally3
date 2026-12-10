@@ -398,7 +398,7 @@ void CHud::Create()
 		cm->updLap = true;  cm->fLapAlpha = 1.f;
 	}
 
-	///  ⚫ tire vis circles  + + + +
+	///  🛞 tire vis circles  + + + +
 	asp = float(app->mWindow->getWidth()) / float(app->mWindow->getHeight());
 
 	if (pSet->car_tirevis)

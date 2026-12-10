@@ -385,7 +385,7 @@ void CarModel::Update(PosInfo& posInfo, PosInfo& posInfoCam, float time)
 			pe->setEmissionRate(0.f);
 	}
 
-	//  ⚫💭 wheels  ------------------------------------------------------------------------
+	//  🛞💭 wheels  ------------------------------------------------------------------------
 	for (w=0; w < numWheels; ++w)
 	{
 		float wR = whRadius[w];
@@ -416,7 +416,7 @@ void CarModel::Update(PosInfo& posInfo, PosInfo& posInfoCam, float time)
 			//LogO(" slide:"+fToStr(slide,3,5)+" squeal:"+fToStr(squeal,3,5));
 		float onGr = slide < 0.f ? 0.f : 1.f;  // ground
 
-		//  ⚫🌡️ wheel temp
+		//  🛞🌡️ wheel temp
 		whTemp[w] += std::min(12.f, std::max(0.f, squeal*8 - slide*2 + squeal*slide*2)*time);
 		whTemp[w] = std::min(1.5f, whTemp[w]);  ///*
 		whTemp[w] -= time*7.f;  if (whTemp[w] < 0.f)  whTemp[w] = 0.f;
@@ -544,11 +544,11 @@ void CarModel::Update(PosInfo& posInfo, PosInfo& posInfoCam, float time)
 		}
 	}
 	
-	//  ⚫📉  surf info
+	//  🛞📉  surf info
 	UpdWhTerMtr();
 	
 	
-	//  ⚫🔴  update brake disc meshes orientation
+	//  🛞🔴  update brake disc meshes orientation
 	for (w=0; w < numWheels; ++w)
 	if (ndBrake[w])
 	{
@@ -662,7 +662,7 @@ void CarModel::UpdParsTrails(bool visible)
 }
 
 
-///  ⚫📉  to display info on wheel surfaces
+///  🛞📉  to display info on wheel surfaces
 //-------------------------------------------------------------------------------------------------------
 void CarModel::UpdWhTerMtr()
 {

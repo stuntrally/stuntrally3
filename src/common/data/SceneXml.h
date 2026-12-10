@@ -101,7 +101,7 @@ public:
 	ReverbsXml* pReverbsXml =0;  //! set this after Load
 	
 
-	//  ⚫💭  wheel particle types
+	//  🛞💭  wheel particle types
 	Ogre::String  sParDust, sParMud, sParSmoke,  // todo: auto create from presets.xml
 		sFluidWater, sFluidMud, sFluidMudSoft;  // fluids  todo: auto from fluids.xml
 	

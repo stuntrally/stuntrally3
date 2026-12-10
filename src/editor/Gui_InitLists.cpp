@@ -184,7 +184,7 @@ void CGui::InitGuiLists()
 	AddPath("/trees");
 
 
-	//---------------------  ⚫💭 Surfaces  ---------------------
+	//---------------------  🛞💭 Surfaces  ---------------------
 	surfList = fLi("SurfList");  Lev(surfList, Surf);
 	for (n=0; n < 4; ++n)  surfList->addItem("#80FF00"+TR("#{Layer} ")+toStr(n));
 	for (n=0; n < 4; ++n)  surfList->addItem("#FFB020"+TR("#{Road} ")+toStr(n));

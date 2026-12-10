@@ -292,7 +292,7 @@ void CarModel::LoadConfig(const string & pathCar)
 	cf.GetParam("driver.dist", camDist);
 
 
-	//  ⚫ tire params
+	//  🛞 tire params
 	float val;
 	bool both = cf.GetParam("tire-both.radius", val);
 
@@ -312,7 +312,7 @@ void CarModel::LoadConfig(const string & pathCar)
 		whWidth[wl] = width;  whWidth[wr] = width;
 	}
 	
-	//  ⚫ wheel pos
+	//  🛞 wheel pos
 	//  for track's ghost or garage view
 	int version = 2;
 	cf.GetParam("version", version);

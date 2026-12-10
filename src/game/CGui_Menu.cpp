@@ -191,7 +191,7 @@ void CGui::tabMainMenu(Tab tab, size_t id)
 }
 
 
-//  🔁⚫ Game Simulation change  Race menu
+//  🔁🛞 Game Simulation change  Race menu
 //---------------------------------------------------------
 void CGui::comboSim(Cmb cmb, size_t val)
 {

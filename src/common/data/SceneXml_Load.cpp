@@ -512,7 +512,7 @@ bool Scene::LoadTerData(String file, TerData& td, XMLElement* e)
 		a = u->Attribute("scale");	if (a)  l->tiling = s2r(a);
 		a = u->Attribute("surf");	if (a)  l->surfName = String(a);
 
-		a = u->Attribute("dust");	if (a)  l->dust = s2r(a);  // ⚫💭
+		a = u->Attribute("dust");	if (a)  l->dust = s2r(a);  // 🛞💭
 		a = u->Attribute("dustS");	if (a)  l->dustS = s2r(a);
 		a = u->Attribute("mud");	if (a)  l->mud = s2r(a);
 		a = u->Attribute("smoke");	if (a)  l->smoke = s2r(a);
@@ -548,7 +548,7 @@ bool Scene::LoadTerData(String file, TerData& td, XMLElement* e)
 	}
 	td.UpdLayers();
 
-	u = e->FirstChildElement("par");  // ⚫💭
+	u = e->FirstChildElement("par");  // 🛞💭
 	if (u)
 	{	a = u->Attribute("dust");	if (a)  sParDust = String(a);
 		a = u->Attribute("mud");	if (a)  sParMud = String(a);

@@ -164,7 +164,7 @@ void CGui::InitGuiCar()
 
 
 
-	///  ⚫ tire graphs
+	///  🛞 tire graphs
 	//------------------------------------------------------------
 	sv= &svTC_r;	sv->Init("TC_r",	&pSet->tc_r,  0.5f, 2.f, 1.5f, 1,4);	sv->DefaultF(1.f);
 	sv= &svTC_xr;	sv->Init("TC_xr",	&pSet->tc_xr, 0.f, 5.f,  1.5f, 1,4);	sv->DefaultF(1.f);

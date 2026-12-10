@@ -393,7 +393,7 @@ void CarModel::Create()
 			CreateLight(ndCar, LI_Under, pos, cu, 1.f);  //💡
 	}
 
-	//  ⚫ wheels  ----------------------
+	//  🛞 wheels  ----------------------
 	int w2 = numWheels==2 ? 1 : 2;
 	for (int w=0; w < numWheels; ++w)
 	{
@@ -566,7 +566,7 @@ void CarModel::Create()
 						ColourValue(thrustClr[0], thrustClr[1], thrustClr[2]), 1.f);  //💡
 		}	}
 
-		///  ⚫💭 wheel emitters  ------------------------
+		///  🛞💭 wheel emitters  ------------------------
 		if (!ghost)
 		{
 			const static String sPar[PAR_ALL] = {

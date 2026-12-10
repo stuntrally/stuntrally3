@@ -317,7 +317,7 @@ void App::update( float dt )
 		}
 
 
-		//  ⚫📉
+		//  🛞📉
 		bool tireEd = updateTireEdit();
 		
 
@@ -336,7 +336,7 @@ void App::update( float dt )
 }
 
 
-//  ⚫📉 Tire Edit keys  max 4 wheels
+//  🛞📉 Tire Edit keys  max 4 wheels
 //...................................................................
 bool App::updateTireEdit()
 {

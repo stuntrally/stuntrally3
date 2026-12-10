@@ -191,7 +191,7 @@ public:
 	void CreateGraphs(), DestroyGraphs();
 	void UpdateGraphs(), GraphsNewVals();
 
-	///  ⚫📉 tire edit
+	///  🛞📉 tire edit
 	const static int TireNG;
 	int iEdTire = 0, iTireLoad = 0, iUpdTireGr = 0;
 	int iCurLat = 0, iCurLong = 0, iCurAlign = 0;

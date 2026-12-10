@@ -96,7 +96,7 @@ void CGui::SetGuiFromXmls()
 	SldUpd_Game();
 	UpdEdInfo();
 	
-	//  ⚫💭 Surface
+	//  🛞💭 Surface
 	//-----------------------------------------------
 	UpdSurfList();
 	listSurf(surfList, idSurf);

@@ -216,7 +216,7 @@ bool Scene::SaveXml(String file)
 					tex->SetAttribute("mud",	toStrC( l->mud ));   \
 					tex->SetAttribute("smoke",	toStrC( l->smoke )); \
 					tex->SetAttribute("tclr",	l->tclr.Save().c_str() );
-				setDmst();  // ⚫💭
+				setDmst();  // 🛞💭
 				if (l->fDamage > 0.f)
 					tex->SetAttribute("dmg",	toStrC( l->fDamage ));
 
@@ -255,7 +255,7 @@ bool Scene::SaveXml(String file)
 				ter->InsertEndChild(tex);
 			}
 			
-			XMLElement* par = xml.NewElement("par");  // ⚫💭 surface par
+			XMLElement* par = xml.NewElement("par");  // 🛞💭 surface par
 				par->SetAttribute("dust",	sParDust.c_str());
 				par->SetAttribute("mud",	sParMud.c_str());
 				par->SetAttribute("smoke",	sParSmoke.c_str());

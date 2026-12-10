@@ -310,7 +310,7 @@ void App::keyPressed(const SDL_KeyboardEvent &arg)
 		default:  break;
 	}
 
-	///  ⚫📉 Tire edit
+	///  🛞📉 Tire edit
 	if (pSet->graphs_type == Gh_TireEdit || pSet->graphs_type == Gh_Tires4Edit && !tweak)
 	{
 		int& iCL = iEdTire==1 ? iCurLong : (iEdTire==0 ? iCurLat : iCurAlign);
@@ -440,7 +440,7 @@ void App::keyPressed(const SDL_KeyboardEvent &arg)
 				if (!shift)	gui->ckMinimap.Invert();
 				return;
 
-			case key(F9):	//  ⚫ car dbg
+			case key(F9):	//  🛞 car dbg
 				if (ctrl)	gui->ckTireVis.Invert(); else
 				if (alt)	gui->ckCarDbgSurf.Invert(); else
 				if (shift)	gui->ckCarDbgTxt.Invert();

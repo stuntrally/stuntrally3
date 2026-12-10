@@ -183,7 +183,7 @@ void App::CreateGraphs()
 			graphs.push_back(gv);
 		}	break;
 		
-	case Gh_TireSlips:   //  ⚫ tire
+	case Gh_TireSlips:   //  🛞 tire
 	case Gh_Suspension:	 //  🪜 susp
 		for (i=0; i < nWh * 2; ++i)
 		{
@@ -209,7 +209,7 @@ void App::CreateGraphs()
 		}	break;
 
 
-	case Gh_TireEdit:  //  ⚫📉 tires edit pacejka
+	case Gh_TireEdit:  //  🛞📉 tires edit pacejka
 		for (j=0; j < 4; ++j)  // lat,long x2 for ref
 		for (i=0; i < TireNG; ++i)
 		{
@@ -235,7 +235,7 @@ void App::CreateGraphs()
 		tireEdit = true;
 		break;
 
-	case Gh_Tires4Edit:  //  ⚫📉4 all tires pacejka vis,edit
+	case Gh_Tires4Edit:  //  🛞📉4 all tires pacejka vis,edit
 		for (i=0; i < nWh * 2; ++i)
 		{
 			gv = new GraphView(scm,mWindow,mGui);
@@ -344,7 +344,7 @@ void App::CreateGraphs()
 	default:  break;
 	}
 
-	if (tireEdit)  // ⚫📉
+	if (tireEdit)  // 🛞📉
 	{
 		//  edit vals area
 		gv = new GraphView(scm,mWindow,mGui);
@@ -508,7 +508,7 @@ void CAR::GraphsNewVals(double dt)		 // CAR
 					(float)v[i] * 3.f + 0.5f)));
 		}	break;
 		
-	case Gh_TireSlips:  //  ⚫ tire slide,slip
+	case Gh_TireSlips:  //  🛞 tire slide,slip
 		if (gsi >= nWh*2)
 		for (int i=0; i < nWh; ++i)
 		{
@@ -670,7 +670,7 @@ void CAR::GraphsNewVals(double dt)		 // CAR
 		}	break;
 		
 
-	case Gh_TireEdit:  //  ⚫📉 tire pacejka
+	case Gh_TireEdit:  //  🛞📉 tire pacejka
 	//. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 	{	static int ii = 0;  ++ii;  // skip upd cntr
 		const int im = pApp->iUpdTireGr > 0 ? 2 : 8;  // faster when editing val
@@ -764,7 +764,7 @@ void CAR::GraphsNewVals(double dt)		 // CAR
 	}	tireEdit = true;
 	break;
 	
-	case Gh_Tires4Edit:  //  ⚫📉4 all tires pacejka vis, edit
+	case Gh_Tires4Edit:  //  🛞📉4 all tires pacejka vis, edit
 	//. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 	if (gsi >= nWh * 2)
 	{	static int ii = 0;  ++ii;  // skip upd cntr

@@ -123,7 +123,7 @@ public:
 	Btn bchAbs =0, bchTcs =0;
 	void chkAbs(WP), chkTcs(WP);
 
-	//  ⚫ gui car tire set gravel/asphalt
+	//  🛞 gui car tire set gravel/asphalt
 	int iTireSet = 0;
 	void tabTireSet(Tab, size_t);
 	void SldUpd_TireSet();
@@ -237,7 +237,7 @@ public:
 	Tab tabTweak =0, tabEdCar =0;
 	void tabCarEdChng(Tab, size_t), tabTweakChng(Tab, size_t);
 
-	///  ⚫ Tire
+	///  🛞 Tire
 	Ed edTweakTireSet =0;  void editTweakTireSet(Ed);
 	Li liTwkTiresUser =0, liTwkTiresOrig =0;
 	void listTwkTiresUser(Li, size_t), listTwkTiresOrig(Li, size_t);

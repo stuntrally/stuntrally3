@@ -157,7 +157,7 @@ bool GAME::LoadAllSurfaces()
 }
 
 
-///  ⚫ Tires  all in data/carsim/normal/tires/*.tire
+///  🛞 Tires  all in data/carsim/normal/tires/*.tire
 //------------------------------------------------------------------------------------------------------------------------------
 bool GAME::LoadTire(CARTIRE& ct, string path, string& file)
 {

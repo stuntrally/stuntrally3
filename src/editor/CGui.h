@@ -239,7 +239,7 @@ public:
 	void btnNrandom(WP), btnNswap(WP);
 
 	
-	//  ⚫💭 Ter Particles
+	//  🛞💭 Ter Particles
 	SV svLDust, svLDustS, svLMud, svLSmoke;  Img clrTrail =0;
 	void SldUpd_Surf();
 	Cmb cmbParDust =0, cmbParMud =0, cmbParSmoke =0;  void comboParDust(CMB);
@@ -333,7 +333,7 @@ public:
 	void editRoad(Ed);
 
 	
-	//  ⚫💭 Surfaces  --------------------
+	//  🛞💭 Surfaces  --------------------
 	int idSurf = 0;  // help var
 	struct TerLayer* GetTerRdLay();
 

@@ -370,7 +370,7 @@ struct MyRayResultCallback : public btCollisionWorld::RayResultCallback
 				return 1.0;
 
 			//  always ignore:
-			//  ⚫ wheel triggers
+			//  🛞 wheel triggers
 			if (sd->type == ST_Wheel)  // && (obj->getCollisionFlags() & btCollisionObject::CF_NO_CONTACT_RESPONSE))
 				return 1.0;
 

@@ -112,7 +112,7 @@ public:
 	thruster[PAR_THRUST];
 
 
-	// ⚫💭 for tire trails
+	// 🛞💭 for tire trails
 	std::vector<float> whRadius, whWidth;
 	std::vector<MATHVECTOR<float,3>> whPos;
 	QUATERNION<float> qFixWh[2];
@@ -240,7 +240,7 @@ public:
 	void UpdParsTrails(bool visible=true);
 
 
-	//  ⚫ Wheels, Nodes  --------
+	//  🛞 Wheels, Nodes  --------
 	std::vector<Ogre::SceneNode*> ndWh, ndWhE, ndBrake;
 	
 	//  ⛰️ track surface for wheels

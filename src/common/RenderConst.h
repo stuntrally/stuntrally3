@@ -53,7 +53,7 @@ const Ogre::uint8
 	RQG_Ghost        = RQ_GlassV2 +7,   // markers, debug
 
 	//  💭 particles, alpha
-	RQG_CarParticles = RQ_GlassV1 +3,   // ⚫💭 v1  from wheels, after trails
+	RQG_CarParticles = RQ_GlassV1 +3,   // 🛞💭 v1  from wheels, after trails
 	RQG_Weather      = RQ_GlassV1 +5,   // 🌧️ v1  rain, clouds, smoke etc
 
 	//  ⏲️ Hud
@@ -98,7 +98,7 @@ const Ogre::uint32
 	RV_SkyCubeRefl  = 0x00000400,  // ⛅🔮 sky for dynamic refl car,metals,etc
 	RV_Fluid        = 0x00000002, //0x01000000,
   
-	RV_Car          = 0x00000080,  // 🚗⚫ car,interior, tires  in game  (hide in reflection render)
+	RV_Car          = 0x00000080,  // 🚗🛞 car,interior, tires  in game  (hide in reflection render)
 	RV_CarGlass     = 0x00000040,  // 🚗🪟 car glass in game  (hide for in car camera)
 	RV_Particles    = RV_Car,
 

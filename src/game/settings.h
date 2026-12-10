@@ -13,8 +13,8 @@ enum eGraphType  {
 	Gh_Sound,   // 🔊
 	Gh_Checks,  // 🔵
 	Gh_Suspension, // 🪜
-	Gh_TireSlips,  // ⚫
-	Gh_TireEdit, Gh_Tires4Edit, // ⚫📉
+	Gh_TireSlips,  // 🛞
+	Gh_TireEdit, Gh_Tires4Edit, // 🛞📉
 	Gh_Diffs,
 	Gh_TorqueCurve, Gh_Engine,  // 📈
 	Gh_Clutch,
@@ -174,7 +174,7 @@ public:
 	float perf_speed = 100000.f;  // other
 	int thread_sleep = 5; //, gui_sleep;
 
-	//  ⚫📉 tire graphs vis
+	//  🛞📉 tire graphs vis
 	float tc_r = 6000.f, tc_xr = 1.f;  // tire circles max
 	float te_yf = 8000.f, te_xfx = 12.f, te_xfy = 160.f, te_xf_pow = 1.f;  // tire edit max
 	bool te_reference = 0, te_common = 1;

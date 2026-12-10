@@ -616,7 +616,7 @@ void CGui::btnNswap(WP wp)
 }
 
 
-///  ⚫💭 Terrain Particles  -----------------------------
+///  🛞💭 Terrain Particles  -----------------------------
 //
 void CGui::comboParDust(Cmb cmb, size_t val)  // par type
 {

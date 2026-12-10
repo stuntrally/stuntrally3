@@ -458,7 +458,7 @@ void CGui::InitGui()
 	Btn("TerLNrandom", btnNrandom);
 	Btn("TerLNswap", btnNswap);
 	
-	//  ⚫💭 particles
+	//  🛞💭 particles
 	sv= &svLDust;   sv->Init("LDust",  &f, 0.f,1.f);  sv->DefaultF(0.f);
 	sv= &svLDustS;  sv->Init("LDustS", &f, 0.f,1.f);  sv->DefaultF(0.f);
 	sv= &svLMud;    sv->Init("LMud",   &f, 0.f,1.f);  sv->DefaultF(0.f);

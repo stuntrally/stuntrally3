@@ -18,7 +18,7 @@ struct PosInfo
 	bool bNew;  //  new posinfo available for Update
 	//  🚗 car
 	Ogre::Vector3 pos, carY;  // init in ctor
-	//  ⚫ wheel
+	//  🛞 wheel
 	const static int W = MAX_WHEELS;
 	Ogre::Vector3 whPos[W];
 	Ogre::Quaternion rot, whRot[W];
