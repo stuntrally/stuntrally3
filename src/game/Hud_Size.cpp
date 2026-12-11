@@ -50,7 +50,7 @@ void CHud::Size()
 		float wx = app->mWindow->getWidth(), wy = app->mWindow->getHeight();
 		asp = wx/wy;
 
-		//  ⏲️ gauges
+		//  ⏲️ gauges  -------------------------------------------------------
 		Real xcRpm=0.f,ycRpm=0.f, xcRpmL=0.f,  //L boost,dmg
 			 xcVel=0.f,ycVel=0.f, ygMax=0.f, xBFuel=0.f;  // -1..1
 		{
@@ -59,27 +59,68 @@ void CHud::Size()
 
 			switch (pSet->gauges_layout)
 			{
-			case 2:  // center both  Oo
-				xcRpm = 0.f;  ycRpm = yb + spy*0.9f;
-				xcRpmL= -spx*0.2f;
-				xcVel = 0.f;  ycVel = yb + spy*0.9f;
+			case 5:  // center mini  . .  txt
+				xcRpmL= -spx*1.1f;
+				xcRpm = -spx*0.3f;  ycRpm = yb + spy*0.2f;
+				xcVel = +spx*0.3f;  ycVel = yb + spy*0.2f;
+				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
+				h.scRpm = 0.35f;  h.scVel = 0.35f;
+				h.txVelH  = 100.f;  h.txVelX  = 120;  h.txVelY  = 110;
+				h.txGearH = 110.f;  h.txGearX =-140;  h.txGearY = -80;
+				h.txDmgX = -10;  h.txDmgY = 76;
+				break;
+			case 4:  // both center  O
+				xcRpmL= -spx*0.8f;
+				xcRpm = 0.f;  ycRpm = yb + spy*0.5f;
+				xcVel = 0.f;  ycVel = yb + spy*0.5f;
 				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
 				h.scRpm = 0.55f;  h.scVel = 0.85f;
+				h.txVelH  = 60.f;  h.txVelX  = 120;  h.txVelY  = 80;
+				h.txGearH = 90.f;  h.txGearX = -10;  h.txGearY = 0;
+				h.txDmgX = 30;  h.txDmgY = 50;
 				break;
-			case 1:  // center  o o
-				xcRpm = -spx*0.7f;  ycRpm = yb + spy*0.9f;
-				xcRpmL= -spx;
-				xcVel = +spx*0.7f;  ycVel = yb + spy*0.9f;
+			case 3:  // left  o o
+				xcRpmL= dim.left1 +spx*2.6f;
+				xcRpm = dim.left1 +spx*2.1f;  ycRpm = yb + spy*0.6f;
+				xcVel = dim.left1 +spx*0.7f;  ycVel = yb + spy*0.6f;
 				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
 				h.scRpm = 0.85f;  h.scVel = 0.85f;
+				h.txVelH  = 72.f;   h.txVelX  = 0;  h.txVelY  = 80;
+				h.txGearH = 106.f;  h.txGearX = 0;  h.txGearY = 2;
+				h.txDmgX  = 160;  h.txDmgY = 70;
+				break;
+			case 2:  // separate  o  o  old2
+				xcRpmL= dim.right1 - spx;
+				xcRpm = dim.left1 + spx*0.8f;  ycRpm = yb + spy*0.7f;
+				xcVel = dim.right1 -spx*0.8f;  ycVel = yb + spy*0.7f;
+				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
+				h.scRpm = 0.85f;  h.scVel = 0.85f;
+				h.txVelH  = 72.f;   h.txVelX  = 0;   h.txVelY  = 80;
+				h.txGearH = 106.f;  h.txGearX =-10;  h.txGearY = 22;
+				h.txDmgX  =-90;  h.txDmgY = 60;  // left
+				break;
+			case 1:  // center  o o
+				xcRpmL= -spx*1.1f;
+				xcRpm = -spx*0.7f;  ycRpm = yb + spy*0.6f;
+				xcVel = +spx*0.7f;  ycVel = yb + spy*0.6f;
+				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
+				h.scRpm = 0.85f;  h.scVel = 0.85f;
+				h.txVelH  = 72.f;   h.txVelX  = 0;  h.txVelY  = 81;
+				h.txGearH = 106.f;  h.txGearX =-10;  h.txGearY = 2;
+				h.txDmgX  =-60;  h.txDmgY = 60;  // left
+				// h.txDmgX  = 540;  h.txDmgY = 10;  // r-
+				// h.txDmgX  = 260;  h.txDmgY = 60;  // mid-
 				break;
 			default:
-			case 0:  // right  O^  old
-				xcRpm = dim.right1 - spx*0.5f;  ycRpm = yb + spy*2.f;
+			case 0:  // right  o^  old3
 				xcRpmL= dim.right1 - spx;
+				xcRpm = dim.right1 - spx*0.5f;  ycRpm = yb + spy*2.f;
 				xcVel = dim.right1 - spx;       ycVel = yb + spy*0.9f;
 				ygMax = ycVel - sc;  xBFuel = xcVel - sc;
 				h.scRpm = 0.55f;  h.scVel = 0.85f;
+				h.txVelH  = 72.f;   h.txVelX  = 0;  h.txVelY  = 21;
+				h.txGearH = 106.f;  h.txGearX = 0;  h.txGearY = 22;
+				h.txDmgX  = 0;  h.txDmgY = 10;
 				break;
 			}
 
@@ -90,7 +131,7 @@ void CHud::Size()
 			h.fScale = sc;
 		}
 		
-		//  🌍 minimap
+		//  🌍 minimap  -------------------------------------------------------
 		Real sc = pSet->size_minimap * dim.avgsize1;
 		const Real marg = 1.3f; //1.05f;  // from border
 		Real fMiniX, fMiniY;
@@ -101,7 +142,7 @@ void CHud::Size()
 			fMiniY =-dim.top1 - sc*asp * marg;  // top
 			break;
 		case 2:
-			fMiniX = dim.right1 - sc * marg;  // right
+			fMiniX = dim.right1 - sc * marg;  // right  //todo move lap result
 			fMiniY =-dim.top1 - sc*asp * marg;  // top
 			break;
 		default:
@@ -117,6 +158,8 @@ void CHud::Size()
 			h.ndMap->setPosition(Vector3(fMiniX,fMiniY,0.f));
 		}
 	
+		//  texts  -------------------------------------------------------
+
 		//  current viewport  min,max x,y in pixels  0..1 * wx,wy
 		int xMin = dim.left0* wx, xMax = dim.right0 * wx,
 			yMin = dim.top0 * wy, yMax = dim.bottom0* wy;
@@ -124,14 +167,19 @@ void CHud::Size()
 
 		if (!h.txVel)  continue;
 
-		//  positioning, min yMax - dont go below viewport bottom
+		//  positioning,  min yMax - dont go below viewport bottom
 		int vv = pSet->gauges_type > 0 ? -45 : 40;
-		int gx = (xcRpm+1.f)*0.5f*wx - 10, gy = (-ycRpm+1.f)*0.5f*wy +22;
-		int gxL=(xcRpmL+1.f)*0.5f*wx - 10;
-		int vx = (xcVel+1.f)*0.5f*wx + vv, vy = std::min(yMax -21, my - 15);
-		int bx =(xBFuel+1.f)*0.5f*wx - 10, by = std::min(yMax -36, my + 5);
-			vx = std::min(vx, xMax -100);
-			bx = std::min(bx, xMax -180);  // not too near to vel
+		int gx =  (xcRpm+1.f)*0.5f*wx - 10 + h.txGearX,
+			gy = (-ycRpm+1.f)*0.5f*wy + h.txGearY,  // gear
+			gxL= (xcRpmL+1.f)*0.5f*wx - 10;  // dmg, fuel
+
+		int vx =  (xcVel+1.f)*0.5f*wx + vv + h.txVelX,
+			vy =  std::fmin(yMax - h.txVelY, my - 15);  // vel
+			// bx = (xBFuel+1.f)*0.5f*wx - 10,
+			// by = std::min(yMax -36, my + 5);  // bottom
+		vx = std::min(vx, xMax -100);
+		// bx = std::min(bx, xMax -180);  // not too near to vel
+		int dx = h.txDmgX, dy = h.txDmgY;
 
 		//  ⏲️ gear, vel
 		const float f = 1.f; //pSet->font_hud * getHudScale();  //?-
@@ -147,17 +195,17 @@ void CHud::Size()
 		#endif
 
 		if (h.txDamage)  // 🔨
-		{	h.txDamage ->setPosition(gxL-83-72, gy+10-5);
-			h.icoDamage->setPosition(gxL-83+57, gy+10-5);
-			h.imgDamage->setPosition(gxL-83-26, gy+10-7);
+		{	h.txDamage ->setPosition(gxL-83-72 +dx, gy+10-5 +dy);
+			h.icoDamage->setPosition(gxL-83+57 +dx, gy+10-5 +dy);
+			h.imgDamage->setPosition(gxL-83-26 +dx, gy+10-7 +dy);
 		}
 		if (h.txBFuel)  // 💨
-		{	h.txBFuel ->setPosition(gxL-83-74, gy-60);
-			h.icoBFuel->setPosition(gxL-83+57, gy-60);
+		{	h.txBFuel ->setPosition(gxL-83-74 +dx, gy-60 +dy);
+			h.icoBFuel->setPosition(gxL-83+57 +dx, gy-60 +dy);
 			//h.icoBInf->setPosition(gxL-83+14,gy-60-5+2);
 		}
 
-		//  ⏱️ Times
+		//  ⏱️ Times  -------------------------------------------------------
 		// bool hasLaps = pSet->game.hasLaps();
 		const float t = pSet->font_times * getHudScale();
 		int w = 160 * t, tx = xMin + 40 * t, ty = yMin + 55 * t;  //40

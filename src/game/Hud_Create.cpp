@@ -142,6 +142,7 @@ void CHud::Create()
 
 		//  gear  text  ----
 		float f = pSet->font_hud * getHudScale();
+		float gf = h.txGearH/106.f * f, vf = h.txVelH/72.f * f;
 
 		h.parent = app->mGui->createWidget<Widget>("", 0,0,	wx, wy,
 			Align::Left,"Back","main"+s);
@@ -149,29 +150,33 @@ void CHud::Create()
 		if (cm->vType == V_Car)
 		{
 			h.bckGear = h.parent->createWidget<ImageBox>("ImageBox",
-				0,y, 79*f,102*f, Align::Left, "IGear"+s);
+				0,y, 79*gf, 102*gf,
+				Align::Left, "IGear"+s);
 			h.bckGear->setImageTexture("back_gear.png");
-			h.bckGear->setAlpha(0.7f);  //par
+			h.bckGear->setAlpha(h.txAlpha);
 
 			h.txGear = h.parent->createWidget<TextBox>("TextBox",
-				0,y, 65*f,90*f, Align::Left, "Gear"+s);  h.txGear->setVisible(false);
+				0,y, 65*gf, 90*gf,
+				Align::Left, "Gear"+s);  h.txGear->setVisible(false);
 			h.txGear->setFontName("DigGear");
-			h.txGear->setFontHeight(106 * f);  //par..
+			h.txGear->setFontHeight(h.txGearH * f);
 			h.txGear->setTextShadowColour(Colour::Black);  h.txGear->setTextShadow(true);
 		}
 		
 		//  vel  km/h  ----
 		h.bckVel = h.parent->createWidget<ImageBox>("ImageBox",
-			0,y, 184*f,84*f, Align::Left, "IVel"+s);
+			0,y, 184*vf, 84*vf,
+			Align::Left, "IVel"+s);
 		h.bckVel->setImageTexture("back_gear.png");
-		h.bckVel->setAlpha(0.7f);
+		h.bckVel->setAlpha(h.txAlpha);
 		
 		// h.txVel = h.bckVel->createWidget<TextBox>("TextBox",
 			// 10,5, 360,96, Align::Right, "Vel"+s);  h.txVel->setVisible(false);
 		h.txVel = h.parent->createWidget<TextBox>("TextBox",
-			0,y, 160*f,72*f, Align::Right, "Vel"+s);  h.txVel->setVisible(false);
+			0,y, 160*vf, 72*vf,
+			Align::Right, "Vel"+s);  h.txVel->setVisible(false);
 		h.txVel->setFontName("DigGear");
-		h.txVel->setFontHeight(72 * f);  //par
+		h.txVel->setFontHeight(h.txVelH * f);
 		//h.txVel->setInheritsAlpha(false);
 		h.txVel->setTextShadowColour(Colour::Black);  h.txVel->setTextShadow(true);
 
@@ -183,7 +188,7 @@ void CHud::Create()
 				0,y, 120,60, Align::Right, "Fuel"+s);  h.txBFuel->setVisible(false);
 			h.txBFuel->setTextAlign(Align::Right|Align::VCenter);
 			h.txBFuel->setFontName("DigGearSeg");
-			h.txBFuel->setFontHeight(44);
+			h.txBFuel->setFontHeight(44);  //par-
 			h.txBFuel->setTextColour(Colour(0.6,0.8,1.0));  //h.txBFuel->setTextShadow(true);
 
 			h.icoBFuel = h.parent->createWidget<ImageBox>("ImageBox",

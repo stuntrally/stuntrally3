@@ -1,10 +1,15 @@
 # Status
 
-*Post from forum.*  
-Status of the project etc.
+_Status of the project, tasks, links etc._
 
+## Update
 
-## ⚠️Development stopped, project status, tasks, links etc.
+Development somewhat resumed, since 2026-11-07.
+
+----
+### Old: development stopped
+
+Old *post from forum.*  
 
 Well just FYI, and in case it wasn't obvious. I'm not developing Stunt Rally (SR3) since last release 3.3 (end of 2024).  
 I did improve docs, other things in [Changelog](Changelog.md). There is a master/game server running, not sure.

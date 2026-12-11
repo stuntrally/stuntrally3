@@ -39,7 +39,7 @@ Legend:
 | 03 | 13 | 5 Large    | Editor   | 🎨Painting editor density   | 2022-07-07 | 0  | [link](#painting-in-editor)|
 |    |    |            |          |                             |            |    |                          |
 | 19 | 14 | 3 Medium   | Input    | Force feedback              | 2025-02-09 | 0  | [link](#force-feedback)  |
-| 18 | 14 | 4 Big      | GUI      | Hud layouts, tracks Gui     | 2024-08-23 | 30 | [link](#hud-layouts-tracks-gui)|
+| 18 | 14 | 4 Big      | GUI      | Hud layouts, tracks Gui     | 2026-12-09 | 60 | [link](#hud-layouts-tracks-gui)|
 |    |    |            |          |                             |            |    |                          |
 | 29 | 15 | 7 Enormous | Logic    | 📦**Content manager**       | 2024-12-28 | 1  | [link](#content-manager) |
 | 28 | 16 | 8 Gigantic | Game     | **AI opponents**            | 2024-12-28 | 0  | [link](#ai-opponents)    |

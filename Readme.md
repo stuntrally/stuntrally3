@@ -21,7 +21,7 @@
 
 ## 🗨️Feedback
 
-Since the project is inactive ([status](docs/status.md)), response may take long time or even not happen.
+Response may take long time (few days) or even not happen.
 
 🗨️[Matrix](https://matrix.org/) - **chat** room: #stuntrally:matrix.org -  (e.g. with [element app](https://element.io/download), or other [clients](https://matrix.org/ecosystem/clients/)) - *(preferred)*  
 
@@ -120,9 +120,9 @@ Details in [Tasks](docs/Tasks.md) and [Roadmap](docs/Roadmap.md) with missing fe
 
 ## 🛠️Developing
 
-Development has stopped, project status and info is in [status](docs/status.md).  
+Developing details for SR3 and its sources are in [Developing](docs/Developing.md).  
+Project status and info is in [status](docs/status.md).  
 
-Developing details for SR3, its sources and using Ogre-Next is in [Developing](docs/Developing.md).  
 Sources have emojis, [this file](/src/emojis.txt) lists all, for quick components guide, shortcuts used, etc.
 
 ------------------------------------------------------------------------------

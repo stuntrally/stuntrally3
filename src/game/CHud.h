@@ -82,7 +82,11 @@ public:
 		
 		//  gauges, center position . scale
 		Ogre::Vector2 vcRpm{0,0}, vcVel{0,0};  // -1..1
+		//  layout, params
 		Ogre::Real fScale = 0.19f, scRpm = 0.55f, scVel = 0.85f;
+		float txVelH  = 72.f,  txVelX  = 0, txVelY  = 21;
+		float txGearH = 106.f, txGearX = 0, txGearY = 22;
+		float txAlpha = 0.7f,  txDmgX  = 0, txDmgY = 10;
 
 		WP parent =0;
 		Hud();

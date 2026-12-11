@@ -3,6 +3,7 @@
 This section lists changes not yet released, but committed to repositories stuntrally3 and tracks3.  
 WIP means work in progress, unfinished, still being developed.
 
+
 - **25 New tracks**
 - 1 new car: [LF](../data/cars/_previews/LF.jpg)
 - New Gameplay: **Fields**🎆, on few SciFi tracks  
@@ -12,6 +13,7 @@ WIP means work in progress, unfinished, still being developed.
 - Renewed vehicle preview images
 - Hud
   - New **gauges** (for speed, rpm), recolored and with glow, now 14 total
+  - Gauges and minimap layouts - changeable location on screen
 - Gui
   - Track tab extended
     - added halfpipe % icon (green) above pipe (yellow), and on-pipe (red)
@@ -34,6 +36,7 @@ WIP means work in progress, unfinished, still being developed.
 - [multiplayer](Multiplayer.md) added new master/game server to [game config](../config/game-default.cfg) under [ network ]
   - updated Gui tab Server, with games lists
 - Updated translations: Russian, Finnish, German fixes
+
 
 ### Version 3.3 - 29.12.2024
 
@@ -71,6 +74,7 @@ WIP means work in progress, unfinished, still being developed.
     Global Illumination ([GI methods](https://ogrecave.github.io/ogre-next/api/latest/_gi_methods.html): IFD+VCT),
     on new Gui tab Advanced after Effects, has also debug visuals.
 - Changed to Inno Setup for Windows installer
+
 
 ### Version 3.2 - 23.09.2024
 
@@ -122,6 +126,7 @@ WIP means work in progress, unfinished, still being developed.
   - split all.material.json to many files
   - in data dir, added subdirs: models, textures etc
 
+
 ### Version 3.1 - 25.04.2024
 
 - Game
@@ -151,6 +156,7 @@ WIP means work in progress, unfinished, still being developed.
     - Vsync works immediately, but Resolution, Fullscreen, Antialiasing need restart  
   - Added Japanese font and quick, basic translation (could be wrong)  
   - Linux binary release
+
 
 ### Version 3.0 beta - 3.12.2023
 
