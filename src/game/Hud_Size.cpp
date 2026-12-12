@@ -147,7 +147,7 @@ void CHud::Size()
 			break;
 		default:
 		case 0:
-			fMiniX = dim.left1 + sc * marg;  // left  old
+			fMiniX = dim.left1 + sc * marg;  // left  old3
 			fMiniY =-dim.bottom1 + sc*asp * marg;  // bottom
 			break;
 		}

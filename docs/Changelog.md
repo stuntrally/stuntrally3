@@ -5,7 +5,7 @@ WIP means work in progress, unfinished, still being developed.
 
 
 - **25 New tracks**
-- 1 new car: [LF](../data/cars/_previews/LF.jpg)
+- 2 new cars: [LF](../data/cars/_previews/LF.jpg), U7 wip
 - New Gameplay: **Fields**🎆, on few SciFi tracks  
   - Few types of areas, that will affect vehicle (if it's inside), by color:  
   🟦blue: accelerate, 🟨yellow: antigravity, 🟩green: damping, 🟥red: teleport, to other location.

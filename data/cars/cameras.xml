@@ -63,7 +63,7 @@
 		To make preview, start game exe with argument:  prv - default  or
 			prvfar - for big: U8,MO,TW  prvnear - for small: BE
 		
-		Make a screenshot and after use crop.py (to crop to 1024x1024 center, start 448,28)
+		Make a screenshot and after use data/cars/crop.py (to crop to 1024x1024 center, start 448,28)
 
 		More in code, search all gPar.carPrv uses
 	-->

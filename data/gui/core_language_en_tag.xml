@@ -329,7 +329,9 @@
 	<Tag name="Jaguar">Jaguar</Tag>
 	<Tag name="Puma">Puma</Tag>
 	<Tag name="Leopard">Leopard</Tag>
+
 	<Tag name="Beetle">Beetle</Tag>
+	<Tag name="Cricket">Cricket</Tag>
 
 	<Tag name="Swan">Swan</Tag>
 	<Tag name="Duck">Duck</Tag>
@@ -1781,6 +1783,7 @@
 	<Tag name="CarDesc_YG">Extremely fast car. Not long and quite agile. Bad on bumpy terrain. Can spin wheels easily, even on gravel.</Tag>
 
 	<Tag name="CarDesc_U6">Incredibly fast, 6 wheels driving with advanced electric engine. Great for racing on all planets. Caution: it can spin wheels easily, it has 1 gear only. It also has high center of mass, meaning it will end with wheels up, after bad landings.</Tag>
+	<Tag name="CarDesc_U7">An improved version of U6, fast 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
 	
 	<Tag name="CarDesc_V1">A spaceship reworked as a hovercraft. Very fast and easy to steer. Doesn't care about terrain bumps. But being small does slide sideways.</Tag>
 	<Tag name="CarDesc_V2">Another hovering spaceship. Slightly heavier and slower but doesn't go sideways that easily.</Tag>

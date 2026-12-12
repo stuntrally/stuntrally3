@@ -10,8 +10,9 @@ import PIL
 #  Info how to make them in cameras.xml at end.
 
 #  params  -----
+#  e.g. put screenshot files in _previews2 dir, named *-.jpg, it will crop them to *-c.jpg
 #dir = './_previews'
-dir = '/home/ch/_sr/_sr3c/data/cars/_previews'
+dir = '/home/ch/_sr/_sr3/data/cars/_previews2'
 
 percent = 95   # save jpg %
 size = 1024
