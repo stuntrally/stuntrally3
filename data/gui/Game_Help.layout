@@ -289,18 +289,19 @@
 					<Property key="FontName" value="font.big"/>
 				</Widget>
 
-				<Widget type="TextBox" skin="TextBox" position="94 308 144 24">
-					<Property key="Caption" value="#{GameBy}"/>
+				<Widget type="TextBox" skin="TextBox" position="12 308 784 24">
+					<Property key="Caption" value="#{GameBy}  Crystal Hammer  #{AndContributors}"/>
 					<Property key="TextColour" value="0.7 0.86 1"/>
-					<Property key="TextAlign" value="Right Top"/>
+					<Property key="TextAlign" value="Center"/>
+					<!-- <Property key="TextAlign" value="Right Top"/> -->
 					<Property key="FontName" value="font.big"/>
 				</Widget>
-				<Widget type="TextBox" skin="TextBox" position="520 308 180 24">
-					<Property key="Caption" value="#{AndContributors}"/>
+				<!-- <Widget type="TextBox" skin="TextBox" position="244 308 480 24">
+					<Property key="Caption" value="Crystal Hammer  #{AndContributors}"/>
 					<Property key="TextColour" value="0.7 0.86 1"/>
 					<Property key="FontName" value="font.big"/>
-				</Widget>
-				<Widget type="ImageBox" skin="ImageBox" position="244 288 276 276">
+				</Widget> -->
+				<Widget type="ImageBox" skin="ImageBox" position="264 268 276 276">
 					<Property key="ImageTexture" value="_ch-logo.png"/>
 					<UserString key="tip" value="cryham.org"/>
 				</Widget>
