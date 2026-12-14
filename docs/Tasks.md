@@ -12,44 +12,45 @@ Legend:
 - Updated - date last changed: yyyy-mm-dd  
 - % Done - how much completed  
 - Details - link to below, own section with more info, and possibly subtasks  
+- W - is this still needed if we move to Wicked Engine. OK means yes, ok means partly, otherwise *not* needed to do
 
 ----
-| Id |Pri |  Size      | Component|       Task name(s)          | Updated   |%Done|    Details               |
-|----|----|------------|----------|-----------------------------|------------|----|--------------------------|
-| 34 | 1  | 9 Insane   | Graphics | ⚙️**Engine**                | 2026-11-16 | 0  | [link](#engine) |
-| 01 | 1  | 4 Big      | Sound    | 🔊Sounds: ambient, object   | 2024-12-28 | 55 | [link](#sounds)          |
-| 02 | 2  | 4 Big      | Graphics | ✨**Particles**             | 2023-08-20 | 0  | [link](#particles)       |
-|    |    |            |          |                             |            |    |                          |
-| 20 | 3  | 5 Large    | Shader   | 🌊**Water waves**           | 2024-12-28 | 0  | [link](#water-waves)     |
-| 15 | 4  | 5 Large    | Shader   | 🚗**Damage and dirt**       | 2015-08-21 | 0  | [link](#damage-and-dirt) |
-| 33 | 3  | 6 Huge     | Data     | Data, vehicles, trees       | 2025-02-09 | 1  | [link](#data)            |
-|    |    |            |          |                             |            |    |                          |
-| 21 | 5  | 4 Big      | Game     | Gameplay Modes, Career      | 2022-07-07 | 0  | [link](#gameplay-modes)  |
-| 07 | 6  | 4 Big      | Graphics | Rivers, waterfalls          | 2022-07-07 | 30 | [link](#rivers-waterfalls)|
-| 06 | 7  | 4 Big      | Graphics | 🛣️Road sides, walls         | 2024-08-23 | 60 | [link](#road-sides-walls)|
-|    |    |            |          |                             |            |    |                          |
-| 26 | 8  | 3 Medium   | Graphics | 👥Splitscreen, per-viewport | 2023-10-01 | 0  | [link](#splitscreen-per-viewport)|
-| 13 | 9  | 5 Large    | Logic    | 📡Multiplayer things        | 2015-08-21 | 0  | [link](#multiplayer-things)|
-| 12 | 10 | 4 Big      | Game     | 🛢️Objects, dynamic          | 2015-08-21 | 0  | [link](#objects-dynamic) |
-|    |    |            |          |                             |            |    |                          |
-| 16 | 11 | 3 Medium   | GUI      | 🚗Garage, 3D previews       | 2022-07-07 | 0  | [link](#garage-3d-previews)|
-| 25 | 12 | 4 Big      | Shader   | 🚗Car skins and vinyls      | 2015-08-21 | 0  | [link](#car-skins-and-vinyls)|
-|    |    |            |          |                             |            |    |                          |
-| 10 | 13 | 4 Big      | Graphics | 🎨Colormap terrain, grass🌿 | 2023-08-20 | 0  | [link](#colormap-for-terrain-grass)|
-| 03 | 13 | 5 Large    | Editor   | 🎨Painting editor density   | 2022-07-07 | 0  | [link](#painting-in-editor)|
-|    |    |            |          |                             |            |    |                          |
-| 19 | 14 | 3 Medium   | Input    | Force feedback              | 2025-02-09 | 0  | [link](#force-feedback)  |
-| 18 | 14 | 4 Big      | GUI      | Hud layouts, tracks Gui     | 2026-12-09 | 60 | [link](#hud-layouts-tracks-gui)|
-|    |    |            |          |                             |            |    |                          |
-| 29 | 15 | 7 Enormous | Logic    | 📦**Content manager**       | 2024-12-28 | 1  | [link](#content-manager) |
-| 28 | 16 | 8 Gigantic | Game     | **AI opponents**            | 2024-12-28 | 0  | [link](#ai-opponents)    |
-| 31 | 17 | 6 Huge     | Logic    | **Server** Lap stats        | 2025-02-09 | 0  | [link](#server-lap-stats)|
-|    |    |            |          |                             |            |    |                          |
-| 11 | 18 | 2 Small    | Graphics | Horizons                    | 2024-12-28 | 85 | [link](#horizons)        |
-| 14 | 18 | 2 Small    | Logic    | Pacenotes, info             | 2023-08-20 | 60 | [link](#pacenotes)       |
-| 04 | 19 | 3 Medium   | Logic    | 🛣️Road splitting, checks    | 2023-08-20 | 70 | [link](#road-splitting)  |
-| 24 | 19 | 3 Medium   | Logic    | Lap stats, achievements     | 2015-08-21 | 0  | [link](#lap-stats-achievements)|
-| 32 | 20 | 9 Insane   | Sim      | Simulation, RoR             | 2025-02-09 | 0  | [link](#simulation)      |
+| Id |Pri |  Size      | Component|       Task name(s)          | Updated   |%Done| W |    Details               |
+|----|----|------------|----------|-----------------------------|------------|----|---|--------------------------|
+| 34 | 1  | 9 Insane   | Graphics | ⚙️Engine                    | 2026-11-16 | 0  |OK | [link](#engine)          |
+| 01 | 1  | 4 Big      | Sound    | 🔊**Sounds**                | 2024-12-28 | 55 |OK | [link](#sounds)          |
+| 02 | 2  | 4 Big      | Graphics | ✨**Particles**             | 2023-08-20 | 0  |ok | [link](#particles)       |
+|    |    |            |          |                             |            |    |   |                          |
+| 33 | 3  | 6 Huge     | Data     | Data, vehicles, trees       | 2025-02-09 | 1  |OK | [link](#data)            |
+| 18 | 4  | 4 Big      | GUI      | Hud layouts, tracks Gui     | 2026-12-09 | 60 |OK | [link](#hud-layouts-tracks-gui)|
+|    |    |            |          |                             |            |    |   |                          |
+| 21 | 5  | 4 Big      | Game     | Gameplay Modes, **Career**  | 2022-07-07 | 0  |OK | [link](#gameplay-modes)  |
+| 07 | 6  | 4 Big      | Graphics | Rivers, waterfalls          | 2022-07-07 | 30 |   | [link](#rivers-waterfalls)|
+| 06 | 7  | 4 Big      | Graphics | 🛣️Road sides, walls         | 2024-08-23 | 60 |ok | [link](#road-sides-walls)|
+|    |    |            |          |                             |            |    |   |                          |
+| 26 | 8  | 3 Medium   | Graphics | 👥Splitscreen, per-viewport | 2023-10-01 | 0  |   | [link](#splitscreen-per-viewport)|
+| 13 | 9  | 5 Large    | Logic    | 📡Multiplayer things        | 2015-08-21 | 0  |ok | [link](#multiplayer-things)|
+| 12 | 10 | 4 Big      | Game     | 🛢️Objects, dynamic          | 2015-08-21 | 0  |ok | [link](#objects-dynamic) |
+|    |    |            |          |                             |            |    |   |                          |
+| 16 | 11 | 3 Medium   | GUI      | 🚗Garage, 3D previews       | 2022-07-07 | 0  |ok | [link](#garage-3d-previews)|
+| 25 | 12 | 4 Big      | Shader   | 🚗Car skins and vinyls      | 2015-08-21 | 0  |   | [link](#car-skins-and-vinyls)|
+|    |    |            |          |                             |            |    |   |                          |
+| 20 | 13 | 5 Large    | Shader   | 🌊Water waves               | 2024-12-28 | 0  |   | [link](#water-waves)     |
+| 15 | 13 | 5 Large    | Shader   | 🚗Damage and dirt           | 2015-08-21 | 0  |   | [link](#damage-and-dirt) |
+| 10 | 13 | 4 Big      | Graphics | 🎨Colormap terrain, grass🌿 | 2023-08-20 | 0  |   | [link](#colormap-for-terrain-grass)|
+| 03 | 13 | 5 Large    | Editor   | 🎨Painting editor density   | 2022-07-07 | 0  |   | [link](#painting-in-editor)|
+|    |    |            |          |                             |            |    |   |                          |
+| 19 | 14 | 3 Medium   | Input    | Force feedback              | 2025-02-09 | 0  |ok | [link](#force-feedback)  |
+|    |    |            |          |                             |            |    |   |                          |
+| 29 | 15 | 7 Enormous | Logic    | 📦**Content manager**       | 2024-12-28 | 1  |ok | [link](#content-manager) |
+| 28 | 16 | 8 Gigantic | Game     | **AI opponents**            | 2024-12-28 | 0  |OK | [link](#ai-opponents)    |
+| 31 | 17 | 6 Huge     | Logic    | **Server** Lap stats        | 2025-02-09 | 0  |OK | [link](#server-lap-stats)|
+|    |    |            |          |                             |            |    |   |                          |
+| 11 | 18 | 2 Small    | Graphics | Horizons                    | 2024-12-28 | 85 |   | [link](#horizons)        |
+| 14 | 18 | 2 Small    | Logic    | Pacenotes, info             | 2023-08-20 | 60 |ok | [link](#pacenotes)       |
+| 04 | 19 | 3 Medium   | Logic    | 🛣️Road splitting, checks    | 2023-08-20 | 70 |OK | [link](#road-splitting)  |
+| 24 | 19 | 3 Medium   | Logic    | Lap stats, achievements     | 2015-08-21 | 0  |ok | [link](#lap-stats-achievements)|
+| 32 | 20 | 9 Insane   | Sim      | Simulation, RoR             | 2025-02-09 | 0  |ok | [link](#simulation)      |
 
 
 ----
@@ -77,7 +78,7 @@ It'd also require at very end, a new track editor from its own Wicked editor, ad
 
 
 A draft **plan** to do:  
-- backup, move to Debian 13, set up compiling
+- backup, [done]: *move to Debian 13, set up compiling*
 -
 - some simple demo, cpp **App**
 - **Import** a tree, a car etc
@@ -300,6 +301,8 @@ https://github.com/Arnklit/Waterways
 ----  
   
 ## Water waves  
+
+NOTE: don't do this, move to Wicked [link](#engine), it has all.
   
 1. Better underwater (distortion, rays, etc).  
 Also while camera is underwater reduce sound volume (or even some low pass filter effect).  
@@ -362,6 +365,8 @@ Could use an even own type for fences (less tris).
 ----  
 
 ## Damage and dirt  
+
+NOTE: don't do this, move to Wicked [link](#engine), it has painting textures.
 
 @scrawl, Oct 14, 2011  
 
