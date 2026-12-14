@@ -89,10 +89,8 @@ class MATRIX3
 		
 		void Scale(T scalar)
 		{
-			MATRIX3 <T> scalemat;
-			scalemat.data[0] = scalemat.data[4] = scalemat.data[8] = scalar;
-			scalemat.data[1] = scalemat.data[2] = scalemat.data[3] = scalemat.data[5] = scalemat.data[6] = scalemat.data[7] = 0;
-			*this = Multiply(scalemat);
+			for (int i = 0; i < 9; ++i)
+				data[i] *= scalar;
 		}
 		
 		const T * GetArray() const {return data;}

@@ -110,11 +110,9 @@ class MATRIX4
 		
 		void Scale(T scalar)
 		{
-			MATRIX4 <T> scalemat;
-			scalemat.data[15] = 1;
-			scalemat.data[0] = scalemat.data[5] = scalemat.data[10] = scalar;
-			scalemat.data[1] = scalemat.data[2] = scalemat.data[3] = scalemat.data[4] = scalemat.data[6] = scalemat.data[7] = scalemat.data[8] = scalemat.data[9] = scalemat.data[11] = scalemat.data[12] = scalemat.data[13] = scalemat.data[14] = 0;
-			*this = Multiply(scalemat);
+			data[0] *= scalar; data[1] *= scalar; data[2] *= scalar;
+			data[4] *= scalar; data[5] *= scalar; data[6] *= scalar;
+			data[8] *= scalar; data[9] *= scalar; data[10] *= scalar;
 		}
 		
 		const T * GetArray() const {return data;}
