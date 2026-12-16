@@ -263,8 +263,6 @@ bool TracksIni::LoadIni(string file, bool check)
 //--------------------------------------------------------------------------------------------------------------------------------------
 
 
-#ifndef SR_EDITOR
-
 ///  🚗 Load  cars.xml 📄
 //-------------------------------------------------------------------------------------
 bool CarsXml::LoadXml(string file)
@@ -342,7 +340,6 @@ bool CarsXml::LoadXml(string file)
 	}
 	return true;
 }
-#endif
 
 
 ///  🔉 Load  reverbs.xml 📄

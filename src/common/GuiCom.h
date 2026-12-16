@@ -296,6 +296,19 @@ public:
 	void GetMaterialsMat( Ogre::String filename, bool clear=true, Ogre::String type="hlms");  // direct path+file
 	void GetMaterialsJson(Ogre::String filename, bool clear=true, Ogre::String type="pbs", Ogre::String matStart="\t\t\"");
 
+	//  fonts
+	SV svFntWnd, svFntGui;
+
+	//  🔗 open urls  ----
+	Ed edOpenUrl =0;
+	void Url(const std::string& url);
+
+	void btnWebsite(WP), btnWiki(WP);
+	void btnSources(WP), btnEdTut(WP), btnTransl(WP), btnDonations(WP);
+
+	bool loadReadme = 1;  void FillHelpTxt();
+	void InitHelpBtns();
+
     
    	//  🔧 Tweak Mtr - Material Editor  --------------------
 	void InitGuiTweakMtr(), InitClrTweakMtr();

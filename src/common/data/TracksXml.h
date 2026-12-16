@@ -80,8 +80,6 @@ public:
 };
 
 
-#ifndef SR_EDITOR
-
 //  🚗 Car's additional info  (all Car = Vehicle)
 //  shown on gui [Car] tab, in detailed view
 //  for sorting by speed, type, etc.
@@ -118,8 +116,6 @@ public:
 	
 	bool LoadXml(std::string file);
 };
-
-#endif
 
 
 //  🔉 Reverb presets on sceneries  ed combo

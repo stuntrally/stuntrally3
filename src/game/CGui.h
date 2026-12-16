@@ -70,7 +70,6 @@ public:
 	void UpdWndTitle();
 	void tabGame(Tab, size_t);
 
-	bool loadReadme = 1;  void FillHelpTxt();
 	void ImgPrvClk(WP), ImgTerClk(WP), ImgPrvClose(WP);
 
 
@@ -572,14 +571,9 @@ public:
 	Ed edNetServerPort =0, edNetServerIP =0;   void evEdNetServerPort(Ed), evEdNetServerIP(Ed);
 
 
-	//  fonts
-	SV svFntWnd, svFntGui, svFntHud, svFntTimes;
-
-	//  🔗 open urls  ----
-	Ed edOpenUrl =0;
-	void Url(const std::string& url);
+	//  game only ----
+	SV svFntHud, svFntTimes;  // fonts
 
 	void btnTrackEditor(WP);  // start ed exe
-	void btnWelcome(WP), btnWebsite(WP), btnWiki(WP), btnWikiInput(WP);
-	void btnOpenChat(WP), btnSources(WP), btnEdTut(WP), btnTransl(WP), btnDonations(WP);
+	void btnWelcome(WP), btnWikiInput(WP);  //  🔗 open urls
 };

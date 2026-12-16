@@ -68,6 +68,8 @@
 				<Property key="Caption" value="#FFE0C0&lt;#{BackMenu}"/>
 				<Property key="Colour" value="1 0.6 0.2"/>
 			</Widget>
+
+		<!-- Support  ................................................................................................................... -->
 			<Widget type="TabItem" skin="" position="2 24 794 562">
 				<Property key="Caption" value="#60A0FF#{Support}"/>
 				<Widget type="ImageBox" skin="ImageBox" position="356 106 56 56">
@@ -194,6 +196,7 @@
 				</Widget>
 			</Widget>
 
+		<!--  Readme  ................................................................................................................... -->
 			<Widget type="TabItem" skin="" position="2 24 794 562">
 				<Property key="Caption" value="#E09050#{Readme}"/>
 				<Widget type="ImageBox" skin="ImageBox" position="660 48 96 96">
@@ -276,6 +279,7 @@
 				</Widget>
 			</Widget>
 
+		<!--  About  ................................................................................................................... -->
 			<Widget type="TabItem" skin="" position="2 24 794 562">
 				<Property key="Caption" value="#B080FF#{About}"/>
 				<Widget type="ImageBox" skin="ImageBox" position="2 0 790 269">
@@ -340,6 +344,8 @@
 		</Widget>
 	</Widget>
 
+
+<!--  Welcome  ................................................................................................................... -->
 
 	<Widget type="Window" skin="WindowC" position="1732 844 800 600" align="Center" layer="Popup" name="WelcomeWnd">
 		<Property key="MinSize" value="500 400"/>
@@ -465,6 +471,8 @@
 		</Widget>
 	</Widget>
 
+
+<!--  HowToPlay  ................................................................................................................... -->
 
 	<Widget type="Window" skin="WindowC" position="1732 844 800 600" align="Center" layer="Popup" name="HowToPlayWnd">
 		<Property key="MinSize" value="500 400"/>

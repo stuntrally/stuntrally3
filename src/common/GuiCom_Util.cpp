@@ -2,8 +2,11 @@
 #include "Def_Str.h"
 #include "Gui_Def.h"
 #include "GuiCom.h"
+
 #include "CScene.h"
 #include "paths.h"
+#include "CData.h"
+#include "TracksXml.h"
 #include "App.h"
 
 #include "CGui.h"
@@ -783,4 +786,153 @@ void CGuiCom::GetMaterialsJson(String filename, bool clear, String type, String 
 	else
 		LogO("GetMaterialsJson, can't open: " + filename);
 	stream.close();
+}
+
+
+//  Help urls
+//-----------------------------------------------------------------------------------
+void CGuiCom::Url(const string& url)
+{
+	edOpenUrl->setCaption(url);
+	PATHS::OpenUrl(url);
+}
+void CGuiCom::btnWebsite(WP)
+{
+	Url("https://cryham.org/stuntrally/");
+}
+void CGuiCom::btnWiki(WP)
+{
+	Url("https://github.com/stuntrally/stuntrally3/blob/main/docs/_menu.md");
+}
+
+void CGuiCom::btnSources(WP)
+{
+	Url("https://github.com/stuntrally/stuntrally3");
+}
+void CGuiCom::btnEdTut(WP)
+{
+	Url("https://github.com/stuntrally/stuntrally3/blob/main/docs/Editor.md");
+}
+void CGuiCom::btnTransl(WP)
+{
+	Url("https://github.com/stuntrally/stuntrally3/blob/main/docs/Localization.md");
+}
+void CGuiCom::btnDonations(WP)
+{
+	Url("https://cryham.org/donate/");
+}
+
+void CGuiCom::InitHelpBtns()
+{
+	SV* sv;  Btn btn;
+	sv= &svFntWnd;		sv->Init("FntWnd",		&pSet->font_wnds, -0.1f, 0.2f);  sv->DefaultF(0.f);
+	sv= &svFntGui;		sv->Init("FntGui",		&pSet->font_gui,   0.8f, 1.2f);  sv->DefaultF(1.f);
+
+	edOpenUrl = fEd("OpenUrl");
+	edOpenUrl->setCaption("https://cryham.org/stuntrally/");
+
+	//  🔗 open url btns  -------------
+	BtnC("OpenWebsite", btnWebsite);  BtnC("OpenSources", btnSources);
+	BtnC("OpenDonations", btnDonations);
+	//  wiki
+	BtnC("OpenWiki",  btnWiki);
+	BtnC("OpenEdTut", btnEdTut);  BtnC("OpenTransl", btnTransl);
+}
+
+
+//  📝 read and fill help texts
+//.......................................................................................
+void CGuiCom::FillHelpTxt()
+{
+	Ed ed;  string path;
+	
+	auto ReadMd = [&](bool top)
+	{
+		std::ifstream fi(path.c_str());
+		bool ok = top;  // skip
+		if (fi.good())
+		{
+			String text = "", s;
+			while (getline(fi,s))
+			{
+				if (s.substr(0,8) == "## Links")
+					ok = true;  // start
+
+				bool ch = !s.empty() && s[0]=='#';  // chapters
+				s = StringUtil::replaceAll(s, "#", "");  // headers
+				s = StringUtil::replaceAll(s, "**", "");  // bold
+				if (ch)
+				 	s = "#B0D0FF"+s+"#C8D0D8";
+				
+				if (ok)  //s.substr(0,2) != "![" && s.substr(0,2) != "[!")  // no imgs, bagdes
+					text += s + "\n";
+			}
+			ed->setCaption(UString(text));
+			ed->setVScrollPosition(0);
+	}	};
+
+	auto PathMd = [&](string file, bool top)
+	{	path = PATHS::Data() +"/../"+ file;
+		if (!PATHS::FileExists(path))
+			path = PATHS::Data() +"/"+ file;
+		if (!PATHS::FileExists(path))
+			LogO("Can't locate file: " + file);
+		ReadMd(top);
+	};
+
+	ed = fEd("Readme");        if (ed)  PathMd("Readme.md", 0);
+	ed = fEd("Changes");       if (ed)  PathMd("docs/Changelog.md", 1);
+	ed = fEd("Contributing");  if (ed)  PathMd("docs/Contributing.md", 1);
+
+	ed = fEd("Credits");
+	if (ed)
+	{	//  data paths
+		string dir[3] = {PATHS::Data()+"/", PATHS::Models()+"/", PATHS::Textures()+"/"};
+		String text = "", sep = "-------------------------------------------------------";
+
+		auto Sep = [&](String title)
+		{
+			text += "\n#B0D0FF"+ sep+sep +"\n"+ "   " + title +"\n"+ sep+sep +"#D0D0D0\n";
+		};
+		auto ReadTxt = [&](string path)
+		{
+			text += "\n#F0F0C0====  File: " + path + "#D0D0D0\n\n";
+			std::ifstream fi(path.c_str());
+			if (fi.good())
+			{
+				String s;
+				while (getline(fi,s))
+					text += s + "\n";
+			}
+		};
+		auto ReadTxts = [&](string path, int d=1)
+		{
+			path = dir[d] + path;
+			strlist lo;
+			PATHS::DirList(path, lo, "txt");
+			
+			Sep(path);
+			for (auto p : lo)
+				if (p[0] == '_')
+					ReadTxt(path +"/"+ p);
+		};
+		Sep("Vehicles");
+		for (auto c : app->scn->data->cars->cars)
+			ReadTxt(dir[0] + "cars/" + c.id + "/about.txt");
+
+		ReadTxts("objects");  ReadTxts("objects2");  ReadTxts("objectsC");  ReadTxts("objects0");
+		ReadTxts("obstacles");  ReadTxts("rocks");  ReadTxts("rockshex");
+		ReadTxts("gems");
+		
+		ReadTxts("skies",2);  
+		ReadTxts("grass",2);  ReadTxts("terrain",2);  ReadTxts("road",2);
+
+		ReadTxts("trees");  ReadTxts("trees2");   ReadTxts("trees-old");
+
+		ReadTxts("sounds",0);  ReadTxts("hud",0);
+		ReadTxts("particles",0);
+
+		ed->setCaption(UString(text));
+		ed->setVScrollPosition(0);
+	}
 }

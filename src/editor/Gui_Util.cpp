@@ -292,6 +292,12 @@ void App::UpdVisGui()
 		gcom->FillTweakMtr();  // on 1st show
 	mWndMaterials->setVisible(mat);
 
+	//  fill help editboxes from text files
+	if (mWndHelp->getVisible() && gcom->loadReadme)
+	{	gcom->loadReadme = false;
+		gcom->FillHelpTxt();
+	}
+
 
 	if (!g)  mWndPick->setVisible(false);
 	if (!g)  mWndTrkFilt->setVisible(false);

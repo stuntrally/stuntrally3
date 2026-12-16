@@ -29,6 +29,7 @@ WIP means work in progress, unfinished, still being developed.
       from roadDensity for vegetation, and from road preview for minimap
   - manual world size, in scene.xml <terrains size=""
     - e.g. for FloatingIslands, hard to edit, also game has bad minimap
+  - added same pages from game's Help, also to editor, after Input
 - Added game command line arguments: prv, prvfar, prvnear
   - to start with preview camera setup for making vehicle preview images
 - Updated **docs** (a lot) and screenshots

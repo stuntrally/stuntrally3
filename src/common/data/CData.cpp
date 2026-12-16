@@ -84,8 +84,8 @@ void CData::Load(std::map <std::string, int>* surf_map, bool check)
 		"  obj: " + toStr(pre->obj.size()) +
 		"  col: " + toStr(pre->col.size())
 		);
-	#ifndef SR_EDITOR
-		cars->LoadXml(path + "/cars.xml");
+	cars->LoadXml(path + "/cars.xml");
+	#ifndef SR_EDITOR  // game
 		LoadPaints();
 
 		champs->LoadXml(path + "/championships.xml", tracks, check);
@@ -151,8 +151,8 @@ CData::CData()
 	  user = new UserXml();
 	   pre = new Presets();
 
+	cars = new CarsXml();
 	#ifndef SR_EDITOR
-		cars = new CarsXml();
 		paints = new PaintsIni();
 		
 		champs = new ChampsXml();
@@ -171,8 +171,8 @@ CData::~CData()
 	delete user;
 	delete pre;
 
+	delete cars;
 	#ifndef SR_EDITOR
-		delete cars;
 		delete paints;
 
 		delete champs;

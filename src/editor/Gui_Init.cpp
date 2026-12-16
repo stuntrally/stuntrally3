@@ -738,6 +738,14 @@ void CGui::InitGui()
 	sv= &svFntGui;		sv->Init("FntGui",		&pSet->font_gui,   0.8f, 1.2f);  sv->DefaultF(1.f);
 
 
+	//  user dir
+	Ed edUserDir = fEd("EdUserDir");
+	edUserDir->setCaption(PATHS::UserConfigDir());
+
+	//  🔗 open url btns  -------------
+	gcom->InitHelpBtns();
+
+
 	bGI = true;  // gui inited, gui events can now save vals
 
 	LogO(String(":::* Time Init Gui: ") + fToStr(ti.getMilliseconds(),0,3) + " ms");
