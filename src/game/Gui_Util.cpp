@@ -108,9 +108,9 @@ void CGui::toggleGui(bool toggle)
 	}
 	
 	//  fill help editboxes from text files
-	if (app->mWndHelp->getVisible() && loadReadme)
-	{	loadReadme = false;
-		FillHelpTxt();
+	if (app->mWndHelp->getVisible() && gcom->loadReadme)
+	{	gcom->loadReadme = false;
+		gcom->FillHelpTxt();
 	}
 
 	UpdGamesTabVis();  // games
@@ -397,138 +397,7 @@ void CGui::btnWelcome(WP)
 	app->mWndWelcome->setVisible(true);
 }
 
-void CGui::Url(const string& url)
-{
-	edOpenUrl->setCaption(url);
-	PATHS::OpenUrl(url);
-}
-void CGui::btnWebsite(WP)
-{
-	Url("https://cryham.org/stuntrally/");
-}
-void CGui::btnWiki(WP)
-{
-	Url("https://github.com/stuntrally/stuntrally3/blob/main/docs/_menu.md");
-}
 void CGui::btnWikiInput(WP)
 {
-	Url("https://github.com/stuntrally/stuntrally3/blob/main/docs/Running.md#controllers");
-}
-
-void CGui::btnOpenChat(WP)
-{
-}
-void CGui::btnSources(WP)
-{
-	Url("https://github.com/stuntrally/stuntrally3");
-}
-void CGui::btnEdTut(WP)
-{
-	Url("https://github.com/stuntrally/stuntrally3/blob/main/docs/Editor.md");
-}
-void CGui::btnTransl(WP)
-{
-	Url("https://github.com/stuntrally/stuntrally3/blob/main/docs/Localization.md");
-}
-void CGui::btnDonations(WP)
-{
-	Url("https://cryham.org/donate/");
-}
-
-
-//  📝 read and fill help texts
-//.......................................................................................
-void CGui::FillHelpTxt()
-{
-	Ed ed;  string path;
-	
-	auto ReadMd = [&](bool top)
-	{
-		std::ifstream fi(path.c_str());
-		bool ok = top;  // skip
-		if (fi.good())
-		{
-			String text = "", s;
-			while (getline(fi,s))
-			{
-				if (s.substr(0,8) == "## Links")
-					ok = true;  // start
-
-				bool ch = !s.empty() && s[0]=='#';  // chapters
-				s = StringUtil::replaceAll(s, "#", "");  // headers
-				s = StringUtil::replaceAll(s, "**", "");  // bold
-				if (ch)
-				 	s = "#B0D0FF"+s+"#C8D0D8";
-				
-				if (ok)  //s.substr(0,2) != "![" && s.substr(0,2) != "[!")  // no imgs, bagdes
-					text += s + "\n";
-			}
-			ed->setCaption(UString(text));
-			ed->setVScrollPosition(0);
-	}	};
-
-	auto PathMd = [&](string file, bool top)
-	{	path = PATHS::Data() +"/../"+ file;
-		if (!PATHS::FileExists(path))
-			path = PATHS::Data() +"/"+ file;
-		if (!PATHS::FileExists(path))
-			LogO("Can't locate file: " + file);
-		ReadMd(top);
-	};
-
-	ed = fEd("Readme");        if (ed)  PathMd("Readme.md", 0);
-	ed = fEd("Changes");       if (ed)  PathMd("docs/Changelog.md", 1);
-	ed = fEd("Contributing");  if (ed)  PathMd("docs/Contributing.md", 1);
-
-	ed = fEd("Credits");
-	if (ed)
-	{	//  data paths
-		string dir[3] = {PATHS::Data()+"/", PATHS::Models()+"/", PATHS::Textures()+"/"};
-		String text = "", sep = "-------------------------------------------------------";
-
-		auto Sep = [&](String title)
-		{
-			text += "\n#B0D0FF"+ sep+sep +"\n"+ "   " + title +"\n"+ sep+sep +"#D0D0D0\n";
-		};
-		auto ReadTxt = [&](string path)
-		{
-			text += "\n#F0F0C0====  File: " + path + "#D0D0D0\n\n";
-			std::ifstream fi(path.c_str());
-			if (fi.good())
-			{
-				String s;
-				while (getline(fi,s))
-					text += s + "\n";
-			}
-		};
-		auto ReadTxts = [&](string path, int d=1)
-		{
-			path = dir[d] + path;
-			strlist lo;
-			PATHS::DirList(path, lo, "txt");
-			
-			Sep(path);
-			for (auto p : lo)
-				if (p[0] == '_')
-					ReadTxt(path +"/"+ p);
-		};
-		Sep("Vehicles");
-		for (auto c : data->cars->cars)
-			ReadTxt(dir[0] + "cars/" + c.id + "/about.txt");
-
-		ReadTxts("objects");  ReadTxts("objects2");  ReadTxts("objectsC");  ReadTxts("objects0");
-		ReadTxts("obstacles");  ReadTxts("rocks");  ReadTxts("rockshex");
-		ReadTxts("gems");
-		
-		ReadTxts("skies",2);  
-		ReadTxts("grass",2);  ReadTxts("terrain",2);  ReadTxts("road",2);
-
-		ReadTxts("trees");  ReadTxts("trees2");   ReadTxts("trees-old");
-
-		ReadTxts("sounds",0);  ReadTxts("hud",0);
-		ReadTxts("particles",0);
-
-		ed->setCaption(UString(text));
-		ed->setVScrollPosition(0);
-	}
+	gcom->Url("https://github.com/stuntrally/stuntrally3/blob/main/docs/Running.md#controllers");
 }

@@ -99,11 +99,11 @@ void CARDYNAMICS::UpdateFields()
 		
 		case FT_Teleport:
 		{
-			// pCar->SetPosition(fld->pos2, fld->dir2)
 			SetPosition(f->pos2);  // destination
 			camFirst = true;  // cam reset
-			
-			// SetOrientation(fld->dir2);  // todo..
+			// if (f->tlpSetDir)
+			// pCar->SetPosition(f->pos2, f->dir2)
+			// 	SetOrientation(f->dir2);  // todo..
 		}	break;
 		
 		case FT_Damp:

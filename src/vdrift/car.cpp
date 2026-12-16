@@ -194,7 +194,7 @@ void CAR::HandleInputs(const std::vector <float> & inputs, float dt)
 	if (!bRemoteCar)
 	{
 		float steer_value = inputs[CARINPUT::STEER_RIGHT];
-		if (std::abs(inputs[CARINPUT::STEER_LEFT]) > std::abs(inputs[CARINPUT::STEER_RIGHT])) //use whichever control is larger
+		if (std::abs(inputs[CARINPUT::STEER_LEFT]) > std::abs(inputs[CARINPUT::STEER_RIGHT]))  // use whichever control is larger
 			steer_value = -inputs[CARINPUT::STEER_LEFT];
 
 		#ifdef CAR_PRV
@@ -205,7 +205,7 @@ void CAR::HandleInputs(const std::vector <float> & inputs, float dt)
 		last_steer = steer_value;
 	}
 
-    //start the engine if requested
+    //  start the engine if requested
 	//if (inputs[CARINPUT::START_ENGINE])
 	//	dynamics.StartEngine();
 
@@ -364,7 +364,7 @@ void CAR::UpdateCarState(const protocol::CarStatePackage& state)
 	dynamics.UpdateWheelContacts();
 
 	//  steer
-	dynamics.SetSteering(state.steer, pGame->GetSteerRange());  //peers can have other game settins..
+	dynamics.SetSteering(state.steer, pGame->GetSteerRange());  //peers can have other game settings..
 	last_steer = state.steer;
 	dynamics.doBoost = state.boost / 255.f;  // unpack from uint8
 	dynamics.SetBrake(state.brake / 255.f);

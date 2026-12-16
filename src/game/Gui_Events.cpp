@@ -329,46 +329,27 @@ void CGui::comboGraphs(CMB)
 }
 
 
-//  🪄 Effects  . . . . . . . . . . . . . . . . . . . .    ---- ------ ----    . . . . . . . . . . . . . . . . . . . .
-
-/*void CGui::chkAllEffects(Ck*)
-{
-	app->recreateCompositor();  //app->refreshCompositor();
-	app->scn->changeShadows();
-}
-void CGui::chkEffUpd(Ck*)
-{		
-	app->refreshCompositor();
-}
-void CGui::chkEffUpdShd(Ck*)
-{
-	app->refreshCompositor();
-	app->scn->changeShadows();
-}
-
-void CGui::slEffUpd(SV*)
-{
-	if (bGI)  app->refreshCompositor();
-}*/
-
-
 //  👈 Hints  How to play
 //---------------------------------------------------------------------
-const int CGui::iHints = 28;
+const int CGui::iHints = 29;  // inc for new
 const static char hintsOrder[CGui::iHints] = {
 /*	0 Rewind  22 Keyboard  16 Camera
 	1 Turns  3 Gravel  26 Test tracks
 	17 Trail  18 Pacenotes  5 Ghost cars
 	2 Flipping  4 Damage  6 Boost
+
 	9 Jumps  19 Stunt Pacenotes  10 Loops  11 Pipes
-	20 Fluids  27 Handbrake
+	20 Fluids  28 Fields  27 Handbrake
+
 	7 Cars  12 Vehicles  21 Wheels
 	13 Simulation  8 Steering  14 Fps
+
 	23 Editors  24 Details
 	15 Last Help  25 Support  */
 	0,22,16, 1,3,26, 17,18,5, 2,4,6,
-	9,19,10,11, 20,27, 7,12,21,
-	13,8,14, 23,24, 15,25
+	9,19,10,11, 20,28,27,
+	7,12,21, 13,8,14,
+	23,24, 15,25
 };
 
 //  Lesson replay start  >> >  --------
@@ -468,6 +449,8 @@ const static short hintsImg[CGui::iHints][5] = {
 	{0, 5*128, 5*128, 128,128}, // 25 support
 	{0, 4*128, 4*128, 128,128}, // 26 test trks -
 	{0, 6*128, 4*128, 128,128}, // 27 handbrake
+
+	{1, 416, 0, 32, 32},        // 28 fields :
 };
 const static char* hintTex[3] = {
 	"gui_icons.png", "track_icons.png", "keyboard.png" };

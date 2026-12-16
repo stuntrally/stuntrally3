@@ -330,7 +330,7 @@
 
 	<!-- 📦🏢 Objects -->
 <!-- ============================================================================================================================================= -->
-	<Widget type="Window" skin="WindowC" position="1076 672 306 280" layer="Back" name="ObjectsWnd">
+	<Widget type="Window" skin="WindowC" position="1076 672 306 284" layer="Back" name="ObjectsWnd">
 		<Property key="Caption" value="X - #{Objects}"/>
 		<Property key="Colour" value="1.0 1.0 1.0"/>
 		<Property key="Alpha" value="0.6"/>
@@ -675,7 +675,7 @@
 
 	<!-- 🎆 Fields -->
 <!-- ============================================================================================================================================= -->
-	<Widget type="Window" skin="WindowC" position="1076 672 306 316" layer="Back" name="FieldsWnd">
+	<Widget type="Window" skin="WindowC" position="1076 672 306 298" layer="Back" name="FieldsWnd">
 		<Property key="Caption" value="H - #{Fields}"/>
 		<Property key="Colour" value="1.0 0.4 0.4"/>
 		<Property key="Alpha" value="0.6"/>
