@@ -388,6 +388,8 @@ bool Scene::LoadXml(String file, bool bTer)
 		{
 			SField f;
 			a = u->Attribute("t");		if (a)  f.type = (FieldTypes)s2i(a);
+			a = u->Attribute("td");		if (a)  f.trackDir = (FieldTrkDir)s2i(a);
+
 			a = u->Attribute("shp");	if (a)  f.shape = (FieldShapes)s2i(a);
 			a = u->Attribute("vis");	if (a)  f.vis = s2i(a) > 0;
 			a = u->Attribute("d");		if (a)  f.dist = s2r(a);
@@ -398,8 +400,10 @@ bool Scene::LoadXml(String file, bool bTer)
 			a = u->Attribute("pt");		if (a)  f.pitch = s2r(a);
 
 			a = u->Attribute("f");		if (a)  f.factor = s2r(a);
+
 			a = u->Attribute("pos2");	if (a)  {  Vector3 v = s2v(a);   f.pos2 = MATHVECTOR<float,3>(v.x,v.y,v.z);    }
 			a = u->Attribute("dir2");	if (a)  {  Vector4 v = s2v4(a);  f.dir2 = QUATERNION<float>(v.x,v.y,v.z,v.w);  }
+			a = u->Attribute("tdi");	if (a)  f.tlpSetDir = s2i(a) > 0;
 
 			fields.push_back(f);
 			u = u->NextSiblingElement("f");

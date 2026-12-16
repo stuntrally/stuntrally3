@@ -57,53 +57,54 @@ void App::CreateField(int i)
 	}*/
 
 	//  add to ogre 🟢
-#ifndef SR_EDITOR  // ed always shows
-if (f.vis)
-{
-#endif
-	try 
-	{	f.it = mSceneMgr->createItem(
-			f.shape == FS_Sphere ? "sphere1k.mesh" // "sphere.mesh"
-			: "cube.mesh");  //-
-		f.it->setDatablockOrMaterialName(
-			f.type == FT_Accel ? "checkpoint_lap" :  // cyan
-			f.type == FT_Gravity ? "checkpoint_lastlap" :  // yellow
-			f.type == FT_Teleport ? "checkpoint_finish" :  // red
-				"checkpoint_normal"  // green
-		);
-		// c.it->setName("cE"+s);
-		// SetTexWrap(c.it);
-		f.it->setCastShadows(0);
-	}
-	catch (Exception& e)
+#ifndef SR_EDITOR  // game,  ed always shows
+	bool rev = pSet->game.track_reversed;
+	bool dir = f.trackDir == FD_Both ||  // both
+				f.trackDir == FD_Normal && !rev || f.trackDir == FD_Reverse && rev;  // 1 dir only
+	if (f.vis && dir)
 	{
-		LogO(String("Create field fail: ") + e.what());
-		return;
+#endif
+		try 
+		{	f.it = mSceneMgr->createItem(
+				f.shape == FS_Sphere ? "sphere1k.mesh" // "sphere.mesh"
+				: "cube.mesh");  //-
+			f.it->setDatablockOrMaterialName(
+				f.type == FT_Accel ? "checkpoint_lap" :  // cyan
+				f.type == FT_Gravity ? "checkpoint_lastlap" :  // yellow
+				f.type == FT_Teleport ? "checkpoint_finish" :  // red
+					"checkpoint_normal"  // green
+			);
+			f.it->setCastShadows(0);
+		}
+		catch (Exception& e)
+		{
+			LogO(String("Create field fail: ") + e.what());
+			return;
+		}
+		f.it->setRenderQueueGroup( RQG_AlphaVegObj );
+
+		//  pos, scale  ----
+		f.nd = mSceneMgr->getRootSceneNode(SCENE_DYNAMIC)->createChildSceneNode();
+		f.nd->setPosition(f.pos);
+		f.UpdScale();
+		f.nd->attachObject(f.it);  f.it->setVisibilityFlags(RV_Objects);  //?
+
+		//  particles
+		f.ps = mSceneMgr->createParticleSystem(
+			f.type == FT_Accel ? "FieldAccel" :  // cyan
+			f.type == FT_Gravity ? "FieldGravity" :  // yellow
+			f.type == FT_Teleport ? "FieldTeleport" :  // red
+				"FieldDamp"  // green
+		);  // todo par?
+		f.ps->setVisibilityFlags(RV_Particles);
+
+		f.UpdEmitter();
+		f.ps->getEmitter(0)->setEmissionRate(200);  // todo par ..
+
+		f.nd->attachObject(f.ps);
+		f.nd->_getFullTransformUpdated();  //?
+#ifndef SR_EDITOR  // game
 	}
-	f.it->setRenderQueueGroup( RQG_AlphaVegObj );
-
-	//  pos, scale  ----
-	f.nd = mSceneMgr->getRootSceneNode(SCENE_DYNAMIC)->createChildSceneNode();
-	f.nd->setPosition(f.pos);
-	f.UpdScale();
-	f.nd->attachObject(f.it);  f.it->setVisibilityFlags(RV_Objects);  //?
-
-	//  particles
-	f.ps = mSceneMgr->createParticleSystem(
-		f.type == FT_Accel ? "FieldAccel" :  // cyan
-		f.type == FT_Gravity ? "FieldGravity" :  // yellow
-		f.type == FT_Teleport ? "FieldTeleport" :  // red
-			"FieldDamp"  // green
-	);  // todo par?
-	f.ps->setVisibilityFlags(RV_Particles);
-
-	f.UpdEmitter();
-	f.ps->getEmitter(0)->setEmissionRate(200);  // todo par ..
-
-	f.nd->attachObject(f.ps);
-	f.nd->_getFullTransformUpdated();  //?
-#ifndef SR_EDITOR
-}
 #endif
 #ifdef SR_EDITOR  // ed hide
 	// bool vis = edMode == ED_Fields && !bMoveCam && f.vis;
@@ -112,8 +113,9 @@ if (f.vis)
 #endif
 
 
-	//  add to bullet world (in game)
-	#ifndef SR_EDITOR
+	//  add to bullet world  (in game)
+#ifndef SR_EDITOR
+	if (dir)
 	{
 		///  🏢 static  . . . . . . . . . . . . 
 		btCollisionShape* bshp = 0;
@@ -139,7 +141,7 @@ if (f.vis)
 		// pGame->collision.shapes.push_back(bshp);  //?
 		f.co = bco;
 	}
-	#endif
+#endif
 }
 
 
@@ -264,6 +266,25 @@ void App::TogFldVis()
 	vis = !vis;
 	if (!out)
 		CreateField(iFldCur);
+}
+
+void App::SetFldDir(int add)
+{
+	auto& fld = scn->sc->fields;
+	bool out = iFldCur < 0 || iFldCur >= fld.size();
+	auto& dir = out ? fldNew.trackDir : fld[iFldCur].trackDir;
+
+	int d = (dir +FD_All +add) % FD_All;  // add
+	dir = (FieldTrkDir)d;
+}
+
+void App::TogTlpSetDir()
+{
+	auto& fld = scn->sc->fields;
+	bool out = iFldCur < 0 || iFldCur >= fld.size();
+	auto& td = out ? fldNew.tlpSetDir : fld[iFldCur].tlpSetDir;
+	// if = teleport..
+	td = !td;
 }
 
 

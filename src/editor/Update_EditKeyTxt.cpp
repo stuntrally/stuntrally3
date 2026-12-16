@@ -466,6 +466,7 @@ void App::KeyTxtFields(Real q)
 	int flds = scn->sc->fields.size();
 	bool bNew = iFldCur == -1;
 	SField& f = bNew || scn->sc->fields.empty() ? fldNew : scn->sc->fields[iFldCur];
+	int ft = std::max(0, std::min((int)f.type, FT_All-1));
 	bool tlp = f.type == FT_Teleport, end = tlp && iEnd;
 	bool acc = f.type == FT_Accel, grv = f.type == FT_Gravity, sph = f.shape == FS_Sphere;
 
@@ -478,7 +479,7 @@ void App::KeyTxtFields(Real q)
 	const char
 		*strFld[FT_All] = { "Gravity", "Accel", "Teleport", "Damp" },
 		*clrFld[FT_All] = {	"#FFFF60", "#60C0FF", "#FF6060", "#60FF60"};
-	fldTxt[1]->setCaption(TR("#{CarType}  ") + clrFld[f.type] + TR(UString("#{Field") +strFld[f.type]+"}" ));
+	fldTxt[1]->setCaption(TR("#{CarType}  ") + clrFld[ft] + TR(UString("#{Field") +strFld[ft]+"}" ));
 
 	//  pos, rot, scale
 if (end) {
@@ -498,15 +499,22 @@ if (end) {
 	if (grv && sph)
 	{	fldTxt[6]->setCaption(TR("#{Distance}: ") + fToStr(f.dist,1,4));
 		fldKey[6]->setCaption("   K L");
+		fldTxt[10]->setCaption("");  fldKey[10]->setCaption("");
 	}else if (tlp)
 	{	fldTxt[6]->setCaption(TR(iEnd ? "#{FogEnd}" : "#{FogStart}"));
 		fldKey[6]->setCaption("Enter");
+		fldTxt[10]->setCaption(TR("#{Road_Dir}: ") + TR(f.tlpSetDir ?"#{Yes}":"#{No}"));  // set dir
+		fldKey[10]->setCaption("5");
 	}else
-	{	fldTxt[6]->setCaption("");
-		fldKey[6]->setCaption("");
+	{	fldTxt[6]->setCaption("");  fldKey[6]->setCaption("");
+		fldTxt[10]->setCaption("");  fldKey[10]->setCaption("");
 	}
-	fldTxt[7]->setCaption(TR("#{Brush_Shape}: ") + toStr((int)f.shape));
-	fldTxt[8]->setCaption(TR("#{Hidden}:  ") + TR(!f.vis?"#{Yes}":"#{No}"));
+	fldTxt[7]->setCaption(TR("#{Brush_Shape}: ") + (f.shape == FS_Box ? "0  []" : "1  ()"));
+	fldTxt[8]->setCaption(TR("#{Hidden}:  ") + TR(!f.vis ?"#{Yes}":"#{No}"));
+
+	fldTxt[9]->setCaption(TR("#{Track}: ") +  // trk dir
+			TR(f.trackDir == FD_Both ? "#{Road_AngleBoth}" :
+				f.trackDir == FD_Normal ? "#{Normal}" : "#{Reverse}"));
 
 	//  keys
 	if (isKey(LEFTBRACKET) ||isKey(O)){  f.factor -= 0.04f*q;  }

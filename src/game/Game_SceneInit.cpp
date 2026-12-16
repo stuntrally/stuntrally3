@@ -842,8 +842,8 @@ void App::LoadMisc()
 	// sc->ambientSnd
 	// sc->ambientVol
 */
-	bool rev = pSet->game.track_reversed;	
-	/**if (pGame && !pGame->cars.empty())  //todo: move this into gui track tab chg evt, for cur game type
+	/**bool rev = pSet->game.track_reversed;
+	if (pGame && !pGame->cars.empty())  //todo: move this into gui track tab chg evt, for cur game type
 		gcom->UpdGuiRdStats(scn->road, scn->sc, gcom->sListTrack,
 			pGame->timer.GetBestLap(0, rev), rev, 0);  // current
 	**/

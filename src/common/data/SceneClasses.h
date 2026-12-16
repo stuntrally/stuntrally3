@@ -194,6 +194,7 @@ public:
 };
 
 
+//  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 class SEmitter		//  🔥 Particles ⛅☢️
 {
 public:
@@ -216,6 +217,7 @@ public:
 };
 
 
+//  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 class SCollect      //  💎 Collectible gem
 {
 public:
@@ -244,18 +246,25 @@ public:
 };
 
 
+//  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 enum FieldTypes     //  🎆 Field ⏫⏩
 {
 	FT_Gravity, FT_Accel, FT_Teleport, FT_Damp, FT_All
+	// todo: FT_Rotate?
 };
 enum FieldShapes
 {
 	FS_Box, FS_Sphere, FS_All
 };
+enum FieldTrkDir
+{
+	FD_Both, FD_Normal, FD_Reverse, FD_All
+};
+
 class SField
 {
 public:
-	FieldTypes type;
+	FieldTypes type = FT_Gravity;
 
 	Ogre::Vector3 pos{0,0,0}, /*dir{0,1,0},*/ size{1,1,1};
 	float factor = 1.f;  // par for grav, accel, damp
@@ -265,6 +274,10 @@ public:
 
 	bool vis = true;  // 0 invisible
 	FieldShapes shape = FS_Box;
+
+	FieldTrkDir trackDir = FD_Both;  // created for: both, only normal, only reversed
+	
+//  sphere gravity only
 	float dist = 60.f;  // in m, inside sphere radius
 		// 	distance after which gravity reaches max, factor
 		//  if < 0, means push out, while inside sphere
@@ -275,11 +288,13 @@ public:
 		float len=0.f, dist=0.f, grv=0.f;
 	} st;
 	
-	//  teleport destination
+//  teleport only, destination
 	MATHVECTOR <float,3> pos2;
 	QUATERNION <float>   dir2;
+	bool tlpSetDir = false;
 
-	Ogre::SceneNode* nd = 0;  // 🟢 ogre
+//	🟢 ogre
+	Ogre::SceneNode* nd = 0;
 	Ogre::Item* it = 0;
 
 	Ogre::ParticleSystem* ps = 0;
@@ -290,7 +305,7 @@ public:
 
 
 //  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-class SEntity       // Entity 😮 todo
+/*class SEntity       // Entity 😮 todo no-
 //  Any combination of stuff
 //  e.g. lamp,  bonfire, flaming barrel, mine, magnetic ball
 //  flying plane,  cloud with thunder, opening gate,
@@ -331,3 +346,4 @@ public:
 	btTransform* tr1 = 0;  // 1st pos after load, for reset
 	void SetFromBlt();
 };
+*/

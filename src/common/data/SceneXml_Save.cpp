@@ -435,6 +435,10 @@ bool Scene::SaveXml(String file)
 			const SField* f = &fields[i];
 			XMLElement* fe = xml.NewElement("f");
 			fe->SetAttribute("t",	toStrC(f->type));
+
+			if (f->trackDir != FD_Both)
+				fe->SetAttribute("td",	toStrC(f->trackDir));
+
 			if (f->shape != FS_Box)
 				fe->SetAttribute("shp",	toStrC(f->shape));
 			if (!f->vis)
@@ -450,6 +454,7 @@ bool Scene::SaveXml(String file)
 				fe->SetAttribute("pt",	toStrC(f->pitch));
 			}
 			fe->SetAttribute("f",	toStrC(f->factor));
+
 			if (f->type == FT_Teleport)
 			{
 				string s = toStr(f->pos2[0])+" "+toStr(f->pos2[1])+" "+toStr(f->pos2[2]);
@@ -457,6 +462,9 @@ bool Scene::SaveXml(String file)
 
 				s = toStr(f->dir2[0])+" "+toStr(f->dir2[1])+" "+toStr(f->dir2[2])+" "+toStr(f->dir2[3]);
 				fe->SetAttribute("dir2",	s.c_str());
+
+				if (f->tlpSetDir)
+					fe->SetAttribute("tdi",	f->tlpSetDir ? 1 : 0);
 			}
 			flds->InsertEndChild(fe);
 		}

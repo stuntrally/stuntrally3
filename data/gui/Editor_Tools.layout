@@ -675,7 +675,7 @@
 
 	<!-- 🎆 Fields -->
 <!-- ============================================================================================================================================= -->
-	<Widget type="Window" skin="WindowC" position="1076 672 306 276" layer="Back" name="FieldsWnd">
+	<Widget type="Window" skin="WindowC" position="1076 672 306 316" layer="Back" name="FieldsWnd">
 		<Property key="Caption" value="H - #{Fields}"/>
 		<Property key="Colour" value="1.0 0.4 0.4"/>
 		<Property key="Alpha" value="0.6"/>
@@ -709,6 +709,7 @@
 			<Property key="ImageCoord" value="64 0 32 32"/>
 		</Widget> -->
 
+		<!-- Txt -->
 		<Widget type="TextBox" skin="TextBoxS" position="34 0 220 20" name="fldTxt0">
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.9 0.9 0.9"/>
@@ -735,20 +736,29 @@
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.9 0.9 1.0"/>
 		</Widget>
+
 		<Widget type="TextBox" skin="TextBoxS" position="34 150 236 30" name="fldTxt6">
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.9 0.95 1.0"/>
 		</Widget>
-
-		<Widget type="TextBox" skin="TextBoxS" position="34 180 210 30" name="fldTxt7">
+		<Widget type="TextBox" skin="TextBoxS" position="34 170 210 30" name="fldTxt7">
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.8 0.8 0.8"/>
 		</Widget>
-		<Widget type="TextBox" skin="TextBoxS" position="34 210 210 30" name="fldTxt8">
+		<Widget type="TextBox" skin="TextBoxS" position="34 190 210 30" name="fldTxt8">
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.7 0.7 0.75"/>
 		</Widget>
+		<Widget type="TextBox" skin="TextBoxS" position="34 210 210 30" name="fldTxt9">
+			<Property key="InheritsAlpha" value="false"/>
+			<Property key="TextColour" value="0.5 1 1"/>
+		</Widget>
+		<Widget type="TextBox" skin="TextBoxS" position="34 230 210 30" name="fldTxt10">
+			<Property key="InheritsAlpha" value="false"/>
+			<Property key="TextColour" value="1 0.5 0.5"/>
+		</Widget>
 
+		<!-- Key -->
 		<Widget type="TextBox" skin="TextBoxS" position="254 0 40 30" name="fldKey0">
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.9 0.9 0.9"/>
@@ -779,20 +789,30 @@
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.8 0.6 1.0"/>
 		</Widget>
+
 		<Widget type="TextBox" skin="TextBoxS" position="230 150 60 30" name="fldKey6">
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.8 0.6 1.0"/>
 		</Widget>
-
-		<Widget type="TextBox" skin="TextBoxS" position="270 180 30 30" name="fldKey7">
+		<Widget type="TextBox" skin="TextBoxS" position="270 170 30 30" name="fldKey7">
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.7 0.8 0.8"/>
 			<Property key="Caption" value="8"/>
 		</Widget>
-		<Widget type="TextBox" skin="TextBoxS" position="270 210 30 30" name="fldKey8">
+		<Widget type="TextBox" skin="TextBoxS" position="270 190 30 30" name="fldKey8">
 			<Property key="InheritsAlpha" value="false"/>
 			<Property key="TextColour" value="0.7 0.7 0.7"/>
 			<Property key="Caption" value="7"/>
+		</Widget>
+		<Widget type="TextBox" skin="TextBoxS" position="270 210 30 30" name="fldKey9">
+			<Property key="InheritsAlpha" value="false"/>
+			<Property key="TextColour" value="0.7 1 1"/>
+			<Property key="Caption" value="6"/>
+		</Widget>
+		<Widget type="TextBox" skin="TextBoxS" position="270 230 30 30" name="fldKey10">
+			<Property key="InheritsAlpha" value="false"/>
+			<Property key="TextColour" value="1 0.7 0.7"/>
+			<Property key="Caption" value="5"/>
 		</Widget>
 	</Widget>
 

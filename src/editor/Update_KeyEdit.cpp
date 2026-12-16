@@ -439,6 +439,8 @@ void App::keyPressObjects(SDL_Scancode skey)
 			
 			case key(8):  SetFldShape(shift ? -1 : 1);  break;
 			case key(7):  TogFldVis();  break;
+			case key(6):  SetFldDir(shift ? -1 : 1);  break;
+			case key(5):  TogTlpSetDir();  break;
 			
 
 			//  first, last
