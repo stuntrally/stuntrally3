@@ -275,12 +275,12 @@
 						</Widget>
 						<Widget type="ImageBox" skin="ImageBox" position="76 66 26 26" name="iti11">
 							<Property key="ImageTexture" value="track_icons.png"/>
-							<Property key="ImageCoord" value="384 0 32 32"/>
+							<Property key="ImageCoord" value="416 0 32 32"/>
 							<UserString key="tip" value="#{long} km"/>
 						</Widget>
 						<Widget type="ImageBox" skin="ImageBox" position="98 66 26 26" name="iti12">
 							<Property key="ImageTexture" value="track_icons.png"/>
-							<Property key="ImageCoord" value="352 0 32 32"/>
+							<Property key="ImageCoord" value="384 0 32 32"/>
 							<UserString key="tip" value="#{sum}"/>
 						</Widget>
 
@@ -353,7 +353,7 @@
 						</Widget>
 						<Widget type="ImageBox" skin="ImageBox" position="234 120 26 26" name="iti13">
 							<Property key="ImageTexture" value="track_icons.png"/>
-							<Property key="ImageCoord" value="416 0 32 32"/>
+							<Property key="ImageCoord" value="352 0 32 32"/>
 							<UserString key="tip" value="#{Fields}"/>
 						</Widget>
 
@@ -451,12 +451,12 @@
 
 				<Widget type="ImageBox" skin="ImageBox" position="306 6 112 24" name="TrkView2icons1">
 					<Property key="ImageTexture" value="track_icons.png"/>
-					<Property key="ImageCoord" value="0 0 352 32"/>
+					<Property key="ImageCoord" value="0 0 384 32"/>
 					<UserString key="tip" value="#{TrackDifficulties}"/>
 				</Widget>
 				<Widget type="ImageBox" skin="ImageBox" position="446 6 112 24" name="TrkView2icons2">
 					<Property key="ImageTexture" value="track_icons.png"/>
-					<Property key="ImageCoord" value="352 0 64 32"/>
+					<Property key="ImageCoord" value="384 0 64 32"/>
 					<UserString key="tip" value="#{TrackDifficulties}"/>
 				</Widget>
 
@@ -2458,12 +2458,12 @@
 						</Widget>
 						<Widget type="ImageBox" skin="ImageBox" position="76 66 26 26" name="2iti11">
 							<Property key="ImageTexture" value="track_icons.png"/>
-							<Property key="ImageCoord" value="384 0 32 32"/>
+							<Property key="ImageCoord" value="416 0 32 32"/>
 							<UserString key="tip" value="#{long} km"/>
 						</Widget>
 						<Widget type="ImageBox" skin="ImageBox" position="98 66 26 26" name="2iti12">
 							<Property key="ImageTexture" value="track_icons.png"/>
-							<Property key="ImageCoord" value="352 0 32 32"/>
+							<Property key="ImageCoord" value="384 0 32 32"/>
 							<UserString key="tip" value="#{sum}"/>
 						</Widget>
 
@@ -2536,7 +2536,7 @@
 						</Widget>
 						<Widget type="ImageBox" skin="ImageBox" position="234 120 26 26" name="2iti13">
 							<Property key="ImageTexture" value="track_icons.png"/>
-							<Property key="ImageCoord" value="416 0 32 32"/>
+							<Property key="ImageCoord" value="352 0 32 32"/>
 							<UserString key="tip" value="#{Fields}"/>
 						</Widget>
 

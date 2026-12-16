@@ -62,7 +62,7 @@ const String CGuiCom::getClrSum(int i)    {  return clrsSum   [std::min(iClrsSum
 
 
 //  column widths in MultiList2,  track detailed
-const int wi = 15;            // id name nm   N  scn ver
+const int wi = 15;            // id name nm  N3  scn ver !6  *7  o   c   w   ~   J   L   P   /   s   f:  E   l   u*  u+   |
 const int CGuiCom::colTrk[35] = {40, 90, 80, 25, 76, 25, wi, wi, wi, wi, wi, wi, wi, wi, wi, wi, wi, wi, 22, 22, wi, wi, 24};
 #ifndef SR_EDITOR
 const int CGui::colCar[16] = {34, 80, 27, wi, wi, wi, wi, 37, 45, 24};  // car

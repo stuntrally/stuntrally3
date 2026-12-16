@@ -366,13 +366,13 @@ void CGuiCom::updTrkListDim()
 			sw += w;
 			if (c == 6)  wico = w;
 			if (c < 6)   xico1 += w;
-			if (c < 17)  xico2 += w;
+			if (c < 18)  xico2 += w;  // to fields:
 		}
 
 		xt = 0.017*wi.width;  yt = 0.062*wi.height;  int yico = yt - wico - 1;  //0.02*wi.height;
 		trkList->setCoord(xt, yt, sw + 8/*frame*/, 0.73/*height*/*wi.height);
 		
-		imgTrkIco1->setCoord(xt + xico1+2, yico, 11*wico, wico);
+		imgTrkIco1->setCoord(xt + xico1+2, yico, 12*wico, wico);
 		imgTrkIco2->setCoord(xt + xico2+wico*3/4, yico, 2*wico, wico);
 	}
 #ifndef SR_EDITOR  // mplr hides
