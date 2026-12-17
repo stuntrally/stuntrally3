@@ -97,13 +97,13 @@ void CARDYNAMICS::UpdateFields()
 			chassis->applyCentralForce( a * f->dir );
 		}	break;
 		
-		case FT_Teleport:
+		case FT_Teleport:  // ::
 		{
-			SetPosition(f->pos2);  // destination
+			if (f->tlpSetDir)
+				SetPosRotVel(f->pos2, f->dir2);  // pos, rot, vel
+			else
+				SetPosition(f->pos2);  // destination
 			camFirst = true;  // cam reset
-			// if (f->tlpSetDir)
-			// pCar->SetPosition(f->pos2, f->dir2)
-			// 	SetOrientation(f->dir2);  // todo..
 		}	break;
 		
 		case FT_Damp:

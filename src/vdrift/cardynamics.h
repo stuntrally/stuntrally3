@@ -124,6 +124,7 @@ public:
 
 // cardynamics
 	void SetPosition(const MATHVECTOR<Dbl,3> & pos);
+	void SetPosRotVel(const MATHVECTOR<float,3> & pos, const QUATERNION<float> & rot);  // for teleport
 
 	// move the car along z-axis until it is touching the ground, false on error
 	void AlignWithGround();

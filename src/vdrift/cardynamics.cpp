@@ -154,7 +154,27 @@ void CARDYNAMICS::SetPosition(const MATHVECTOR<Dbl,3> & position)
 		chassis->translate(ToBulletVector(position) - chassis->getCenterOfMassPosition());
 }
 
-//find the precise starting position for the car (trim out the extra space)
+//  after Teleport🎆 set: pos, rot, vel
+void CARDYNAMICS::SetPosRotVel(const MATHVECTOR<float,3> & pos, const QUATERNION<float> & rot)
+{
+	btVector3 vel = chassis->getLinearVelocity();
+	btScalar len = vel.length();
+
+	body.SetPosition(pos);
+	btTransform tr;
+	tr.setOrigin(ToBulletVector(pos));
+	tr.setRotation(ToBulletQuaternion(rot));
+	chassis->setWorldTransform(tr);
+	if (vtype == V_Sphere)  sphereYaw = rot[0]; //o
+	
+	//  project speed into new rot axes
+	const auto& m = tr.getBasis();
+	btVector3 vnew(m[0][0], m[1][0], m[2][0]);  // x axis, col
+	chassis->setLinearVelocity(vnew * len);  // todo: only x forward,  no side, up
+}
+
+
+//  meh-  find the precise starting position for the car (trim out the extra space)
 void CARDYNAMICS::AlignWithGround()
 {
 	UpdateWheelTransform();

@@ -305,7 +305,7 @@ public:
 
 
 //  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-/*class SEntity       // Entity 😮 todo no-
+/*class SEntity       // 🎇 Entity  😮 todo no-
 //  Any combination of stuff
 //  e.g. lamp,  bonfire, flaming barrel, mine, magnetic ball
 //  flying plane,  cloud with thunder, opening gate,
