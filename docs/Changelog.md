@@ -4,7 +4,7 @@ This section lists changes not yet released, but committed to repositories stunt
 WIP means work in progress, unfinished, still being developed.
 
 
-- **25 New tracks**
+- **26 New tracks**
 - 2 new cars: [LF](../data/cars/_previews/LF.jpg), U7 wip
 - New Gameplay: **Fields**🎆, on few SciFi tracks  
   - Few types of areas, that will affect vehicle (if it's inside), by color:  
