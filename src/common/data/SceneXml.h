@@ -46,6 +46,7 @@ struct RoRconfig
 class Scene
 {
 public:
+	//  Init all in Default(), no need here
 
 	//  🏁 car start pos
 	MATHVECTOR <float,3> startPos[2];  // [1] is end for not looped, and start for reversed
@@ -53,7 +54,7 @@ public:
 	std::pair <MATHVECTOR<float,3>, QUATERNION<float>> GetStart(int index, bool looped);
 
 	//  preview cam
-	Ogre::Vector3 camPos, camDir;  // init all in ctor
+	Ogre::Vector3 camPos, camDir;
 
 
 	//  ⛅ Sky
@@ -63,11 +64,15 @@ public:
 	int  rainEmit[NumWeather];
 	Ogre::String rainName[NumWeather];
 
+	//  🍃 wind
+	float windForce, windOfs, windAmpl, windFreq, windYaw;
+
+
 	//  🌞 Sun, Light
 	float ldPitch, ldYaw;  // dir angles
 	SColor lAmb,lDiff,lSpec;
-	
-	bool needLights =0;  // dark, for vehicle
+
+	bool needLights;  // dark, for vehicle
 
 	//  🌫️ Fog
 	float fogStart, fogEnd;  // fake-linear range
@@ -85,15 +90,13 @@ public:
 
 	float damageMul;  // reduce car damage in loops
 	float gravity;  // 9.81
-	bool road1mtr = 1;  // if true (default) road has only 1 surface type
-
-	//  🍃 wind
-	float windForce, windOfs, windAmpl, windFreq, windYaw;
+	bool road1mtr;  // if true (default) road has only 1 surface type
+	float paceR;  // 9 pacenotes radius
 
 
 	//  🔉 sound
 	std::string ambientSnd, sReverbs;  void UpdRevSet();
-	float ambientVol = 1.f;
+	float ambientVol;
 	struct RevSet  // copy from ReverbSet, name = sReverbs, from base if ""
 	{	std::string descr,
 			normal, cave, cavebig, pipe, pipebig, influid;
@@ -128,16 +131,17 @@ public:
 	SGrassLayer grLayersAll[ciNumGrLay];
 	SGrassChannel grChan[4];
 
-	//  model layers  (trees,rocks,etc)  not paged
+	//  🌳 model layers  (trees,rocks,etc)  not paged
 	const static int ciNumVegLay = 25;  // max all, for edit
 	VegetLayer vegLayersAll[ciNumVegLay];
+	
 	std::vector<int> vegLayers;    // active only (on)
 	void UpdVegLayers();
 
 	
 	//  💧 Fluids  ~~~
 	std::vector<FluidBox> fluids;
-	FluidsXml* pFluidsXml =0;  //! set this after Load
+	FluidsXml* pFluidsXml =0;  // ! set this after Load
 	float GetDepthInFluids(Ogre::Vector3 pos, bool skipDeep =0) const;
 	
 	//  📦 Objects  []o
@@ -167,12 +171,12 @@ public:
 	//  🌟 Main methods  ----
 	Scene();
 	void Default();
-	void UpdateFluidsId(), UpdateSurfId();
 
-	// CGuiCom* gcom =0;  // for TrkDir to hmap file
-	// GAME* pGame =0;  // for all surfaces by name, in game not ed
+	void UpdateFluidsId(), UpdateSurfId();
 	std::map <std::string, int>* surf_map =0;  // name to surface id
 	// ! set surf_map before full LoadXml
+	
+	//  Load
 	bool LoadXml(Ogre::String file, bool bTer = true), SaveXml(Ogre::String file);
 	
 	bool LoadXmlCollects(Ogre::String file);

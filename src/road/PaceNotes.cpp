@@ -74,7 +74,7 @@ void PaceNotes::UpdateTxt(PaceNote& n)
 
 
 //  💫 update geometry, visibility  ---------
-void PaceNotes::UpdVis(Vector3 carPos, bool hide)
+void PaceNotes::UpdVis(Vector3 carPos, float paceR, bool hide)
 {
 	const Real dd = pSet->pace_dist, dd2 = dd*dd;
 	int i,s;
@@ -83,7 +83,7 @@ void PaceNotes::UpdVis(Vector3 carPos, bool hide)
 #ifndef SR_EDITOR
 	//  game  ----
 	const int rng = pSet->pace_next;  // vis next count
-	const Real radiusA = 9.f*9.f;  //par 15 pace sphere radius
+	const Real radiusA = paceR * paceR;
 
 	s = vPS.size();
 	for (i=0; i < s; ++i)

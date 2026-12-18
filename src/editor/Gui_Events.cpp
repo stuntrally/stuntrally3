@@ -454,8 +454,9 @@ void CGui::chkTrkReverse(Ck*)
 //  🎗️ trail
 void CGui::chkTrailShow(Ck*)
 {
-	if (app->scn->trail[0])
-		app->scn->trail[0]->SetVisTrail(pSet->trail_show);
+	for (int i=0; i < MAX_Players; ++i)
+	if (app->scn->trail[i])
+		app->scn->trail[i]->SetVisTrail(pSet->trail_show);
 }
 
 

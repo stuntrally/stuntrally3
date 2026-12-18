@@ -20,69 +20,62 @@ Scene::Scene()
 {
 	Default();
 }
+
+//  Init all  same order in .h
 void Scene::Default()
 {
-	secEdited = 0;
+	//  🏁 car start pos
+	startPos[0].Set(0,0,0);  startPos[1].Set(0,0,0);
+	startRot[0].LoadIdentity();  startRot[1].LoadIdentity();
 
-	asphalt = false;  denyReversed = false;  noWrongChks = false;
-	needLights = false;
-	//  game
-	gravity = 9.81f;  damageMul = 1.f;
-	road1mtr = true;
-	
-	ambientSnd = "";  sReverbs = "";
-	ambientVol = 1.f;
+	//  preview cam
+	camPos = Vector3(10.f,20.f,10.f);  camDir = Vector3(0.f,-0.3f,1.f);
 
 	//  ⛅ sky
 	skyMtr = "sky/day_clouds_04_blue";  skyYaw = 0.f;
+	//  🌧️ weather
 	for (int i=0; i < NumWeather; ++i)
 	{	rainEmit[i] = 0;  rainName[i] = "";  }
+	//  🍃 wind
+	windForce = 0.f;
+	windOfs = 0.f;  windAmpl = 0.3f;  windFreq = 0.4f;  windYaw = 0.2f;
+
 	//  🌞 sun
 	ldPitch = 50.f;  ldYaw = 30.f;
 	lAmb  = SColor(0.16f, 0.0f, 0.45f);
 	lDiff = SColor(0.16f, 0.0f, 0.7f);	lSpec = SColor(0.16f, 0.05f, 1.f);
+
+	needLights = false;
 
 	//  🌫️ fog
 	fogStart = 600;  fogEnd = 1600;
 	fogClr = fogClr2 = fogClrH = SColor(0.73f, 0.86f, 1.0f, 1.f);
 	fogHeight = -300.f;  fogHDensity = 100.f;  fogHStart = 0;  fogHEnd = 400;
 	fHDamage = 0.f;
-	//  🌪️ wind
-	windForce = 0.f;
-	windOfs = 0.f;  windAmpl = 0.3f;  windFreq = 0.4f;  windYaw = 0.2f;
 
-	//  particles
+	//  game
+	asphalt = false;  denyReversed = false;  noWrongChks = false;
+	damageMul = 1.f;  gravity = 9.81f;  road1mtr = true;
+	paceR = 9.f;  //par 9 15- pace sphere radius
+	
+	
+	//  🔉 sound
+	ambientSnd = "";  sReverbs = "";
+	ambientVol = 1.f;
+	// pReverbsXml =0;  //?
+
+
+	//  🛞💭  wheel particle types
 	sParDust = "Dust";  sParMud = "Mud";  sParSmoke = "Smoke";
 	sFluidWater = "FluidWater";  sFluidMud = "FluidMud";  sFluidMudSoft = "FluidMudSoft";
 
-	tds.clear();
-	// td.Default();
+	///  ⛰️ Terrains  ----
+	tds.clear();  // td.Default();
+	//  world size
 	bAutoTerSize = 1;  fTerSize = -1.f;
 
-
-	//  🌳 veget
-	densTrees=0;  densGrass=0;  grDensSmooth=6;
-	vegLayers.clear();
-	VegetLayer vgl;
-	for (int i=0; i < ciNumVegLay; ++i)
-		vegLayersAll[i] = vgl;
-
-	for (int i=0; i < ciNumGrLay; ++i)
-	{
-		SGrassLayer* gr = &grLayersAll[i];
-		gr->on = i == 0;
-		gr->material = "grassJungle";  gr->color = SColor(0.f,0.f,1.f);  // white
-		gr->minSx = 1.2f;  gr->minSy = 1.2f;  gr->maxSx = 1.6f;  gr->maxSy = 1.6f;
-	}
-	trRdDist = 3;
-
-	camPos = Vector3(10.f,20.f,10.f);  camDir = Vector3(0.f,-0.3f,1.f);
-
-	//  vectors
-	fluids.clear();  emitters.clear();
-	objects.clear();  collects.clear();
-
-	for (int i=0; i < 4; ++i)  // road surf
+	//  🛣️ Road surfaces
+	for (int i=0; i < 4; ++i)
 	{
 		TerLayer& r = layerRoad[i];
 		r.dust = 0.f;  r.mud = 0.f;  // r.smoke = 1.f;
@@ -90,7 +83,44 @@ void Scene::Default()
 		r.fDamage = 0.f;
 	}
 
+
+	///  🌳🪨  Vegetation params  --------
+	densTrees = 0.f;  densGrass = 0.f;  grDensSmooth = 6;
+	trRdDist = 3;
+
+	//  🌿 grass layers  paged
+	for (int i=0; i < ciNumGrLay; ++i)
+	{
+		SGrassLayer* gr = &grLayersAll[i];
+		gr->on = i == 0;
+		gr->material = "grassJungle";  gr->color = SColor(0.f,0.f,1.f);  // white
+		gr->minSx = 1.2f;  gr->minSy = 1.2f;  gr->maxSx = 1.6f;  gr->maxSy = 1.6f;
+	}
+	SGrassChannel grc;
+	for (int i=0; i < 4; ++i)
+		grChan[i] = grc;
+
+	//  🌳 model layers  not paged
+	vegLayers.clear();
+	VegetLayer vgl;
+	for (int i=0; i < ciNumVegLay; ++i)
+		vegLayersAll[i] = vgl;
+
+	// pFluidsXml =0;  //?
+
+	//  vectors
+	fluids.clear();  emitters.clear();
+	objects.clear();  collects.clear();  //qcols.clear();
+	fields.clear();
+
+
+	//  for info
+	baseTrk = "";
+	secEdited = 0;
+
 	rorCfg.Default();
+
+	// surf_map =0;  //?
 }
 
 

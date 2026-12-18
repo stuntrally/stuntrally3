@@ -76,7 +76,7 @@ public:
 	void Reset();
 	
 	//  💫 Update
-	void UpdVis(Ogre::Vector3 carPos, bool hide=false);
+	void UpdVis(Ogre::Vector3 carPos, float paceR=9.f, bool hide=false);
 	void updTxt(PaceNote& n, bool vis);
 
 private:

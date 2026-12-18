@@ -449,7 +449,7 @@ void App::update( float dt )
 	
 	//  pace vis
 	if (scn->pace[0])
-		scn->pace[0]->UpdVis(Vector3::ZERO, edMode == ED_PrvCam);
+		scn->pace[0]->UpdVis(Vector3::ZERO, scn->sc->paceR, edMode == ED_PrvCam);
 
 	if (scn->trail[0])
 		scn->trail[0]->SetVisTrail(pSet->trail_show);// UpdLodVis(1.f, 0);
