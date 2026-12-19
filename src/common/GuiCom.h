@@ -267,8 +267,8 @@ public:
 
 
 	//  🔉 Sound  --------------------------
-	SlV(VolMaster);  SlV(VolHud);
-	SV svVolDynamic, svVolAmbient;  Ck ckReverb;
+	SlV(VolMaster);  SlV(VolHud);  SlV(VolAmbient);
+	SV svVolDynamic;  Ck ckReverb;
 	Ck ckSndDynamic;
 #ifndef SR_EDITOR  // game
 	SV svVolEngine, svVolTurbo, svVolGear;

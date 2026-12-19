@@ -31,7 +31,8 @@ public:
 	void ReloadSimData();
 	bool reloadSimNeed = 0, reloadSimDone = 0;  //for tweak tire save
 	
-	bool InitializeSound();  void LoadHudSounds();
+	bool InitializeSound();
+	void LoadHudSounds(std::string ambient_name, float ambient_vol);
 	void End();
 
 	void Test();
@@ -44,6 +45,7 @@ public:
 	
 	/// ---  🆕 new game  ========
 	void LeaveGame(bool dstTrk);  // call in this order
+	void StartAmbient();
 	bool NewGameDoLoadTrack();  // track
 	bool NewGameDoLoadMisc(float pre_time,  // timer,etc
 		std::string ambient_snd, float ambient_vol);
@@ -81,8 +83,11 @@ public:
 	SoundMgr* snd =0;
 	Sound* snd_chk =0, *snd_chkwr =0,
 		*snd_lap =0, *snd_lapbest =0,
-		*snd_stage =0, *snd_win[3]={0,0,0}, *snd_fail =0;
-	void UpdHudSndVol(), DeleteHudSounds();
+		*snd_stage =0, *snd_win[3]={0,0,0}, *snd_fail =0,
+		*snd_ambient =0;
+	float vol_ambient = 1.f;
+	void UpdHudSndVol(), UpdSndVolAmbient();
+	void DeleteHudSounds();
 
 
 	///  New  carsim  -------------

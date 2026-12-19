@@ -1,3 +1,4 @@
+based on:
 
 Bike model - SR vehicle BV
 Author: gakpoenya
@@ -6,9 +7,9 @@ https://www.blendswap.com/blends/view/60751
 
 Modified model for 3 axles by CryHam
 
-Rear tires from - SR vehicle TU
-Authors: carlospanganiban, Chris Kuhn (KuhnIndustries)
+Rear tires from - SR vehicle TW
+Author: irokrhus
 License: CC-BY
-https://www.blendswap.com/blends/view/51751
-
+https://www.blendswap.com/blends/view/49492
+	
 Import, settings and code for 6 wheeled by CryHam

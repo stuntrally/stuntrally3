@@ -529,8 +529,8 @@ void App::LoadGame()
 		pGame->timer.end_sim = false;
 	}
 
-	pGame->NewGameDoLoadMisc(pretime,
-		scn->sc->ambientSnd, scn->sc->ambientVol);
+	pGame->NewGameDoLoadMisc(pretime,  // 🔊
+		"ambient/"+scn->sc->ambientSnd, scn->sc->ambientVol);
 }
 //---------------------------------------------------------------------------------------------------------------
 
@@ -865,6 +865,8 @@ void App::LoadMisc()
 		{	//car->fCam->mTerrain = scn->ter;  //?
 			//car->fCam->mWorld = &(pGame->collision);
 	}	}
+
+	pGame->StartAmbient();  // 🔊
 }
 
 

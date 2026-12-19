@@ -1,10 +1,19 @@
 ---- sounds from
 https://www.freesound.org/
-most edited by CryHam, in Audacity
+
+most edited by CryHam, in Audacity, Tenacity
 
 http://creativecommons.org/licenses/by/4.0/
 http://creativecommons.org/licenses/by/3.0/
 http://creativecommons.org/publicdomain/zero/1.0/
+
+
+-------- SR 3 new  ambient/*  --------
+
+---- heavy-rain-wind1-loud.ogg  heavy-rain-wind2-med.ogg  heavy-rain-wind3-low.ogg
+Name: Heavy rain
+Author: cdrk    License: CC-BY-4.0    Date: Feb 21st, 2015
+https://freesound.org/people/cdrk/sounds/264598/
 
 
 -------- SR 2 old  fluids/*  hit/*  --------

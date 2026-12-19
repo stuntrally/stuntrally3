@@ -1863,7 +1863,7 @@
 	<Tag name="Hint-27">Handbrake</Tag>
 	<Tag name="Hint-27text">Use handbrake very shortly in very sharp turns. It will lock rear wheels and make car turn faster.</Tag>
 	<Tag name="Hint-28">Fields</Tag>
-	<Tag name="Hint-28text">Field areas may appear on tracks (SciFi, Anomaly). These areas affect vehicle if in inside. Yellow does anti-gravity, blue accelerates, green does damping. Lastly red, teleports to other location.</Tag>
+	<Tag name="Hint-28text">Field areas may appear on tracks (SciFi, Anomaly). These areas affect vehicle if inside. Yellow does anti-gravity, blue accelerates, green does damping. Lastly red, teleports to other location.</Tag>
 
 
 <!--  ............................................................................................................................  -->

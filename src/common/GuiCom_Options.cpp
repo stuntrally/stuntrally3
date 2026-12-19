@@ -261,7 +261,7 @@ void CGuiCom::GuiInitGraphics()  // ? not yet: called on preset change with bGI 
 	//  🔉 Sound
 	//------------------------------------------------------------
 	sv= &svVolMaster;	sv->Init("VolMaster",	&pSet->s.vol_master, 0.f, 2.0f);  sv->DefaultF(1.55f);  SevC(VolMaster);
-	sv= &svVolAmbient;	sv->Init("VolAmbient",	&pSet->s.vol_ambient, 0.f, 2.0f);  sv->DefaultF(1.f);
+	sv= &svVolAmbient;	sv->Init("VolAmbient",	&pSet->s.vol_ambient, 0.f, 1.0f);  sv->DefaultF(1.f);  SevC(VolAmbient);
 	sv= &svVolDynamic;	sv->Init("VolDynamic",  &pSet->s.vol_dynamic, 0.f, 2.0f);  sv->DefaultF(1.f);
 	ck= &ckSndDynamic;	ck->Init("SndDynamic",  &pSet->s.snd_dynamic);
 
@@ -564,7 +564,7 @@ void CGuiCom::slVolMaster(SV*)
 #ifndef SR_EDITOR
 	app->pGame->ProcessNewSettings();
 #else
-	// todo ed snd..
+
 #endif
 }
 
@@ -573,6 +573,16 @@ void CGuiCom::slVolHud(SV*)
 #ifndef SR_EDITOR
 	app->pGame->UpdHudSndVol();
 #else
+
+#endif
+}
+
+void CGuiCom::slVolAmbient(SV*)
+{
+#ifndef SR_EDITOR
+	app->pGame->UpdSndVolAmbient();
+#else
 	// todo ed snd..
 #endif
 }
+

@@ -47,7 +47,7 @@ GAME::GAME(SETTINGS* pSettings)
 }
 
 
-//  start the game
+//  start the game, once in Create
 void GAME::Start()
 {
 	//Test();  return;  // unit tests-
@@ -310,7 +310,7 @@ bool GAME::InitializeSound()
 		LogO("@  Sound init - Disabled.");
 		return false;
 	}else
-		LoadHudSounds();  //`
+		LoadHudSounds("", 1.f);  //`
 	
 	LogO("@  Sound init ok.");
 	return true;
@@ -318,7 +318,7 @@ bool GAME::InitializeSound()
 
 
 //  hud sounds 🔊
-void GAME::LoadHudSounds()
+void GAME::LoadHudSounds(string ambient_name, float ambient_vol)
 {
 	Ogre::Timer ti;
 	snd_chk = snd->createInstance("hud/chk");
@@ -330,7 +330,15 @@ void GAME::LoadHudSounds()
 	for (int i=0; i < 3; ++i)
 		snd_win[i] = snd->createInstance("hud/win"+toStr(i));
 	
+	LogO(string(":::@ Sound ambient: ")+ambient_name+"  vol: "+fToStr(ambient_vol,2,4));
+	if (!ambient_name.empty())
+	{
+		snd_ambient = snd->createInstance(ambient_name);
+		vol_ambient = ambient_vol;
+	}
+	UpdSndVolAmbient();
 	UpdHudSndVol();
+
 	LogO(":::* Time Hud Sounds: "+ fToStr(ti.getMilliseconds(),0,3) +" ms");
 }
 
@@ -347,8 +355,17 @@ void GAME::UpdHudSndVol()
 		snd_win[i]->setGain(g);
 }
 
+void GAME::UpdSndVolAmbient()
+{
+	float g = std::min(1.f, vol_ambient * pSet->s.vol_ambient);
+	if (snd_ambient)
+		snd_ambient->setGain(g);
+}
+
 void GAME::DeleteHudSounds()
 {
+	delete snd_ambient;  snd_ambient = 0;
+
 	delete snd_chk;  snd_chk = 0;
 	delete snd_chkwr;  snd_chkwr = 0;
 	delete snd_lap;  snd_lap = 0;
@@ -567,11 +584,17 @@ bool GAME::NewGameDoLoadMisc(float pre_time, std::string ambient_name, float amb
 	timer.AddCar("ghost");
 
 	//  sounds 🔊  ----
-	LoadHudSounds();
+	LoadHudSounds(ambient_name, ambient_vol);
 
 	snd->sound_mgr->CreateSources();  //))
 
 	return true;
+}
+
+void GAME::StartAmbient()
+{
+	if (snd_ambient)
+		snd_ambient->start();
 }
 
 ///  clean up all game data
