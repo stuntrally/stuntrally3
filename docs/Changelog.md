@@ -10,6 +10,7 @@ WIP means work in progress, unfinished, still being developed.
   - Few types of areas, that will affect vehicle (if it's inside), by color:  
   🟦blue: accelerate, 🟨yellow: antigravity, 🟩green: damping, 🟥red: teleport, to other location.
   - Gravity can be spherical (pull or push), e.g. on MiniMoons or Test-Fields tracks.
+- Added *ambient sounds* on few tracks (rain, wind, etc.)
 - Renewed vehicle preview images
 - Hud
   - New **gauges** (for speed, rpm), recolored and with glow, now 14 total

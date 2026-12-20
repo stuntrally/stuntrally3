@@ -8,15 +8,35 @@ http://creativecommons.org/licenses/by/3.0/
 http://creativecommons.org/publicdomain/zero/1.0/
 
 
--------- SR 3 new  ambient/*  --------
+-------- SR 3.4  new  ambient/*  --------
 
 ---- heavy-rain-wind1-loud.ogg  heavy-rain-wind2-med.ogg  heavy-rain-wind3-low.ogg
 Name: Heavy rain
 Author: cdrk    License: CC-BY-4.0    Date: Feb 21st, 2015
 https://freesound.org/people/cdrk/sounds/264598/
 
+---- heavy-rain2-1thunder.ogg  heavy-rain2-2norm.ogg
+Name: Heavy rain
+Author: lebaston100    License: CC-BY-4.0    Date: July 27th, 2014
+https://freesound.org/people/lebaston100/sounds/243628/
 
--------- SR 2 old  fluids/*  hit/*  --------
+---- heavy-rain3.ogg
+Name: LS_34173_PH_HeavyRain.wav
+Author: kevp888    License: CC-BY-4.0    Date: March 20th, 2019
+https://freesound.org/people/kevp888/sounds/464041/
+
+---- heavy-rain4-1thunder.ogg  heavy-rain4-2close.ogg
+Name: Heavy rain and thunderstorm
+Author: itsramon    License: CC-BY-4.0    Date: July 1st, 2022
+https://freesound.org/people/itsramon/sounds/640360/
+
+---- rain-leaves-1medium.ogg  rain-leaves-2light.ogg
+Name: Rain on Leaves.wav
+Author: theplax    License: CC-BY-4.0    Date: March 25th, 2023
+https://freesound.org/people/theplax/sounds/680402/
+
+
+-------- SR 2  old  fluids/*  hit/*  --------
 
 ---- fluids/water*.wav  fluids/mud1.wav
 Name: large splashes
@@ -54,6 +74,7 @@ Author: Halleck    License: CC-BY-4.0    Date: June 1st, 2011
 https://freesound.org/people/Halleck/sounds/121645/
 
 
+-------- SR 3.3  new  
 ------------  vehicle/*  engines  ------------
 
 Author: CryHam   License: CC-BY-4.0    Date: 24-12-2024
