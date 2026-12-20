@@ -64,7 +64,6 @@ void CGui::SetGuiFromXmls()
 	{	svRainRate[i].Upd();
 		_Cmb(cmbRain[i], sc->rainName[i]);
 	}
-	_Cmb(cmbReverbs, sc->sReverbs);  UpdRevDescr();
 	
 	//  ⛰️ Terrain
 	//-----------------------------------------------
@@ -94,6 +93,8 @@ void CGui::SetGuiFromXmls()
 	ckTerrainEmissive.Upd(&td().emissive);
 	ckNoWrongChks.Upd(&sc->noWrongChks);
 	SldUpd_Game();
+	_Cmb(cmbReverbs, sc->sReverbs);  UpdRevDescr();
+	_Cmb(cmbAmbient, sc->ambientSnd);
 	UpdEdInfo();
 	
 	//  🛞💭 Surface

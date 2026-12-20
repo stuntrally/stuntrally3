@@ -419,6 +419,7 @@ void CGui::SldUpd_Game()
 {
 	svDamage.UpdF(&sc->damageMul);
 	svGravity.UpdF(&sc->gravity);
+	svAmbientVol.UpdF(&sc->ambientVol);
 
 	svWindForce.UpdF(&sc->windForce);
 	svWindOfs.UpdF(&sc->windOfs);
@@ -436,6 +437,12 @@ void CGui::UpdRevDescr()
 {
 	sc->UpdRevSet();
 	txtRevebDescr->setCaption(sc->revSet.descr);
+}
+
+void CGui::comboAmbient(Cmb cmb, size_t val)  // ambient
+{
+	String s = cmb->getItemNameAt(val);
+	sc->ambientSnd = s;
 }
 
 //  🚦 Pacenotes

@@ -347,9 +347,11 @@ public:
 	CK(DenyReversed);  CK(TiresAsphalt);
 	CK(NoWrongChks);  CK(NeedLights);
 	void SldUpd_Game();
-	//  sound
+	//  🔉 Sound
 	Txt txtRevebDescr =0;
 	Cmb cmbReverbs =0;  void comboReverbs(CMB), UpdRevDescr();
+	Cmb cmbAmbient =0;  void comboAmbient(CMB);
+	SV svAmbientVol;
 	//  info
 	Txt txtEdInfo =0;  void UpdEdInfo();
 	

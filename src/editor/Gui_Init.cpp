@@ -591,6 +591,7 @@ void CGui::InitGui()
 	ck= &ckNoWrongChks;		ck->Init("NoWrongChks",		&sc->noWrongChks);
 	ck= &ckNeedLights;		ck->Init("NeedLights",		&sc->needLights);
 	txtEdInfo = fTxt("EdInfo");
+	sv= &svAmbientVol;		sv->Init("AmbientVol",		&sc->ambientVol,   0.f,1.f, 1.f, 2,4);  sv->DefaultF(0.6f);
 	
 	
 	///  🚦 Pacenotes  ------------------------------------

@@ -44,6 +44,10 @@ void CGui::InitGuiLists()
 	for (u=0; u < data->reverbs->revs.size(); ++u)
 		cmbReverbs->addItem(data->reverbs->revs[u].name);
 
+	gcom->GetMaterials("sounds.cfg", true, "ambient");
+	Cmb(cmbAmbient, "CmbAmbient", comboAmbient);
+	for (auto& s : gcom->vsMaterials)
+		cmbAmbient->addItem(s);
 
 	//---------------------  🌧️ Weather  ---------------------
 	gcom->GetMaterials("weather.particle", true, "particle_system");
