@@ -35,6 +35,11 @@ Name: Rain on Leaves.wav
 Author: theplax    License: CC-BY-4.0    Date: March 25th, 2023
 https://freesound.org/people/theplax/sounds/680402/
 
+---- rain5-1close-norm.ogg  rain5-2birds-norm.ogg  rain5-3close-med.ogg
+Name: summer storm.mp3
+Author: jimsim    License: CC-BY-4.0    Date: May 19th, 2014
+https://freesound.org/people/jimsim/sounds/238155/
+
 
 -------- SR 2  old  fluids/*  hit/*  --------
 
