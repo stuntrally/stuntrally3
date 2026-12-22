@@ -293,14 +293,21 @@ void CGui::ToolSceneXml()
 
 		//  🌊 Fluids  --------
 		for (auto& f : sc.fluids)
-		if (!f.solid)
 		{
-			if (f.size.y < 1.f)
-				LogO(trk + " ! Very shallow fluid: "+f.name+"  depth: size.y= "+fToStr(f.size.y));
+			if (f.size.x > 34000.f || f.size.z > 34000.f)
+				LogO(trk + " ! Too big fluid: "+f.name+"  size.x= "+fToStr(f.size.x,0,5)+" z= "+fToStr(f.size.z,0,5));
 			else
-			if (f.size.y < 20.f)
-				LogO(trk + " Shallow fluid: "+f.name+"  depth: size.y= "+fToStr(f.size.y));
-		}
+			if (f.size.x > 20000.f || f.size.z > 20000.f)
+				LogO(trk + " Very big fluid: "+f.name+"  size.x= "+fToStr(f.size.x,0,5)+" z= "+fToStr(f.size.z,0,5));
+			
+			if (!f.solid)
+			{
+				if (f.size.y < 1.f)
+					LogO(trk + " ! Very shallow fluid: "+f.name+"  depth: size.y= "+fToStr(f.size.y));
+				else
+				if (f.size.y < 20.f)
+					LogO(trk + " Shallow fluid: "+f.name+"  depth: size.y= "+fToStr(f.size.y));
+		}	}
 
 		if (modif)
 			sc.SaveXml(path +"scene.xml");  /// resave
