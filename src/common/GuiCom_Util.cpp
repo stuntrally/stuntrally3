@@ -672,7 +672,7 @@ void CGuiCom::GetMaterials(String filename, bool clear, String type)
 				if (StringUtil::startsWith(line, type))
 				{
 					//LogO(line);
-					Ogre::vector<String>::type vec = StringUtil::split(line," \t:");
+					Ogre::vector<String>::type vec = StringUtil::split(line," /\t:");
 					bool skipFirst = true;
 					for (auto it = vec.begin(); it < vec.end(); ++it)
 					{

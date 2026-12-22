@@ -9,7 +9,7 @@ angular-damping = 0.0
 roll  = 200.0
 pitch = 400.0
 yaw   = 500.0
-yaw2  = 1.5
+yaw2  = 1.0
 
 [ flares ]
 front-pos0 = 0.6,1.86, -0.13

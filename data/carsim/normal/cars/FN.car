@@ -2,14 +2,14 @@ drive = AWD
 # all positions have x,y,z dir going + to: right, front, up
 
 [ steering ]
-max-angle = 27
+max-angle = 28
 angular-damping = 0.0
 
 [ rot_drag ]
 roll  = 100.0
 pitch = 400.0
 yaw   = 500.0
-yaw2  = 5.0
+yaw2  = 2.0
 
 [ flares ]
 front-pos0 = 0.63,1.99, -0.05

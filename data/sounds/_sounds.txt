@@ -25,7 +25,7 @@ Name: LS_34173_PH_HeavyRain.wav
 Author: kevp888    License: CC-BY-4.0    Date: March 20th, 2019
 https://freesound.org/people/kevp888/sounds/464041/
 
----- heavy-rain4-1thunder.ogg  heavy-rain4-2close.ogg
+---- rain4-1thunder.ogg  rain4-2close.ogg
 Name: Heavy rain and thunderstorm
 Author: itsramon    License: CC-BY-4.0    Date: July 1st, 2022
 https://freesound.org/people/itsramon/sounds/640360/

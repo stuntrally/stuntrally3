@@ -3,7 +3,7 @@ wheels = 6
 # all positions have x,y,z dir going + to: right, front, up
 
 [ steering ]
-max-angle = 27
+max-angle = 31
 angular-damping = 0.0
 flip-pow-mul = 1.5
 
@@ -11,7 +11,7 @@ flip-pow-mul = 1.5
 roll  = 400.0
 pitch = 500.0
 yaw   = 600.0
-yaw2  = 1.0
+yaw2  = 0.8
 
 [ flares ]
 front-pos0 = 0.15,0.96, -0.14
@@ -34,7 +34,7 @@ reverse-lit1 = 1
 rot_fix = on
 boost-name = BoostViol
 boost-color = 0.1, 0.1, 1.0
-boost0-pos = 0.0, -1.2, -0.2
+boost0-pos = 0.0, -1.1, -0.22
 
 #  collision shape params
 #---------------------------
@@ -141,7 +141,7 @@ factors-file = first
 #---------------------------
 [ tire-both ]
 radius = 0.48
-friction = 1.39
+friction = 1.42
 rolling-resistance = 6.3e-2, 26.5e-5
 rotational-inertia = 4.5
 tread = 0.0
