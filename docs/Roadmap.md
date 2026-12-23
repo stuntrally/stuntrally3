@@ -242,18 +242,21 @@ slow track load, shaders cache big
 ----
 ### Data
 
-🚗! New **Vehicles**: [new page](vehicles.md), [old topic](https://forum.freegamedev.net/viewtopic.php?f=80&t=18526), models **collection** [link](https://sketchfab.com/cryham/collections/vehicles-todo-for-stunt-rally-327a2dd7593f47c7b97af6b806a60bb8)  
+🚗New **Vehicles**, details in docs: [vehicles](vehicles.md).
 
-🌳new [trees](trees.md), plants  
+🌳new [trees](trees.md), plants (not needed now)  
 
 📦 New static Objects, *tall* city buildings, dynamic hay  
 redo or replace lowest quality meshes: , skyscraper* 🏢  
 
 🏢 finish rest of 0AD han buildings, new pers, maur, others?  
 
-🌟 Sceneries: Spring blooming🌸 trees, Fractal, Organic?, Fruit, Candy-  
+🌟 **Sceneries**:
+- Spring, add blooming🌸 trees
+- Fractal (with or inside [these](https://sketchfab.com/Aiekick/models))
+- Fruit, Organic?
 
-[Horizons](Tasks.md#horizons), add to rest of tracks  
+[Horizons](Tasks.md#horizons), add to rest of tracks (not needed now)  
 
 
 ----

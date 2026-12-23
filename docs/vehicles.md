@@ -1,23 +1,62 @@
-## Vehicles
+# Vehicles
 
-*Post from forum.*  
 Future plans for vehicles, models list etc.
 
 
-## 🚗Cars, new vehicles - done and to do
+## 🔗Links
 
-Old [topic here](https://forum.freegamedev.net/viewtopic.php?f=80&t=18526) with previous 4th list.
+Newest edition of this *to do* list, from 22.12.2026, last updated: 22.12.2026
 
-Continues here for SR 3.x and beyond.
+### gravel
+
+- [WIP] NG, https://sketchfab.com/3d-models/nissan-gt-6efe436ad3144dcf8a280daf2965c28d  
+or https://sketchfab.com/3d-models/custom-2017-nissan-gtr-a79151120b524854a958ce46a3b064a8
+or https://blendswap.com/blend/17732
+
+- S4, https://sketchfab.com/3d-models/subaru-impreza-wrx-sti-2004-custom-08296bc950364621b6174a3078bb19e0  
+not https://sketchfab.com/3d-models/generic-toyama-xr-sedan-a161542c38ac44fca3b1c283f6d986bb
+
+### fast
+
+- LT, fast, electrc:  https://sketchfab.com/3d-models/lamborghini-terzor-9e6d7703a9a84eb8b6bdc2f653cd16c0  
+
+- Formula 1 - 360E concept, https://blendswap.com/blend/21366
+
+- fast, electrc:  TYPE 4 - Concept Car,  https://blendswap.com/blend/33230
+
+### 6 wheeled
+
+- https://sketchfab.com/3d-models/wildlife-protection-special-vehicle-4be4022ad8884ded9ca959f9a89ca9ed
+- https://sketchfab.com/3d-models/mars-rover-fa3ea873b12e4dd69ac970fd7c6fb066
+
+### trucks
+
+- Semi Truck - cab, https://blendswap.com/blend/11229
+
+### big wheels
+
+- https://sketchfab.com/3d-models/pickup-truck-6839976d5b18430fb2398f9d42661163
+- https://sketchfab.com/3d-models/dodge-chalenger-offroad-1738869517464b20a1da4ff7fc6b98a8
+- https://sketchfab.com/3d-models/baja-eb080dfeddfd45558fb7fd09f476031a
+
+### hover
+
+- https://blendswap.com/blend/17964
 
 
-Rather low priority, unless we get too bored with current vehicles again and go into this.
+## 🗒️Lists
 
-I'll be short this time:
-- I have a list of vehicles I'd like in SR3, my [collection](https://sketchfab.com/cryham/collections) is [on sketchfab](https://skfb.ly/oDrzD).
-- I'd focus on Sci-Fi, and concept models, not based on real vehicles, nor cars.
+More links in my lists, of vehicles I'd like in SR:  
+https://sketchfab.com/cryham/collections
 
-## General info
+- https://sketchfab.com/cryham/collections/vehicles-todo-for-stunt-rally-327a2dd7593f47c7b97af6b806a60bb8  
+- https://sketchfab.com/cryham/collections/vehicles-in-stunt-rally-already-b478078f853644349fe0758b3c448170  
+
+and on blendswap (older, safer):  
+https://blendswap.com/profile/28453?tab=likes
+
+
+## ℹ️General info
 
 If you're a 3D model artist or have some knowledge in Blender, and want to help here then please reply or email me.  
 If you have skills to follow this process, I'd be also open for other vehicles.
@@ -37,8 +76,25 @@ Models in my collection still need some work (like 2 days to even 3 weeks):
 - exporting and testing
 
 
-## Posts
+----
+## 📜Posts
 
+*Posts from forum below.*  
+
+#### 🚗Cars, new vehicles - done and to do
+
+Old forum [topic here](https://forum.freegamedev.net/viewtopic.php?f=80&t=18526) with previous 4th list.
+
+Continues here for SR 3.x and beyond.
+
+
+Rather low priority, unless we get too bored with current vehicles again and go into this.
+
+I'll be short this time:
+- I have a list of vehicles I'd like in SR3, my [collection](https://sketchfab.com/cryham/collections) is [on sketchfab](https://skfb.ly/oDrzD).
+- I'd focus on Sci-Fi, and concept models, not based on real vehicles, nor cars.
+
+----
 Lastly, post if you have comments about done cars, especially after testing them.
 
 - CryHam · 4 Dec 2023
@@ -72,8 +128,7 @@ Model is this here.
 
 We will also soon have this racing hovercraft, just fan powered.
 
-Model here
-❤️
+Model here.
 
 - CryHam · 30 Mar 2024
 
