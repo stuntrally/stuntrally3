@@ -60,7 +60,7 @@ friction = 0.4
 sound = electric
 position = 0.0, 0.52, 0.05
 mass = 230.0
-rpm-limit = 9000
+rpm-limit = 12000
 inertia = 0.20
 start-rpm = 100
 stall-rpm = 50
@@ -72,10 +72,13 @@ torque-curve-01 = 2000, 1120
 torque-curve-02 = 3000, 1110
 torque-curve-03 = 4000, 1100
 torque-curve-04 = 5000, 1050
-torque-curve-05 = 6000, 1000
-torque-curve-06 = 7000, 900
-torque-curve-07 = 8000, 800
-torque-curve-08 = 9000, 700
+torque-curve-05 = 6000, 1020
+torque-curve-06 = 7000, 980
+torque-curve-07 = 8000, 950
+torque-curve-09 = 9000, 880
+torque-curve-10 = 10000, 850
+torque-curve-11 = 11000, 800
+torque-curve-12 = 12000, 750
 real-pow-tq-mul = 1.1
 sound-vol-mul = 2.5
 
@@ -188,7 +191,7 @@ ground-position = -0.95, 0, 0.4
 [ drag ]
 position = 0.0, 0.0, 0.1
 frontal-area = 5.0
-drag-coefficient = 0.4
+drag-coefficient = 0.2
 
 [ wing-front ]
 position = 0.0, 1.35, 0.20
@@ -282,17 +285,17 @@ hinge = 0, 0, 0
 # (for car total mass and inertia) also use engine mass and position
 #---------------------------
 [ particle-00 ]  # front
-mass = 300.0
+mass = 250.0
 position =  0.9, 1.1, -0.046
 
 [ particle-01 ]
-mass = 300.0
+mass = 250.0
 position = -0.9, 1.1, -0.046
 
 [ particle-02 ]  # rear
-mass = 300.0
+mass = 250.0
 position =  0.9, -1.17, -0.046
 
 [ particle-03 ]
-mass = 300.0
+mass = 250.0
 position = -0.9, -1.17, -0.046
