@@ -47,6 +47,7 @@
  
 <c id="SX"  o="4" m="Jaguar"      v="2.0" r="5" w="3" d="3" s="5.3"  y="2017" t="Asphalt"    b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.05"  a="Socksthecat" />
 <c id="LF"  o="4" m="Tiger"       v="3.4" r="4" w="3" d="4" s="5.5"  y="2015" t="Asphalt"    b="1" j="1" l="1" p="1" u="0"  e="0.97" n="1.03"  a="MasterLife" />
+
 <c id="YG"  o="4" m="Puma"        v="2.6" r="4" w="3" d="4" s="6.1"  y="2012" t="Asphalt"    b="2" j="1" l="1" p="0" u="0"  e="1.06" n="1.05"  a="ollitei" />
 <c id="Y7"  o="4" m="Leopard"     v="2.6" r="4" w="3" d="4" s="6.4"  y="2013" t="Asphalt"    b="2" j="1" l="1" p="0" u="0"  e="1.06" n="1.05"  a="hasapeta" />
 
@@ -67,7 +68,8 @@
 <c id="R3"  o="4" m="Falcon"      v="3.1" r="4" w="4" d="2" s="8.4"  y="2239" t="Hover"      b="0" j="0" l="0" p="0" u="0"  e="1.22" n="1.23"  a="Unity Fan youtube channel" />
 
 <c id="Q1"  o="1" m="Owl"         v="3.1" r="4" w="2" d="3" s="8.0"  y="2305" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.20" n="1.33"  a="Multipainkiller Studio" />
-<c id="Q3"  o="1" m="Sparrow"     v="3.1" r="4" w="2" d="3" s="9.5"  y="2321" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="3dsofsan" />
+<c id="Q2"  o="1" m="Sparrow"     v="3.4" r="4" w="2" d="3" s="9.0"  y="2316" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="z1Rome" />
+<c id="Q3"  o="1" m="Swallow"     v="3.1" r="4" w="2" d="3" s="9.5"  y="2321" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="3dsofsan" />
 
 	<!--  e and n - are the vehicle time multipliers for simultation modes - easy and normal
 		Less means bigger track time (more points, easier to qualify).
