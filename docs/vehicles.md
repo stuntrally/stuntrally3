@@ -5,37 +5,40 @@ Future plans for vehicles, models list etc.
 
 ## 🔗Links
 
-Newest edition of this *to do* list, from 22.12.2026, last updated: 22.12.2026
+Newest edition of this *to do* list, from 22.12.2026, last updated: 24.12.2026
+
+Legend:  [WIP] - already started  
+Priorities:  ! high, ^ normal
 
 ### gravel
 
-- [WIP] NG, https://sketchfab.com/3d-models/nissan-gt-6efe436ad3144dcf8a280daf2965c28d  
+- ! [WIP] NG, https://sketchfab.com/3d-models/nissan-gt-6efe436ad3144dcf8a280daf2965c28d  
 or https://sketchfab.com/3d-models/custom-2017-nissan-gtr-a79151120b524854a958ce46a3b064a8
 or https://blendswap.com/blend/17732
 
-- S4, https://sketchfab.com/3d-models/subaru-impreza-wrx-sti-2004-custom-08296bc950364621b6174a3078bb19e0  
+- ! S4, https://sketchfab.com/3d-models/subaru-impreza-wrx-sti-2004-custom-08296bc950364621b6174a3078bb19e0  
 not https://sketchfab.com/3d-models/generic-toyama-xr-sedan-a161542c38ac44fca3b1c283f6d986bb
 
 ### fast
 
-- LT, fast, electrc:  https://sketchfab.com/3d-models/lamborghini-terzor-9e6d7703a9a84eb8b6bdc2f653cd16c0  
+- ^ LT, fast, electrc:  https://sketchfab.com/3d-models/lamborghini-terzor-9e6d7703a9a84eb8b6bdc2f653cd16c0  
 
-- Formula 1 - 360E concept, https://blendswap.com/blend/21366
+- ^ Formula 1 - 360E concept, https://blendswap.com/blend/21366
 
 - fast, electrc:  TYPE 4 - Concept Car,  https://blendswap.com/blend/33230
 
 ### 6 wheeled
 
-- https://sketchfab.com/3d-models/wildlife-protection-special-vehicle-4be4022ad8884ded9ca959f9a89ca9ed
+- ^ https://sketchfab.com/3d-models/wildlife-protection-special-vehicle-4be4022ad8884ded9ca959f9a89ca9ed
 - https://sketchfab.com/3d-models/mars-rover-fa3ea873b12e4dd69ac970fd7c6fb066
 
 ### trucks
 
-- Semi Truck - cab, https://blendswap.com/blend/11229
+- ^ Semi Truck - cab, https://blendswap.com/blend/11229
 
 ### big wheels
 
-- https://sketchfab.com/3d-models/pickup-truck-6839976d5b18430fb2398f9d42661163
+- ^ https://sketchfab.com/3d-models/pickup-truck-6839976d5b18430fb2398f9d42661163
 - https://sketchfab.com/3d-models/dodge-chalenger-offroad-1738869517464b20a1da4ff7fc6b98a8
 - https://sketchfab.com/3d-models/baja-eb080dfeddfd45558fb7fd09f476031a
 

@@ -5,13 +5,16 @@ WIP means work in progress, unfinished, still being developed.
 
 
 - **29 New tracks**
-- 2 new cars: [LF](../data/cars/_previews/LF.jpg), U7 wip
-- New Gameplay: **Fields**🎆, on few SciFi tracks  
+- 5 New **vehicles**
+  - 1 new car: [LF](../data/cars/_previews/LF.jpg), new fast 6-wheeled: [U7](../data/cars/_previews/U7.jpg)
+  - 3 new drones: [Q2](../data/cars/_previews/Q2.jpg), [Q4](../data/cars/_previews/Q4.jpg), [Q5](../data/cars/_previews/Q5.jpg)
+  - Renewed vehicle preview images
+- New Gameplay: **Fields**🎆, on few SciFi tracks (also Anomaly and rarely other)  
   - Few types of areas, that will affect vehicle (if it's inside), by color:  
   🟦blue: accelerate, 🟨yellow: antigravity, 🟩green: damping, 🟥red: teleport, to other location.
   - Gravity can be spherical (pull or push), e.g. on MiniMoons or Test-Fields tracks.
-- Added *ambient sounds* on few tracks (rain, wind, etc.)
-- Renewed vehicle preview images
+- Game
+  - Added **ambient sounds** on some tracks (all with rain, wind, etc.)
 - Hud
   - New **gauges** (for speed, rpm), recolored and with glow, now 14 total
   - Gauges and minimap layouts - changeable location on screen
@@ -29,8 +32,8 @@ WIP means work in progress, unfinished, still being developed.
       hide removes (big, on FloatingIslands) Objects  
       from roadDensity for vegetation, and from road preview for minimap
   - manual world size, in scene.xml <terrains size=""
-    - e.g. for FloatingIslands, hard to edit, also game has bad minimap
-  - added same pages from game's Help, also to editor, after Input
+    - e.g. for FloatingIslands, hard to edit, also game has bad: minimap, pacenotes, racing line
+  - added all pages from game's Help, also to editor, after Input
 - Added game command line arguments: prv, prvfar, prvnear
   - to start with preview camera setup for making vehicle preview images
 - Updated **docs** (a lot) and screenshots
