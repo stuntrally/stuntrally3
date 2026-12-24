@@ -201,6 +201,7 @@
 	<Tag name="Lizard">Lizard</Tag>
 	<Tag name="Weasel">Weasel</Tag>
 	<Tag name="Wolf">Wolf</Tag>
+	<Tag name="Tiger">Tiger</Tag>
 	<Tag name="Scorpion">Scorpion</Tag>
 	<Tag name="Buffalo">Buffalo</Tag>
 	<Tag name="Gazelle">Gazelle</Tag>
@@ -1177,6 +1178,7 @@
 	<Tag name="CarDesc_TU">Veículo muito rápido e futurista. Não é adequado para estradas estreitas, saltos ou lama.</Tag>
 	<Tag name="CarDesc_SZ">Carro mais rápido destinado ao cascalho. Leve e com um motor potente. Tem ótima aerodinâmica e direção.</Tag>
 	<Tag name="CarDesc_XZ">Carro com um motor montado muito potente, pode ser usado na maioria das pistas.  Não é o melhor em terreno acidentado devido à suspensão curta e rígida. Tanto torque também faz as rodas patinarem mais.</Tag>
+	<Tag name="CarDesc_LF">Quite powerful car. But long and has extremely low suspension, so it's not for stunts.</Tag>
 	<Tag name="CarDesc_3B">Very fast, futuristic racing vehicle. Uses 3 stabilized spheres to drive. Not the best for bridges, mud or pipes.</Tag>
 	<Tag name="CarDesc_BE">Normal size bike. Light, fast and very agile. Being small it does not like terrain bumps.</Tag>
 	<Tag name="CarDesc_BV">Big extreme bike with advanced electric engine. Extremely fast and light. Also great for exploring other planets. Doesn't handle bad jump landings and bumps.</Tag>
@@ -1380,7 +1382,24 @@
 	<Tag name="LANG_nl_NL">Nederlands (nl)</Tag>
 	<Tag name="LANG_hu_HU">Magyar (hu)</Tag>
 	<Tag name="LANG_ja">日本語 (ja)</Tag>
-	<Tag name="GameVersion">3.3</Tag>
+	<Tag name="TrackHalfPipes">Half pipes</Tag>
+	<Tag name="Panther">Panther</Tag>
+	<Tag name="Cricket">Cricket</Tag>
+	<Tag name="Toucan">Toucan</Tag>
+	<Tag name="Jay">Jay</Tag>
+	<Tag name="Swallow">Swallow</Tag>
+	<Tag name="FieldGravity">Gravity</Tag>
+	<Tag name="FieldAccel">Acceleration</Tag>
+	<Tag name="FieldTeleport">Teleport</Tag>
+	<Tag name="FieldDamp">Damping</Tag>
+	<Tag name="FieldSetPosFromObject">Set position from current object</Tag>
+	<Tag name="InputRoadInsMid">alt-Ins - Insert new in middle</Tag>
+	<Tag name="InputObjectsPick">Space - pick one, shift-Space - none</Tag>
+	<Tag name="InputObjectsDuplicate">alt-Ins - duplicate</Tag>
+	<Tag name="CarDesc_U7">An improved version of U6, fast 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
+	<Tag name="Hint-28">Fields</Tag>
+	<Tag name="Hint-28text">Field areas may appear on tracks (SciFi, Anomaly). These areas affect vehicle if inside. Yellow does anti-gravity, blue accelerates, green does damping. Lastly red, teleports to other location.</Tag>
+	<Tag name="GameVersion">3.4</Tag>
 	<Tag name="PageURL">https://cryham.org/stuntrally/</Tag>
 
 </MyGUI>

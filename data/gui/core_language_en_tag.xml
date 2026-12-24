@@ -329,6 +329,7 @@
 	<Tag name="Jaguar">Jaguar</Tag>
 	<Tag name="Puma">Puma</Tag>
 	<Tag name="Leopard">Leopard</Tag>
+	<Tag name="Panther">Panther</Tag>
 
 	<Tag name="Beetle">Beetle</Tag>
 	<Tag name="Cricket">Cricket</Tag>
@@ -346,8 +347,12 @@
 	<Tag name="Falcon">Falcon</Tag>
 
 	<Tag name="Owl">Owl</Tag>
+	<Tag name="Toucan">Toucan</Tag>
+	<Tag name="Jay">Jay</Tag>
 	<Tag name="Sparrow">Sparrow</Tag>
+	<Tag name="Swallow">Swallow</Tag>
 
+	
 	<!--  Editor  status  -->
 	<Tag name="Loading">Loading</Tag>
 	<Tag name="Loaded">Loaded</Tag>
