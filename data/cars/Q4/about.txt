@@ -1,0 +1,6 @@
+
+Author: MRowa
+License: CC-BY SA 4.0
+https://sketchfab.com/3d-models/spy-drone-f3ee55e6cdd94f398ce05b99cc193e11
+
+Import, materials, vehicle sim & settings by CryHam

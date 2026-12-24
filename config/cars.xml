@@ -4,6 +4,7 @@
 	<color type="Racing"     color="#E0E000" /> <!-- not used-->
 
 	<color type="Gravel"     color="#70F8FF" />
+	<color type="GravelFast" color="#C0E0FF" />
 	<color type="Extreme"    color="#A898F8" />
 	<color type="Asphalt"    color="#FF9090" />
 
@@ -58,16 +59,18 @@
 <c id="U7"  o="6" m="Cricket"     v="3.4" r="4" w="4" d="4" s="6.6"  y="2078" t="Extreme"    b="0" j="0" l="0" p="0" u="0"  e="1.09" n="1.16"  a="CryHam, gakpoenya, irokrhus" />
 
 <c id="V2"  o="0" m="Swan"        v="2.4" r="3" w="4" d="2" s="7.3"  y="2116" t="Spaceship"  b="0" j="0" l="4" p="6" u="1"  e="1.00" n="1.13"  a="sypro" />
+<c id="Q1"  o="1" m="Owl"         v="3.1" r="4" w="2" d="3" s="7.4"  y="2305" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.20" n="1.33"  a="Multipainkiller Studio" />
 <c id="V1"  o="0" m="Duck"        v="2.4" r="2" w="3" d="3" s="7.5"  y="2123" t="Spaceship"  b="0" j="0" l="4" p="6" u="1"  e="1.04" n="1.16"  a="benja" />
 
-<c id="O"   o="1" m="Rabbit"      v="2.4" r="4" w="2" d="3" s="7.6"  y="2085" t="Other"      b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="CryHam" />
-<c id="V3"  o="0" m="Hawk"        v="2.4" r="3" w="4" d="3" s="7.7"  y="2148" t="Spaceship"  b="0" j="0" l="4" p="6" u="1"  e="1.10" n="1.20"  a="jumahsafarty" />
+<c id="R1"  o="4" m="Eagle"       v="3.1" r="4" w="4" d="2" s="8.0"  y="2231" t="Hover"      b="0" j="0" l="0" p="0" u="0"  e="1.10" n="1.13"  a="Unity Fan youtube channel" />
+<c id="O"   o="1" m="Rabbit"      v="2.4" r="4" w="2" d="3" s="8.1"  y="2085" t="Other"      b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="CryHam" />
+<c id="V3"  o="0" m="Hawk"        v="2.4" r="3" w="4" d="3" s="8.2"  y="2148" t="Spaceship"  b="0" j="0" l="4" p="6" u="1"  e="1.10" n="1.20"  a="jumahsafarty" />
+<c id="Q5"  o="1" m="Toucan"      v="3.4" r="4" w="2" d="3" s="8.25" y="2319" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="Aiekick" />
 
-<c id="R1"  o="4" m="Eagle"       v="3.1" r="4" w="4" d="2" s="8.1"  y="2231" t="Hover"      b="0" j="0" l="0" p="0" u="0"  e="1.10" n="1.13"  a="Unity Fan youtube channel" />
 <c id="R2"  o="4" m="Crow"        v="3.1" r="4" w="3" d="2" s="8.3"  y="2236" t="Hover"      b="0" j="0" l="0" p="0" u="0"  e="1.22" n="1.28"  a="Unity Fan youtube channel" />
 <c id="R3"  o="4" m="Falcon"      v="3.1" r="4" w="4" d="2" s="8.4"  y="2239" t="Hover"      b="0" j="0" l="0" p="0" u="0"  e="1.22" n="1.23"  a="Unity Fan youtube channel" />
 
-<c id="Q1"  o="1" m="Owl"         v="3.1" r="4" w="2" d="3" s="8.0"  y="2305" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.20" n="1.33"  a="Multipainkiller Studio" />
+<c id="Q4"  o="1" m="Jay"         v="3.4" r="4" w="2" d="3" s="8.8"  y="2319" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="MRowa" />
 <c id="Q2"  o="1" m="Sparrow"     v="3.4" r="4" w="2" d="3" s="9.0"  y="2316" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="z1Rome" />
 <c id="Q3"  o="1" m="Swallow"     v="3.1" r="4" w="2" d="3" s="9.5"  y="2321" t="Drone"      b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="3dsofsan" />
 
