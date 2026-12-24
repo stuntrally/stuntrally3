@@ -287,16 +287,21 @@
 	<!--  ..............................................................................................  -->
 
 	<!--  MAIN  Vehicle types  -->
-	<Tag name="CarType_Asphalt">Asphalt</Tag>
-	<Tag name="CarType_Racing">Racing</Tag>
-	<Tag name="CarType_Gravel">Gravel</Tag>
 	<Tag name="CarType_Slow">Slow</Tag>
 	<Tag name="CarType_Terrain">Terrain</Tag>
+	<Tag name="CarType_Racing">Racing</Tag>
+
+	<Tag name="CarType_Gravel">Gravel</Tag>
+	<Tag name="CarType_GravelFast">Gravel Fast</Tag>
 	<Tag name="CarType_Extreme">Extreme</Tag>
+	<Tag name="CarType_ExtremeFast">Extreme Fast</Tag>
+	<Tag name="CarType_Asphalt">Asphalt</Tag>
+
 	<Tag name="CarType_Other">Other</Tag>
-	<Tag name="CarType_Hover">Hover</Tag>
-	<Tag name="CarType_Hovercraft">Hovercraft</Tag>
 	<Tag name="CarType_Spaceship">Spaceship</Tag>
+
+	<Tag name="CarType_Hovercraft">Hovercraft</Tag>
+	<Tag name="CarType_Hover">Hover</Tag>
 	<Tag name="CarType_Drone">Drone</Tag>
 
 	
@@ -1788,7 +1793,7 @@
 	<Tag name="CarDesc_YG">Extremely fast car. Not long and quite agile. Bad on bumpy terrain. Can spin wheels easily, even on gravel.</Tag>
 
 	<Tag name="CarDesc_U6">Incredibly fast, 6 wheels driving with advanced electric engine. Great for racing on all planets. Caution: it can spin wheels easily, it has 1 gear only. It also has high center of mass, meaning it will end with wheels up, after bad landings.</Tag>
-	<Tag name="CarDesc_U7">An improved version of U6, fast 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
+	<Tag name="CarDesc_U7">An improved version of U6, incredibly fast, 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
 	
 	<Tag name="CarDesc_V1">A spaceship reworked as a hovercraft. Very fast and easy to steer. Doesn't care about terrain bumps. But being small does slide sideways.</Tag>
 	<Tag name="CarDesc_V2">Another hovering spaceship. Slightly heavier and slower but doesn't go sideways that easily.</Tag>
@@ -1807,6 +1812,10 @@
 	<Tag name="CarDesc_HoverHandbrake">Handbrake pushes down and lets steer more.</Tag>
 
 	<Tag name="CarDesc_Q1">First working prototype of antigravity hovering drone. Not very fast.</Tag>
+	<Tag name="CarDesc_Q4">Second working antigravity drone, adapted from extraterrestrial origin. Rather sluggish and goes sideways. Also hard to see which way it is. Has only small red lights on top and bottom.</Tag>
+	<Tag name="CarDesc_Q5">Very fast antigravity drone. Very agile, needs quick reactions.</Tag>
+
+	<Tag name="CarDesc_Q2">Incredibly fast drone. Small and very agile, needs quick reactions to race.</Tag>
 	<Tag name="CarDesc_Q3">Incredibly fast antigravity drone. Very agile, needs quick reactions. Press throttle sparingly and briefly at first.</Tag>
 	<Tag name="CarDesc_HoverFluids">By antigravity it ignores all fluids completely.</Tag>
 

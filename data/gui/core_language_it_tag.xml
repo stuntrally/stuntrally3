@@ -112,6 +112,7 @@
 	<Tag name="TrackHeightDiff">Diff. di altezza</Tag>
 	<Tag name="TrackInAir">In aria</Tag>
 	<Tag name="TrackPipes">Tubi</Tag>
+	<Tag name="TrackHalfPipes">Half pipes</Tag>
 	<Tag name="Name">Nome</Tag>
 	<Tag name="Tracks">Piste</Tag>
 	<Tag name="Stage">Stage</Tag>
@@ -208,7 +209,9 @@
 	<Tag name="Jaguar">Jaguar</Tag>
 	<Tag name="Puma">Puma</Tag>
 	<Tag name="Leopard">Leopard</Tag>
+	<Tag name="Panther">Panther</Tag>
 	<Tag name="Beetle">Beetle</Tag>
+	<Tag name="Cricket">Cricket</Tag>
 	<Tag name="Swan">Swan</Tag>
 	<Tag name="Duck">Duck</Tag>
 	<Tag name="Hawk">Hawk</Tag>
@@ -219,7 +222,10 @@
 	<Tag name="Crow">Crow</Tag>
 	<Tag name="Falcon">Falcon</Tag>
 	<Tag name="Owl">Owl</Tag>
+	<Tag name="Toucan">Toucan</Tag>
+	<Tag name="Jay">Jay</Tag>
 	<Tag name="Sparrow">Sparrow</Tag>
+	<Tag name="Swallow">Swallow</Tag>
 	<Tag name="Loading">Caricamento</Tag>
 	<Tag name="Loaded">Caricato</Tag>
 	<Tag name="Saving">Salvando</Tag>
@@ -887,6 +893,10 @@
 	<Tag name="Group">Group</Tag>
 	<Tag name="Fields">Fields</Tag>
 	<Tag name="InputFieldsTelepEnd">Enter - toggle teleport end edit</Tag>
+	<Tag name="FieldGravity">Gravity</Tag>
+	<Tag name="FieldAccel">Acceleration</Tag>
+	<Tag name="FieldTeleport">Teleport</Tag>
+	<Tag name="FieldDamp">Damping</Tag>
 	<Tag name="Sounds">Sounds</Tag>
 	<Tag name="Entities">Entities</Tag>
 	<Tag name="Tools">Utilità</Tag>
@@ -1003,6 +1013,7 @@
 	<Tag name="InputCollectGroup">Collectible group (for more sets)</Tag>
 	<Tag name="InputFieldsMode">edit Fields</Tag>
 	<Tag name="TipFieldExamples">acceleration, gravity lift, etc.</Tag>
+	<Tag name="FieldSetPosFromObject">Set position from current object</Tag>
 	<Tag name="InputTerPaint">A - Colora le texture (layer)</Tag>
 	<Tag name="InputPaintColor">C - Colora</Tag>
 	<Tag name="InputLockBrush">Enter - blocca posizione del brush</Tag>
@@ -1053,6 +1064,7 @@
 	<Tag name="InputRoadDel">Del - cancella selezionata</Tag>
 	<Tag name="InputRoadIns">Ins - inserisci nuovo (dopo aver preso, alt -prima)</Tag>
 	<Tag name="InputRoadInsAlt">alt-shift - all'inizio   alt-ctrl - alla fine</Tag>
+	<Tag name="InputRoadInsMid">alt-Ins - Insert new in middle</Tag>
 	<Tag name="InputRoadNew">ctrl-Space - imposta nuovi valori di punto da raccolto</Tag>
 	<Tag name="InputRoadSelectMany">Seleziona (molti)</Tag>
 	<Tag name="InputRoadSel">Backspace - aggiungi o rimuovi dalla selezione</Tag>
@@ -1101,6 +1113,8 @@
 	<Tag name="InputObjectsSimulate">C - attiva/disattiva simulazione per oggetti dinamici</Tag>
 	<Tag name="InputObjectsCopySel">ctrl-Ins - copia selezione</Tag>
 	<Tag name="InputObjectsPaste">shift-Ins - incolla</Tag>
+	<Tag name="InputObjectsPick">Space - pick one, shift-Space - none</Tag>
+	<Tag name="InputObjectsDuplicate">alt-Ins - duplicate</Tag>
 	<Tag name="InputParticlesDensity">[,] - change density (emission rate)</Tag>
 	<Tag name="InputParticlesStatic">Enter - toggle static</Tag>
 	<Tag name="InputParticlesSize">K,L - change size scale</Tag>
@@ -1187,6 +1201,7 @@
 	<Tag name="CarDesc_Y7">Extremely fast car. Don't press throttle for too long. Drivable only on fast smooth tracks.</Tag>
 	<Tag name="CarDesc_YG">Extremely fast car. Not long and quite agile. Bad on bumpy terrain. Can spin wheels easily, even on gravel.</Tag>
 	<Tag name="CarDesc_U6">Incredibly fast, 6 wheels driving with advanced electric engine. Great for racing on all planets. Caution: it can spin wheels easily, it has 1 gear only. It also has high center of mass, meaning it will end with wheels up, after bad landings.</Tag>
+	<Tag name="CarDesc_U7">An improved version of U6, fast 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
 	<Tag name="CarDesc_V1">A spaceship reworked as a hovercraft. Very fast and easy to steer. Doesn't care about terrain bumps. But being small does slide sideways.</Tag>
 	<Tag name="CarDesc_V2">Another hovering spaceship. Slightly heavier and slower but doesn't go sideways that easily.</Tag>
 	<Tag name="CarDesc_V3">A big and heavy spaceship. Very good acceleration at start and strong braking. But doesn't reach high speeds.</Tag>
@@ -1258,6 +1273,8 @@
 	<Tag name="Hint-26text">When beginning it may be safer and more fun, to train driving on big test tracks with no roads: Flat, TerrainBig, Fluids, Snow or Asphalt. Type name in find box for quick search.</Tag>
 	<Tag name="Hint-27">Handbrake</Tag>
 	<Tag name="Hint-27text">Use handbrake very shortly in very sharp turns. It will lock rear wheels and make car turn faster.</Tag>
+	<Tag name="Hint-28">Fields</Tag>
+	<Tag name="Hint-28text">Field areas may appear on tracks (SciFi, Anomaly). These areas affect vehicle if inside. Yellow does anti-gravity, blue accelerates, green does damping. Lastly red, teleports to other location.</Tag>
 	<Tag name="TipLoadTrkEditor">Carica la pista (dopo il cambiamento) o ricarica quella corrente.</Tag>
 	<Tag name="TipTrackDescEditor">Testo di descrizione pista (clicka per modificare).</Tag>
 	<Tag name="TipCopySource">Scegli la pista selezionata per copia originale, usata nella scheda [Utilità].</Tag>
@@ -1382,23 +1399,6 @@
 	<Tag name="LANG_nl_NL">Nederlands (nl)</Tag>
 	<Tag name="LANG_hu_HU">Magyar (hu)</Tag>
 	<Tag name="LANG_ja">日本語 (ja)</Tag>
-	<Tag name="TrackHalfPipes">Half pipes</Tag>
-	<Tag name="Panther">Panther</Tag>
-	<Tag name="Cricket">Cricket</Tag>
-	<Tag name="Toucan">Toucan</Tag>
-	<Tag name="Jay">Jay</Tag>
-	<Tag name="Swallow">Swallow</Tag>
-	<Tag name="FieldGravity">Gravity</Tag>
-	<Tag name="FieldAccel">Acceleration</Tag>
-	<Tag name="FieldTeleport">Teleport</Tag>
-	<Tag name="FieldDamp">Damping</Tag>
-	<Tag name="FieldSetPosFromObject">Set position from current object</Tag>
-	<Tag name="InputRoadInsMid">alt-Ins - Insert new in middle</Tag>
-	<Tag name="InputObjectsPick">Space - pick one, shift-Space - none</Tag>
-	<Tag name="InputObjectsDuplicate">alt-Ins - duplicate</Tag>
-	<Tag name="CarDesc_U7">An improved version of U6, fast 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
-	<Tag name="Hint-28">Fields</Tag>
-	<Tag name="Hint-28text">Field areas may appear on tracks (SciFi, Anomaly). These areas affect vehicle if inside. Yellow does anti-gravity, blue accelerates, green does damping. Lastly red, teleports to other location.</Tag>
 	<Tag name="GameVersion">3.4</Tag>
 	<Tag name="PageURL">https://cryham.org/stuntrally/</Tag>
 
