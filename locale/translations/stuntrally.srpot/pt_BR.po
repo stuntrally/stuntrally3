@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 11:44+0100\n"
+"POT-Creation-Date: 2026-12-24 20:29+0100\n"
 "PO-Revision-Date: 2024-09-16 00:09+0000\n"
 "Last-Translator: Kirazake <sidinoe@gmail.com>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
@@ -1333,9 +1333,14 @@ msgid "Stop time from"
 msgstr "Tempo para parada a"
 
 #. MAIN  Vehicle types 
-msgctxt "CarType_Asphalt"
-msgid "Asphalt"
-msgstr "Asfalto"
+msgctxt "CarType_Slow"
+msgid "Slow"
+msgstr "Lento"
+
+#. MAIN  Vehicle types 
+msgctxt "CarType_Terrain"
+msgid "Terrain"
+msgstr "Terra"
 
 #. MAIN  Vehicle types 
 msgctxt "CarType_Racing"
@@ -1348,14 +1353,9 @@ msgid "Gravel"
 msgstr "Cascalho"
 
 #. MAIN  Vehicle types 
-msgctxt "CarType_Slow"
-msgid "Slow"
-msgstr "Lento"
-
-#. MAIN  Vehicle types 
-msgctxt "CarType_Terrain"
-msgid "Terrain"
-msgstr "Terra"
+msgctxt "CarType_GravelFast"
+msgid "Gravel Fast"
+msgstr ""
 
 #. MAIN  Vehicle types 
 msgctxt "CarType_Extreme"
@@ -1363,16 +1363,25 @@ msgid "Extreme"
 msgstr "Extremo"
 
 #. MAIN  Vehicle types 
+msgctxt "CarType_ExtremeFast"
+msgid "Extreme Fast"
+msgstr ""
+
+#. MAIN  Vehicle types 
+msgctxt "CarType_Asphalt"
+msgid "Asphalt"
+msgstr "Asfalto"
+
+#. MAIN  Vehicle types 
 msgctxt "CarType_Other"
 msgid "Other"
 msgstr "Outro"
 
 #. MAIN  Vehicle types 
-#: data/gui/Game.layout:1564 ..SingleRace.Setup.Steering.Tab
-#: :2044..SingleRace.Championship.Tab
-msgctxt "CarType_Hover"
-msgid "Hover"
-msgstr ""
+#: data/gui/Game_Options.layout:1188 ..Options.View.Graphics.Lights.Check
+msgctxt "CarType_Spaceship"
+msgid "Spaceship"
+msgstr "Nave espacial"
 
 #. MAIN  Vehicle types 
 msgctxt "CarType_Hovercraft"
@@ -1380,10 +1389,11 @@ msgid "Hovercraft"
 msgstr ""
 
 #. MAIN  Vehicle types 
-#: data/gui/Game_Options.layout:1188 ..Options.View.Graphics.Lights.Check
-msgctxt "CarType_Spaceship"
-msgid "Spaceship"
-msgstr "Nave espacial"
+#: data/gui/Game.layout:1564 ..SingleRace.Setup.Steering.Tab
+#: :2044..SingleRace.Championship.Tab
+msgctxt "CarType_Hover"
+msgid "Hover"
+msgstr ""
 
 #. MAIN  Vehicle types 
 msgctxt "CarType_Drone"
@@ -8190,8 +8200,8 @@ msgstr ""
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_U7"
 msgid ""
-"An improved version of U6, fast 6 wheels driving. Low center of mass, better "
-"at jumps. Caution: it spins wheels easily, has 1 gear only."
+"An improved version of U6, incredibly fast, 6 wheels driving. Low center of "
+"mass, better at jumps. Caution: it spins wheels easily, has 1 gear only."
 msgstr ""
 
 #. Game Vehicle descriptions 
@@ -8291,6 +8301,25 @@ msgstr ""
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_Q1"
 msgid "First working prototype of antigravity hovering drone. Not very fast."
+msgstr ""
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_Q4"
+msgid ""
+"Second working antigravity drone, adapted from extraterrestrial origin. "
+"Rather sluggish and goes sideways. Also hard to see which way it is. Has "
+"only small red lights on top and bottom."
+msgstr ""
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_Q5"
+msgid "Very fast antigravity drone. Very agile, needs quick reactions."
+msgstr ""
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_Q2"
+msgid ""
+"Incredibly fast drone. Small and very agile, needs quick reactions to race."
 msgstr ""
 
 #. Game Vehicle descriptions 
