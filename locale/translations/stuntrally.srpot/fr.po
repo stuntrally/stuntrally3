@@ -8,9 +8,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 20:29+0100\n"
-"PO-Revision-Date: 2024-12-03 21:00+0000\n"
-"Last-Translator: Crystal Hammer <cryham@gmail.com>\n"
+"POT-Creation-Date: 2026-12-25 13:03+0100\n"
+"PO-Revision-Date: 2026-12-25 15:51+0000\n"
+"Last-Translator: Crystal Hammer <cryham@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/stunt-rally-3/"
 "stunt-rally-3/fr/>\n"
 "Language: fr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % "
 "1000000 == 0 ? 1 : 2;\n"
-"X-Generator: Weblate 5.9-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. General 
 #: data/gui/Editor_Help.layout:1091 ..Help.Support.Text
@@ -1365,6 +1365,11 @@ msgid "Other"
 msgstr "Autre"
 
 #. MAIN  Vehicle types 
+msgctxt "CarType_Sphere"
+msgid "Sphere"
+msgstr "Sphère"
+
+#. MAIN  Vehicle types 
 #: data/gui/Game_Options.layout:1188 ..Options.View.Graphics.Lights.Check
 msgctxt "CarType_Spaceship"
 msgid "Spaceship"
@@ -1465,7 +1470,7 @@ msgstr "Loup"
 #. Vehicle  Names  from animals 
 msgctxt "Tiger"
 msgid "Tiger"
-msgstr ""
+msgstr "Tigre"
 
 #. Vehicle  Names  from animals 
 msgctxt "Scorpion"
@@ -1500,7 +1505,7 @@ msgstr "Léopard"
 #. Vehicle  Names  from animals 
 msgctxt "Panther"
 msgid "Panther"
-msgstr ""
+msgstr "Panthère"
 
 #. Vehicle  Names  from animals 
 msgctxt "Beetle"
@@ -1565,12 +1570,22 @@ msgstr "Chouette"
 #. Vehicle  Names  from animals 
 msgctxt "Toucan"
 msgid "Toucan"
-msgstr ""
+msgstr "Toucan"
 
 #. Vehicle  Names  from animals 
 msgctxt "Jay"
 msgid "Jay"
-msgstr ""
+msgstr "Geai"
+
+#. Vehicle  Names  from animals 
+msgctxt "Emu"
+msgid "Emu"
+msgstr "Émeu"
+
+#. Vehicle  Names  from animals 
+msgctxt "Ostrich"
+msgid "Ostrich"
+msgstr "Autruche"
 
 #. Vehicle  Names  from animals 
 msgctxt "Sparrow"
@@ -8179,6 +8194,19 @@ msgstr ""
 "direction. Très rapide, mais bondit facilement."
 
 #. Game Vehicle descriptions 
+msgctxt "CarDesc_O2"
+msgid ""
+"A faster and improved stabilized sphere. Big and heavy. Quicker and less "
+"bouncy."
+msgstr ""
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_O3"
+msgid ""
+"Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds."
+msgstr ""
+
+#. Game Vehicle descriptions 
 #: src/game/Gui_UtilCar.cpp:256
 msgctxt "CarDesc_Pipes"
 msgid "NOTE: Currently impossible to use in pipes."
@@ -8256,7 +8284,7 @@ msgstr ""
 "Premier prototype fonctionnel de drone planant antigravité. Pas très vite."
 
 #. Game Vehicle descriptions 
-msgctxt "CarDesc_Q4"
+msgctxt "CarDesc_Q5"
 msgid ""
 "Second working antigravity drone, adapted from extraterrestrial origin. "
 "Rather sluggish and goes sideways. Also hard to see which way it is. Has "
@@ -8264,8 +8292,8 @@ msgid ""
 msgstr ""
 
 #. Game Vehicle descriptions 
-msgctxt "CarDesc_Q5"
-msgid "Very fast antigravity drone. Very agile, needs quick reactions."
+msgctxt "CarDesc_Q4"
+msgid "Extremely fast antigravity drone. Very agile, needs quick reactions."
 msgstr ""
 
 #. Game Vehicle descriptions 
