@@ -176,16 +176,19 @@
 	<Tag name="Car_TopSpeed">Макс. скор.</Tag>
 	<Tag name="Car_TimeTo">Время до</Tag>
 	<Tag name="Car_StopTimeFrom">Вр. торм. от</Tag>
-	<Tag name="CarType_Asphalt">Асфальт</Tag>
-	<Tag name="CarType_Racing">Гонка</Tag>
-	<Tag name="CarType_Gravel">Гравий</Tag>
 	<Tag name="CarType_Slow">Медленный</Tag>
 	<Tag name="CarType_Terrain">Земной</Tag>
+	<Tag name="CarType_Racing">Гонка</Tag>
+	<Tag name="CarType_Gravel">Гравий</Tag>
+	<Tag name="CarType_GravelFast">Gravel Fast</Tag>
 	<Tag name="CarType_Extreme">Экстрим</Tag>
+	<Tag name="CarType_ExtremeFast">Extreme Fast</Tag>
+	<Tag name="CarType_Asphalt">Асфальт</Tag>
 	<Tag name="CarType_Other">Иной</Tag>
-	<Tag name="CarType_Hover">наведение</Tag>
-	<Tag name="CarType_Hovercraft">Судно на воздушной подушке</Tag>
+	<Tag name="CarType_Sphere">Sphere</Tag>
 	<Tag name="CarType_Spaceship">Косм. корабль</Tag>
+	<Tag name="CarType_Hovercraft">Судно на воздушной подушке</Tag>
+	<Tag name="CarType_Hover">наведение</Tag>
 	<Tag name="CarType_Drone">Дрон</Tag>
 	<Tag name="Turtle">Черепаха</Tag>
 	<Tag name="Elephant">Слон</Tag>
@@ -224,6 +227,8 @@
 	<Tag name="Owl">Сова</Tag>
 	<Tag name="Toucan">Toucan</Tag>
 	<Tag name="Jay">Jay</Tag>
+	<Tag name="Emu">Emu</Tag>
+	<Tag name="Ostrich">Ostrich</Tag>
 	<Tag name="Sparrow">Воробей</Tag>
 	<Tag name="Swallow">Swallow</Tag>
 	<Tag name="Loading">Загружаю</Tag>
@@ -1201,11 +1206,13 @@
 	<Tag name="CarDesc_Y7">Экстремально быстрое авто. Не давите на газ слишком долго. Управляем только на быстрых, гладких трассах.</Tag>
 	<Tag name="CarDesc_YG">Чрезвычайно быстрый автомобиль. Не длинный и довольно проворный. Плох на ухабистой местности. Легко прокручивает колеса, даже на гравии.</Tag>
 	<Tag name="CarDesc_U6">Невероятно быстрая, 6 колес с усовершенствованным электрическим двигателем. Отлично подходит для гонок на всех планетах. Внимание: он может легко прокрутить колеса, у него только 1 передача. Кроме того, у него высокий центр масс, а это значит, что после неудачной посадки он закончит движение колесами вверх.</Tag>
-	<Tag name="CarDesc_U7">An improved version of U6, fast 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
+	<Tag name="CarDesc_U7">An improved version of U6, incredibly fast, 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
 	<Tag name="CarDesc_V1">Космический корабль переделанный под парящий. Очень быстрый и лёгкий в управлении. Не беспокойтесь о неровности местности. Но являясь маленьким, будет скользить в сторону.</Tag>
 	<Tag name="CarDesc_V2">Ещё один парящий космический корабль. Немного тяжелее и медление, но не так легко уходит в сторону.</Tag>
 	<Tag name="CarDesc_V3">Большой и тяжелый космический корабль. Очень хорошее ускорение на старте и сильное торможение. Но не достигает высоких скоростей.</Tag>
 	<Tag name="CarDesc_O">Экспериментальная, совершенно стабильная, вращающаяся сфера. Использует движущую силу продвинутого космического аппарата для лёгкого передвижения в любом направлении. Очень быстрая, но очень пружинистая.</Tag>
+	<Tag name="CarDesc_O2">A faster and improved stabilized sphere. Big and heavy. Quicker and less bouncy.</Tag>
+	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds.</Tag>
 	<Tag name="CarDesc_Pipes">ПРИМЕЧАНИЕ: не для труб.</Tag>
 	<Tag name="CarDesc_H1">Медленное судно на воздушной подушке, оснащенное только одним пропеллером, обеспечивающим зависание и тягу. Низкая скорость. После поворота сильно заваливается набок. Требуется ускорение, чтобы перепрыгнуть. Весело ездить, но очень шумно и неэффективно. Добавлены тормоза.</Tag>
 	<Tag name="CarDesc_H2">Быстрое гоночное судно на воздушной подушке, оснащенное двумя пропеллерами и двигателями. Один для парящего движения, другой для тяги. Обычная скорость и все еще ходит из стороны в сторону, но меньше. Может нуждаться в ускорении, чтобы перепрыгнуть. Весело управлять и выполнять трюки. Добавлены тормоза.</Tag>
@@ -1215,6 +1222,9 @@
 	<Tag name="CarDesc_R3">Антигравитационный парящий автомобиль. Длинный, быстрый, легкий в управлении. Подходит для любых трасс и трюков.</Tag>
 	<Tag name="CarDesc_HoverHandbrake">Ручной тормоз нажимается и дает возможность больше рулить.</Tag>
 	<Tag name="CarDesc_Q1">Первый рабочий прототип антигравитационного парящего дрона. Не очень быстрый.</Tag>
+	<Tag name="CarDesc_Q5">Second working antigravity drone, adapted from extraterrestrial origin. Rather sluggish and goes sideways. Also hard to see which way it is. Has only small red lights on top and bottom.</Tag>
+	<Tag name="CarDesc_Q4">Extremely fast antigravity drone. Very agile, needs quick reactions.</Tag>
+	<Tag name="CarDesc_Q2">Incredibly fast drone. Small and very agile, needs quick reactions to race.</Tag>
 	<Tag name="CarDesc_Q3">Невероятно быстрый антигравитационный дрон. Очень маневренный, требует быстрой реакции. Поначалу нажимайте на педаль газа осторожно и кратковременно.</Tag>
 	<Tag name="CarDesc_HoverFluids">Антигравитация полностью игнорирует все жидкости.</Tag>
 	<Tag name="Hint-0">Перемотка</Tag>
@@ -1399,6 +1409,7 @@
 	<Tag name="LANG_nl_NL">Nederlands (nl)</Tag>
 	<Tag name="LANG_hu_HU">Magyar (hu)</Tag>
 	<Tag name="LANG_ja">日本語 (ja)</Tag>
+	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
 	<Tag name="GameVersion">3.4</Tag>
 	<Tag name="PageURL">https://cryham.org/stuntrally/</Tag>
 

@@ -176,16 +176,19 @@
 	<Tag name="Car_TopSpeed">Velocidade Max.</Tag>
 	<Tag name="Car_TimeTo">Tempo até</Tag>
 	<Tag name="Car_StopTimeFrom">Tempo para parada a</Tag>
-	<Tag name="CarType_Asphalt">Asfalto</Tag>
-	<Tag name="CarType_Racing">Corrida</Tag>
-	<Tag name="CarType_Gravel">Cascalho</Tag>
 	<Tag name="CarType_Slow">Lento</Tag>
 	<Tag name="CarType_Terrain">Terra</Tag>
+	<Tag name="CarType_Racing">Corrida</Tag>
+	<Tag name="CarType_Gravel">Cascalho</Tag>
+	<Tag name="CarType_GravelFast">Gravel Fast</Tag>
 	<Tag name="CarType_Extreme">Extremo</Tag>
+	<Tag name="CarType_ExtremeFast">Extreme Fast</Tag>
+	<Tag name="CarType_Asphalt">Asfalto</Tag>
 	<Tag name="CarType_Other">Outro</Tag>
-	<Tag name="CarType_Hover">Hover</Tag>
-	<Tag name="CarType_Hovercraft">Hovercraft</Tag>
+	<Tag name="CarType_Sphere">Sphere</Tag>
 	<Tag name="CarType_Spaceship">Nave espacial</Tag>
+	<Tag name="CarType_Hovercraft">Hovercraft</Tag>
+	<Tag name="CarType_Hover">Hover</Tag>
 	<Tag name="CarType_Drone">Drone</Tag>
 	<Tag name="Turtle">Turtle</Tag>
 	<Tag name="Elephant">Elephant</Tag>
@@ -224,6 +227,8 @@
 	<Tag name="Owl">Owl</Tag>
 	<Tag name="Toucan">Toucan</Tag>
 	<Tag name="Jay">Jay</Tag>
+	<Tag name="Emu">Emu</Tag>
+	<Tag name="Ostrich">Ostrich</Tag>
 	<Tag name="Sparrow">Sparrow</Tag>
 	<Tag name="Swallow">Swallow</Tag>
 	<Tag name="Loading">Carregando</Tag>
@@ -1201,11 +1206,13 @@
 	<Tag name="CarDesc_Y7">Extremely fast car. Don't press throttle for too long. Drivable only on fast smooth tracks.</Tag>
 	<Tag name="CarDesc_YG">Extremely fast car. Not long and quite agile. Bad on bumpy terrain. Can spin wheels easily, even on gravel.</Tag>
 	<Tag name="CarDesc_U6">Incredibly fast, 6 wheels driving with advanced electric engine. Great for racing on all planets. Caution: it can spin wheels easily, it has 1 gear only. It also has high center of mass, meaning it will end with wheels up, after bad landings.</Tag>
-	<Tag name="CarDesc_U7">An improved version of U6, fast 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
+	<Tag name="CarDesc_U7">An improved version of U6, incredibly fast, 6 wheels driving. Low center of mass, better at jumps. Caution: it spins wheels easily, has 1 gear only.</Tag>
 	<Tag name="CarDesc_V1">Uma nave espacial retrabalhada como hovercraft. Muito rápida e fácil de dirigir. Não se importa com ondulações no terreno. Mas sendo pequena, desliza um pouco para os lados.</Tag>
 	<Tag name="CarDesc_V2">Outra nave espacial flutuante. Ligeiramente mais pesada e mais lenta mas não desliza para os lados tão facilmente.</Tag>
 	<Tag name="CarDesc_V3">Uma grande e pesada nave espacial. Muito boa aceleração inicial e freios fortes. Mas não atinge altas velocidades.</Tag>
 	<Tag name="CarDesc_O">Uma experimental, perfeitamente estabilizada, esfera rotatória. Usa propulsores de espaçonave avançados para facilmente se mover em qualquer direção. Muito rápida mas pula bastante.</Tag>
+	<Tag name="CarDesc_O2">A faster and improved stabilized sphere. Big and heavy. Quicker and less bouncy.</Tag>
+	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds.</Tag>
 	<Tag name="CarDesc_Pipes">NOTA: Atualmente impossível de usar em tubos.</Tag>
 	<Tag name="CarDesc_H1">Slow hovercraft, powered with only one propeller for hovering and thrust. Slower speed. Goes sideways much after turning. Needs boost to jump over. Fun to drive but very loud and inefficient. Brakes added.</Tag>
 	<Tag name="CarDesc_H2">Fast racing hovercraft, powered with two propellers and engines. One for hovering and separate for thrust. Normal speed and still goes sideways but less. May need boost to jump over. Fun to drive and do stunts. Brakes added.</Tag>
@@ -1215,6 +1222,9 @@
 	<Tag name="CarDesc_R3">Antigravity hovering car. Long, fast, easy to drive. Suited for all tracks and stunts.</Tag>
 	<Tag name="CarDesc_HoverHandbrake">Handbrake pushes down and lets steer more.</Tag>
 	<Tag name="CarDesc_Q1">First working prototype of antigravity hovering drone. Not very fast.</Tag>
+	<Tag name="CarDesc_Q5">Second working antigravity drone, adapted from extraterrestrial origin. Rather sluggish and goes sideways. Also hard to see which way it is. Has only small red lights on top and bottom.</Tag>
+	<Tag name="CarDesc_Q4">Extremely fast antigravity drone. Very agile, needs quick reactions.</Tag>
+	<Tag name="CarDesc_Q2">Incredibly fast drone. Small and very agile, needs quick reactions to race.</Tag>
 	<Tag name="CarDesc_Q3">Incredibly fast antigravity drone. Very agile, needs quick reactions. Press throttle sparingly and briefly at first.</Tag>
 	<Tag name="CarDesc_HoverFluids">By antigravity it ignores all fluids completely.</Tag>
 	<Tag name="Hint-0">Retroceder</Tag>
@@ -1399,6 +1409,7 @@
 	<Tag name="LANG_nl_NL">Nederlands (nl)</Tag>
 	<Tag name="LANG_hu_HU">Magyar (hu)</Tag>
 	<Tag name="LANG_ja">日本語 (ja)</Tag>
+	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
 	<Tag name="GameVersion">3.4</Tag>
 	<Tag name="PageURL">https://cryham.org/stuntrally/</Tag>
 

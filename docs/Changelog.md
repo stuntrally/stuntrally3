@@ -8,14 +8,16 @@ WIP means work in progress, unfinished, still being developed.
 - 7 New **vehicles**
   - 1 new car: [LF](../data/cars/_previews/LF.jpg), new fast 6-wheeled: [U7](../data/cars/_previews/U7.jpg)
   - 3 new drones: [Q2](../data/cars/_previews/Q2.jpg), [Q4](../data/cars/_previews/Q4.jpg), [Q5](../data/cars/_previews/Q5.jpg)
-  - 2 new speheres [O2](../data/cars/_previews/O2.jpg), [O3](../data/cars/_previews/O3.jpg)
+  - 2 new spheres [O2](../data/cars/_previews/O2.jpg), [O3](../data/cars/_previews/O3.jpg)
   - Renewed vehicle preview images
-- New Gameplay: **Fields**🎆, on few SciFi tracks (also Anomaly and rarely other)  
+- New Gameplay element: **Fields**🎆, on few tracks (SciFi, Anomaly and rarely other)  
   - Few types of areas, that will affect vehicle (if it's inside), by color:  
   🟦blue: accelerate, 🟨yellow: antigravity, 🟩green: damping, 🟥red: teleport, to other location.
   - Gravity can be spherical (pull or push), e.g. on MiniMoons or Test-Fields tracks.
 - Game
-  - Added **ambient sounds** on some tracks (all with rain, wind, etc.)
+  - Added **ambient sounds**🔊 on some tracks (all with rain, wind, etc.)
+  - 🔘Sphere: added boost,
+    - flip controls (Q,W) now accelerate down, up
 - Hud
   - New **gauges** (for speed, rpm), recolored and with glow, now 14 total
   - Gauges and minimap layouts - changeable location on screen
@@ -23,7 +25,7 @@ WIP means work in progress, unfinished, still being developed.
   - Track tab extended
     - added halfpipe % icon (green) above pipe (yellow), and on-pipe (red)
     - added new icon for fields (last in difficulties row)
-- Editor
+- Editor🏗️
   - Fixed **pick** (Space) for Objects, Emitters, Collectibles, added for Fields, Fluids
     - added: shift-Space to pick none, for placing new (Objects, Collectibles)
   - possible to put trees and bushes as Objects (e.g. for HugeTree track), added all into lists
@@ -66,7 +68,7 @@ WIP means work in progress, unfinished, still being developed.
   - *Statistics* window with list of completed game tutorials, championships, challenges, collections
   - restored tire trails, but still 1 color, meh
   - updated championships with recent tracks, added couple new challenges and collection with new tracks
-- Editor
+- Editor🏗️
   - Split Edit window to Objects (in main menu) own with: Objects, Fluids, Particles, etc
   - Added Effects, same as in game, also in preview camera, renewed track views
   - 3D model preview on top of Gui
@@ -111,7 +113,7 @@ WIP means work in progress, unfinished, still being developed.
   - Gui shows small track previews for game track / series
   - Gui Tracks view, new mode: **gallery**
   - Added Changes tab in game Help with this Changelog
-- Editor
+- Editor🏗️
   - Road: wall type, for decoration walls, rectangular
     - pipe parameter changes it from wide at 0, to square at 0.5 to tall at 1.0
   - New tab Sun - **Wind** 🌪️
@@ -148,7 +150,7 @@ WIP means work in progress, unfinished, still being developed.
   - 1 New: Wnt19-Downhill
   - **New skies**⛅. Replaced all old 4k with new 8k ones on all tracks
   - Many updated with new **horizons**, few with objects etc
-- Editor
+- Editor🏗️
   - WIP 4 New video tutorials, on [Editor page](Editor.md), in [playlist](https://www.youtube.com/playlist?list=PLU7SCFz6w40PY3L8qFNTe4DRq_W6ofs1d)
   - Changing object material, sets defined in [presets.xml](../config/presets.xml)
   - Toggle static for dynamic object, no `*_static.mesh`
@@ -196,7 +198,7 @@ WIP means work in progress, unfinished, still being developed.
 - New **Material Editor**
   - Alt-F both in game and editor. Can save json, needs adjusting after, [info](Materials.md)
 - Moved [**translations**](Localization.md) to [Weblate]((https://hosted.weblate.org/projects/stunt-rally-3/stunt-rally-3/))
-- Editor
+- Editor🏗️
   - Many **terrains** - new Gui buttons: < Previous, > Next, + Add, X Delete, top right (same for Roads)
     - Enter - goes to next terrain, while editing with brushes (outside Gui)
   - Terrain **Brushes** - new set, 169 total
