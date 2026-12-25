@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 13:03+0100\n"
+"POT-Creation-Date: 2026-12-25 22:29+0100\n"
 "PO-Revision-Date: 2025-07-04 01:15+0000\n"
 "Last-Translator: Maksim_220 Кабанов <law820314@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/stunt-rally-3/"
@@ -1280,55 +1280,55 @@ msgid "Track Drivability"
 msgstr "Управляемость на трассе"
 
 #. MAIN  Vehicle basic stats 
-#: src/game/Gui_UtilCar.cpp:286
+#: src/game/Gui_UtilCar.cpp:290
 msgctxt "Undrivable"
 msgid "Undrivable"
 msgstr "Неуправляемый"
 
 #. MAIN  Vehicle Stats 
-#: src/game/Gui_UtilCar.cpp:431
+#: src/game/Gui_UtilCar.cpp:435
 msgctxt "Car_Mass"
 msgid "Mass"
 msgstr "Масса"
 
 #. MAIN  Vehicle Stats 
-#: src/game/Gui_UtilCar.cpp:434
+#: src/game/Gui_UtilCar.cpp:438
 msgctxt "Car_MassFront"
 msgid "Mass on front"
 msgstr "На перед"
 
 #. MAIN  Vehicle Stats 
-#: src/game/Gui_UtilCar.cpp:438
+#: src/game/Gui_UtilCar.cpp:442
 msgctxt "Car_MaxTorque"
 msgid "Max Torque"
 msgstr "Макс. кр. момент"
 
 #. MAIN  Vehicle Stats 
-#: src/game/Gui_UtilCar.cpp:441
+#: src/game/Gui_UtilCar.cpp:445
 msgctxt "Car_MaxPower"
 msgid "Max Power"
 msgstr "Макс. мощность"
 
 #. MAIN  Vehicle Stats 
-#: src/game/Gui_UtilCar.cpp:444
+#: src/game/Gui_UtilCar.cpp:448
 msgctxt "Car_BhpPerTon"
 msgid "Bhp per tonne"
 msgstr "Л. с. на тонну"
 
 #. MAIN  Vehicle Stats 
-#: src/game/Gui_UtilCar.cpp:452
+#: src/game/Gui_UtilCar.cpp:456
 msgctxt "Car_TopSpeed"
 msgid "Top Speed"
 msgstr "Макс. скор."
 
 #. MAIN  Vehicle Stats 
-#: src/game/Gui_UtilCar.cpp:460:464:468
+#: src/game/Gui_UtilCar.cpp:464:468:472
 msgctxt "Car_TimeTo"
 msgid "Time to"
 msgstr "Время до"
 
 #. MAIN  Vehicle Stats 
-#: src/game/Gui_UtilCar.cpp:472
+#: src/game/Gui_UtilCar.cpp:476
 msgctxt "Car_StopTimeFrom"
 msgid "Stop time from"
 msgstr "Вр. торм. от"
@@ -1784,7 +1784,7 @@ msgstr "Завершение"
 #. Units 
 #: data/gui/Game.layout:578 ..SingleRace.Vehicle.Text
 #: :1595..SingleRace.Setup.Steering.Text data/gui/Game_Options.layout:587
-#: ..Options.View.HUD.Button src/game/Gui_UtilCar.cpp:449
+#: ..Options.View.HUD.Button src/game/Gui_UtilCar.cpp:453
 #: src/common/GuiCom_Track.cpp:544
 msgctxt "UnitKmh"
 msgid "km/h"
@@ -1792,7 +1792,7 @@ msgstr "км/ч"
 
 #. Units 
 #: data/gui/Game_Options.layout:591 ..Options.View.HUD.Button
-#: src/game/Gui_UtilCar.cpp:450 src/common/GuiCom_Track.cpp:544
+#: src/game/Gui_UtilCar.cpp:454 src/common/GuiCom_Track.cpp:544
 msgctxt "UnitMph"
 msgid "mph"
 msgstr "миль/ч"
@@ -1826,38 +1826,38 @@ msgid "MB"
 msgstr "MB"
 
 #. Units 
-#: src/game/Gui_UtilCar.cpp:432
+#: src/game/Gui_UtilCar.cpp:436
 msgctxt "UnitKg"
 msgid "kg"
 msgstr "кг"
 
 #. Units 
-#: src/game/Gui_UtilCar.cpp:439
+#: src/game/Gui_UtilCar.cpp:443
 msgctxt "UnitNm"
 msgid "Nm"
 msgstr "Нм"
 
 #. Units 
-#: src/game/Gui_UtilCar.cpp:439:442:458
+#: src/game/Gui_UtilCar.cpp:443:446:462
 msgctxt "at"
 msgid "at"
 msgstr "и"
 
 #. Units 
-#: src/game/Gui_UtilCar.cpp:439:442
+#: src/game/Gui_UtilCar.cpp:443:446
 msgctxt "UnitRpm"
 msgid "rpm"
 msgstr "об/м"
 
 #. Units 
-#: src/game/Gui_UtilCar.cpp:442
+#: src/game/Gui_UtilCar.cpp:446
 msgctxt "UnitBhp"
 msgid "bhp"
 msgstr "л. с."
 
 #. Units 
 #: data/gui/Game.layout:604 ..SingleRace.Vehicle.Text
-#: src/game/Gui_UtilCar.cpp:458:461:465:469:473
+#: src/game/Gui_UtilCar.cpp:462:465:469:473:477
 msgctxt "UnitS"
 msgid "s"
 msgstr "с"
@@ -8246,10 +8246,16 @@ msgid ""
 msgstr ""
 
 #. Game Vehicle descriptions 
-#: src/game/Gui_UtilCar.cpp:256
+#: src/game/Gui_UtilCar.cpp:258
 msgctxt "CarDesc_Pipes"
 msgid "NOTE: Currently impossible to use in pipes."
 msgstr "ПРИМЕЧАНИЕ: не для труб."
+
+#. Game Vehicle descriptions 
+#: src/game/Gui_UtilCar.cpp:256
+msgctxt "CarDesc_FlipUpDn"
+msgid "Flip controls accelerate up and down."
+msgstr ""
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_H1"
@@ -8276,7 +8282,7 @@ msgstr ""
 "чтобы перепрыгнуть. Весело управлять и выполнять трюки. Добавлены тормоза."
 
 #. Game Vehicle descriptions 
-#: src/game/Gui_UtilCar.cpp:258
+#: src/game/Gui_UtilCar.cpp:261
 msgctxt "CarDesc_Hovercraft"
 msgid "Does hover over water, but can be forced under if on side."
 msgstr "Парит над водой, но его можно загнать под воду, если он лежит на боку."
@@ -8309,7 +8315,7 @@ msgstr ""
 "управлении. Подходит для любых трасс и трюков."
 
 #. Game Vehicle descriptions 
-#: src/game/Gui_UtilCar.cpp:260
+#: src/game/Gui_UtilCar.cpp:264
 msgctxt "CarDesc_HoverHandbrake"
 msgid "Handbrake pushes down and lets steer more."
 msgstr "Ручной тормоз нажимается и дает возможность больше рулить."
@@ -8350,7 +8356,7 @@ msgstr ""
 "кратковременно."
 
 #. Game Vehicle descriptions 
-#: src/game/Gui_UtilCar.cpp:262
+#: src/game/Gui_UtilCar.cpp:266
 msgctxt "CarDesc_HoverFluids"
 msgid "By antigravity it ignores all fluids completely."
 msgstr "Антигравитация полностью игнорирует все жидкости."
