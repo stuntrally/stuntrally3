@@ -10,8 +10,8 @@ msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-25 13:03+0100\n"
-"PO-Revision-Date: 2024-12-27 23:00+0000\n"
-"Last-Translator: Crystal Hammer <cryham@gmail.com>\n"
+"PO-Revision-Date: 2026-12-25 15:51+0000\n"
+"Last-Translator: Crystal Hammer <cryham@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/stunt-rally-3/"
 "stunt-rally-3/pl/>\n"
 "Language: pl\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && "
 "(n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
-"X-Generator: Weblate 5.10-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. General 
 #: data/gui/Editor_Help.layout:1091 ..Help.Support.Text
@@ -859,7 +859,7 @@ msgstr "Rury"
 #: :2432..SingleRace.Track.Image src/editor/Update_EditKeyTxt.cpp:133
 msgctxt "TrackHalfPipes"
 msgid "Half pipes"
-msgstr ""
+msgstr "Półrury"
 
 #. Championship Stage  stats 
 #: data/gui/Common.layout:71 ..Track-Filter.Check :74
@@ -1354,7 +1354,7 @@ msgstr "Szuter"
 #. MAIN  Vehicle types 
 msgctxt "CarType_GravelFast"
 msgid "Gravel Fast"
-msgstr ""
+msgstr "Szuter Szybkie"
 
 #. MAIN  Vehicle types 
 msgctxt "CarType_Extreme"
@@ -1364,7 +1364,7 @@ msgstr "Ekstremalny"
 #. MAIN  Vehicle types 
 msgctxt "CarType_ExtremeFast"
 msgid "Extreme Fast"
-msgstr ""
+msgstr "Ekstremalne Szybkie"
 
 #. MAIN  Vehicle types 
 msgctxt "CarType_Asphalt"
@@ -1379,7 +1379,7 @@ msgstr "Inny"
 #. MAIN  Vehicle types 
 msgctxt "CarType_Sphere"
 msgid "Sphere"
-msgstr ""
+msgstr "Sfera"
 
 #. MAIN  Vehicle types 
 #: data/gui/Game_Options.layout:1188 ..Options.View.Graphics.Lights.Check
@@ -1482,7 +1482,7 @@ msgstr "Wilk"
 #. Vehicle  Names  from animals 
 msgctxt "Tiger"
 msgid "Tiger"
-msgstr ""
+msgstr "Tygrys"
 
 #. Vehicle  Names  from animals 
 msgctxt "Scorpion"
@@ -1517,7 +1517,7 @@ msgstr "Lampart"
 #. Vehicle  Names  from animals 
 msgctxt "Panther"
 msgid "Panther"
-msgstr ""
+msgstr "Pantera"
 
 #. Vehicle  Names  from animals 
 msgctxt "Beetle"
@@ -1527,7 +1527,7 @@ msgstr "Chrząszcz"
 #. Vehicle  Names  from animals 
 msgctxt "Cricket"
 msgid "Cricket"
-msgstr ""
+msgstr "Świerszcz"
 
 #. Vehicle  Names  from animals 
 msgctxt "Swan"
@@ -1582,22 +1582,22 @@ msgstr "Sowa"
 #. Vehicle  Names  from animals 
 msgctxt "Toucan"
 msgid "Toucan"
-msgstr ""
+msgstr "Tukan"
 
 #. Vehicle  Names  from animals 
 msgctxt "Jay"
 msgid "Jay"
-msgstr ""
+msgstr "Sójka"
 
 #. Vehicle  Names  from animals 
 msgctxt "Emu"
 msgid "Emu"
-msgstr ""
+msgstr "Emu"
 
 #. Vehicle  Names  from animals 
 msgctxt "Ostrich"
 msgid "Ostrich"
-msgstr ""
+msgstr "Struś"
 
 #. Vehicle  Names  from animals 
 msgctxt "Sparrow"
@@ -1607,7 +1607,7 @@ msgstr "Wróbel"
 #. Vehicle  Names  from animals 
 msgctxt "Swallow"
 msgid "Swallow"
-msgstr ""
+msgstr "Jaskółka"
 
 #. Editor  status 
 #: src/editor/App_SceneInitEd.cpp:290
@@ -6016,22 +6016,22 @@ msgstr "Enter - przełącz edycję końca teleportu"
 #. Editor Fields 
 msgctxt "FieldGravity"
 msgid "Gravity"
-msgstr ""
+msgstr "Grawitacja"
 
 #. Editor Fields 
 msgctxt "FieldAccel"
 msgid "Acceleration"
-msgstr ""
+msgstr "Przyśpieszenie"
 
 #. Editor Fields 
 msgctxt "FieldTeleport"
 msgid "Teleport"
-msgstr ""
+msgstr "Teleportacja"
 
 #. Editor Fields 
 msgctxt "FieldDamp"
 msgid "Damping"
-msgstr ""
+msgstr "Tłumienie"
 
 #. Editor  not done 
 #: data/gui/Editor_Objects.layout:112 ..Objects.Tab
@@ -6770,7 +6770,7 @@ msgstr "przyśpieszanie, wyciąg grawitacyjny, itd."
 #: data/gui/Editor_Objects.layout:90 ..Objects.Fields.Button
 msgctxt "FieldSetPosFromObject"
 msgid "Set position from current object"
-msgstr ""
+msgstr "Ustaw pozycję z wybranego obiektu"
 
 #. Terrain  Edit modes  not used 
 msgctxt "InputTerPaint"
@@ -7078,7 +7078,7 @@ msgstr "alt-shift - na pocz. alt-ctrl - na końcu"
 #: data/gui/Editor_Help.layout:448 ..Help.Input/help.2.Text
 msgctxt "InputRoadInsMid"
 msgid "alt-Ins - Insert new in middle"
-msgstr ""
+msgstr "alt-Ins - Wstaw nowy w środku"
 
 #. Road  Input  (one) advanced
 #: data/gui/Editor_Help.layout:418 ..Help.Input/help.2.Text
@@ -7395,13 +7395,13 @@ msgstr "shift-Ins - wklej skopiowane"
 #: :917..Help.Input/help.Collection.Text
 msgctxt "InputObjectsPick"
 msgid "Space - pick one, shift-Space - none"
-msgstr ""
+msgstr "Spacja - wybierz jeden, shift-Spacja - żaden"
 
 #. Objects  Input 
 #: data/gui/Editor_Help.layout:770 ..Help.Input/help.Objects.Text
 msgctxt "InputObjectsDuplicate"
 msgid "alt-Ins - duplicate"
-msgstr ""
+msgstr "alt-Ins - duplikuj"
 
 #. Particles  Input 
 #: data/gui/Editor_Help.layout:828 ..Help.Input/help.Particles.Text
@@ -8098,6 +8098,8 @@ msgid ""
 "Quite powerful car. But long and has extremely low suspension, so it's not "
 "for stunts."
 msgstr ""
+"Dość mocne auto. Ale długie i ma ekstremalnie niskie zawieszenie, więc nie "
+"jest do wyczynów."
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_3B"
@@ -8183,6 +8185,9 @@ msgid ""
 "An improved version of U6, incredibly fast, 6 wheels driving. Low center of "
 "mass, better at jumps. Caution: it spins wheels easily, has 1 gear only."
 msgstr ""
+"Ulepszona wersja U6, niesamowicie szybki, pojazd 6-kołowy. Niski środek "
+"masy, lepszy w skokach. Uwaga: łatwo obraca kołami w miejscu, ma tylko 1 "
+"bieg."
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_V1"
@@ -8229,12 +8234,16 @@ msgid ""
 "A faster and improved stabilized sphere. Big and heavy. Quicker and less "
 "bouncy."
 msgstr ""
+"Szybsza i ulepszona stabilizowana sfera. Duża i ciężka. Szybsza i mniej "
+"sprężysta."
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_O3"
 msgid ""
 "Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds."
 msgstr ""
+"Ekstremalnie szybka, gęsta, mała sfera. Dalej staje się sprężysta przy "
+"najwyższych prędkościach."
 
 #. Game Vehicle descriptions 
 #: src/game/Gui_UtilCar.cpp:256
@@ -8317,17 +8326,24 @@ msgid ""
 "Rather sluggish and goes sideways. Also hard to see which way it is. Has "
 "only small red lights on top and bottom."
 msgstr ""
+"Druga działająca drona antygrawitacyjna, zaadoptowana ze źródła "
+"pozaziemskiego. Raczej powolna i idzie bokiem. Trudno zobaczyć którą stroną "
+"jest. Ma tylko małe czerwone światełka na górze i dole."
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_Q4"
 msgid "Extremely fast antigravity drone. Very agile, needs quick reactions."
 msgstr ""
+"Ekstremalnie szybka drona antygrawitacyjna. Bardzo zwrotna, wymaga szybkich "
+"reakcji."
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_Q2"
 msgid ""
 "Incredibly fast drone. Small and very agile, needs quick reactions to race."
 msgstr ""
+"Niesamowicie szybka drona. Mała i bardzo zwrotna, wymaga szybkich reakcji w "
+"wyścigu."
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_Q3"
@@ -8769,7 +8785,7 @@ msgstr ""
 #: data/gui/Game_Help.layout:545 ..HowToPlay.Button
 msgctxt "Hint-28"
 msgid "Fields"
-msgstr ""
+msgstr "Pola"
 
 #. TIP  Hints title+text  (in game's How To Play) 
 msgctxt "Hint-28text"
@@ -8778,6 +8794,9 @@ msgid ""
 "vehicle if inside. Yellow does anti-gravity, blue accelerates, green does "
 "damping. Lastly red, teleports to other location."
 msgstr ""
+"Pola to obszary mogące pojawić się na trasach (SciFi, Anomalia). Te obszary "
+"działają na pojazd jeśli w środku. Żółty daje anty-grawitację, niebieski "
+"przyśpiesza, zielony spowalnia. Ostatni czerwony teleportuje w inne miejsce."
 
 #. TIP  Track 
 #: data/gui/Editor_Options.layout:391 ..Options.Graphics.Button
