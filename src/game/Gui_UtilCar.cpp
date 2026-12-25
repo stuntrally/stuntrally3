@@ -236,7 +236,7 @@ void CGui::listCarChng(MultiList2* li, size_t)
 	String sd = String("#BFD3E5")+TR("#{CarDesc_"+sListCar+"}");
 
 	//  car info
-	bool car = true;  // engine info
+	bool engInfo = true;  // engine info
 	int id = data->cars->carmap[sListCar];
 	if (id > 0 && txCarSpeed && barCarSpeed)
 	{	const CarInfo& ci = data->cars->cars[id-1];
@@ -253,14 +253,18 @@ void CGui::listCarChng(MultiList2* li, size_t)
 		UpdDrivability(gcom->sListTrack, gcom->bListTrackU);
 
 		//  hide engine bhp
-		if (ci.type == "Spaceship" || ci.type == "Other")
-		{	car = false;  sd += TR("#E0E060 \n#{CarDesc_Pipes}");  }  // warn pipes
+		if (ci.type == "Sphere")
+		{	sd += TR("#80F080 #{CarDesc_FlipUpDn}");  }
+		if (ci.type == "Spaceship" || ci.type == "Sphere")
+		{	engInfo = false;  sd += TR("#E0E060 \n#{CarDesc_Pipes}");  }  // warn pipes
+		
 		if (ci.type == "Hovercraft")
 		{	sd += TR("#80C0FF #{CarDesc_Hovercraft}");  }
+		
 		if (ci.type == "Hover" || ci.type == "Drone")
-		{	car = false;  sd += TR("#9090FF #{CarDesc_HoverHandbrake}");  }
+		{	engInfo = false;  sd += TR("#9090FF #{CarDesc_HoverHandbrake}");  }
 		if (ci.type == "Drone")
-		{	car = false;  sd += TR("#4090F0 #{CarDesc_HoverFluids}");  }
+		{	engInfo = false;  sd += TR("#4090F0 #{CarDesc_HoverFluids}");  }
 
 		float v = std::max(0.f, 1.f - ci.speed/13.f);
 		barCarSpeed->setImageCoord(IntCoord(v*128.f,0,128,16));
@@ -269,7 +273,7 @@ void CGui::listCarChng(MultiList2* li, size_t)
 	carDesc->setCaption(sd);
 
 	changeCar();
-	UpdCarStats(car);
+	UpdCarStats(engInfo);
 	// LogO(String(":::* Time car tab upd: ") + fToStr(ti.getMilliseconds(),0,3) + " ms");
 }	
 void CGui::changeCar()
@@ -295,7 +299,7 @@ void CGui::UpdDrivability(std::string trk, bool user)
 
 ///  🚗📈 load car stats xml
 //-----------------------------------------------------------------------------------------------------------
-void CGui::UpdCarStats(bool car)
+void CGui::UpdCarStats(bool engInfo)
 {
 	string path = PATHS::CarSim() + "/" + pSet->gui.sim_mode + "/cars/" + sListCar + "_stats.xml";
 	float f;
@@ -438,13 +442,13 @@ void CGui::UpdCarStats(bool car)
 
 	s[2]= "#E0C0A0"+ TR("#{Car_MaxTorque}");
 	v[2]= "#F0D0B0"+ fToStr(maxTrq,0,3) +TR(" #{UnitNm}");  //  #{at} ")+ fToStr(rpmMaxTq,0,3) +TR(" #{UnitRpm} ");
-	bar(2, maxTrq / 970.f, 0.9,0.8,0.6);  vis(2,car);
+	bar(2, maxTrq / 970.f, 0.9,0.8,0.6);  vis(2,engInfo);
 	s[3]= "#E0B090"+ TR("#{Car_MaxPower}");
 	v[3]= "#F0C0A0"+ fToStr(maxPwr,0,3) +TR(" #{UnitBhp}");  //  #{at} ")+ fToStr(rpmMaxPwr,0,3) +TR(" #{UnitRpm} ");
-	bar(3, maxPwr / 700.f, 0.9,0.7,0.5);  vis(3,car);
+	bar(3, maxPwr / 700.f, 0.9,0.7,0.5);  vis(3,engInfo);
 	s[4]= "#E0E0A0"+ TR("#{Car_BhpPerTon}");
 	v[4]= "#F0F0B0"+ fToStr(bhpPerTon * mul,0,3);  //`
-	bar(4, bhpPerTon * mul / 450.f, 1.0,1.0,0.6);  vis(4,car);
+	bar(4, bhpPerTon * mul / 450.f, 1.0,1.0,0.6);  vis(4,engInfo);
 
 	#define sVel(s,v)  \
 		if (kmh)  s += fToStr(v, 0,3) +TR(" #{UnitKmh}");  \

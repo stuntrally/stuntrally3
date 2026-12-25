@@ -234,7 +234,7 @@ void CarModel::CreateLight(SceneNode* ndCar, LiType type, Vector3 pos, ColourVal
 	//  underside glow __
 	if (under)
 	{
-		l->setPowerScale( Math::PI *2.f );
+		l->setPowerScale( Math::PI * (sphere ? 0.4f : 2.f) );
 		l->setAttenuationBasedOnRadius( 10.0f, 0.1f );
 		// l->setDoubleSided(1);
 		l->setAffectParentNode(0);

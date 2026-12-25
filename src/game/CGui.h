@@ -162,7 +162,7 @@ public:
 		txCarAuthor =0, txTrackAuthor =0,
 		txTrkDrivab[iDrvSt] = {0,0,0};
 	Img imgTrkDrivab[iDrvSt] = {0,0,0};
-	void UpdCarStats(bool car), UpdDrivability(std::string trk, bool track_user);
+	void UpdCarStats(bool engInfo), UpdDrivability(std::string trk, bool track_user);
 
 
 	///  🕹️ [Input] tab

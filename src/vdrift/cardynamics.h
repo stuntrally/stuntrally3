@@ -94,6 +94,7 @@ public:
 	float coll_FrWmul, coll_FrHmul, coll_TopWmul,
 		coll_TopFr, coll_TopMid, coll_TopBack,
 		coll_TopFrHm, coll_TopMidHm, coll_TopBackHm, coll_FrontWm;
+	float damageMul;
 // buoyancy params dim
 	float buoy_X = 1.2f, buoy_Y = 0.7f, buoy_Z = 0.4f, buoy_Mul = 1.f;
 	

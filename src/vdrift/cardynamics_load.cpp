@@ -704,9 +704,8 @@ void CARDYNAMICS::Init(
 
 	btCollisionShape* chassisShape;
 	if (vtype == V_Sphere)
-	{	chassisShape = new btSphereShape(1.f);
-		//chassisShape = new btBoxShape(btVector3(1.f,1.f,0.2f));
-		chassisShape->setMargin(0.05f);  //!? doesnt work, bounces too much
+	{	chassisShape = new btSphereShape(coll_R);
+		chassisShape->setMargin(coll_R2m);  //!? 0.5f doesnt work, bounces too much
 	}else
 	{	// y| length  x- width  z^ height
 		btScalar w = size.getX()*0.2, r = size.getZ()*0.3, h = 0.45;

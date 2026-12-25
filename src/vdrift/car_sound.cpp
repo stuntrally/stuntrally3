@@ -293,8 +293,9 @@ if (bSound)
 {
 	///  📈 engine  ====
 	float gain = 1.f;
+	int type = dynamics.vtype;
 
-	switch (int(dynamics.vtype))
+	switch (type)
 	{
 	case V_Car:  //  🚗 car
 		gain = throttle * 0.5 + 0.5;  // par
@@ -419,8 +420,9 @@ if (bSound)
 
 	//  🌪️ wind  ----
 	gain = dynVel;
-	if (dynamics.vtype == V_Spaceship)   gain *= 0.7f;
-	//if (dynamics.sphere)  gain *= 0.9f;
+	if (type == V_Spaceship)  gain *= 0.7f;
+	if (type == V_Sphere)     gain *= dynamics.coll_R * 1.1f;
+	
 	if (gain < 0.f)	gain = -gain;
 	gain *= 0.02f;	gain *= gain;
 	if (gain > 1.f)	gain = 1.f;
@@ -428,8 +430,13 @@ if (bSound)
 	s.wind->setGain(gain * pSet->s.vol_env);
 	s.wind->setPosition(ep, ev);
 
+
 	//  💨 boost  ----
-	s.boost->setGain(boostVal * 0.55f * pSet->s.vol_engine);
+	gain = boostVal * 0.55f;
+	// if (type == V_Spaceship)  gain *= 0.7f;
+	if (type == V_Sphere)     gain *= dynamics.coll_R * 0.5f;
+
+	s.boost->setGain(gain * pSet->s.vol_engine);
 	s.boost->setPosition(ep, ev);  //back?-
 
 

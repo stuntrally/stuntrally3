@@ -446,7 +446,7 @@ void CARDYNAMICS::UpdateBody(Dbl dt, Dbl drive_torque[])
 	cam_force[0]=0.0;  cam_force[1]=0.0;  cam_force[2]=0.0;
 
 
-	bool car = vtype == V_Car;
+	bool car = vtype == V_Car, sph = vtype == V_Sphere;
 	bool hover = isHover();
 	if (car)
 	{
@@ -502,6 +502,7 @@ void CARDYNAMICS::UpdateBody(Dbl dt, Dbl drive_torque[])
 		float f = body.GetMass() * sc->windForce * n;
 		//LogO(fToStr(n,4,6));
 		float yaw = sc->windYaw * PI_d/180.f;
+		
 		MATHVECTOR<Dbl,3> v(f*cosf(yaw), f*sinf(yaw), 0);
 		ApplyForce(v);
 	}
@@ -510,27 +511,38 @@ void CARDYNAMICS::UpdateBody(Dbl dt, Dbl drive_torque[])
 	if ((doFlip > 0.01f || doFlip < -0.01f) &&
 		pSet->game.flip_type > 0 && fDamage < 100.f)
 	{
-		MATHVECTOR<Dbl,3> av = GetAngularVelocity();  Orientation().RotateVector(av);
-		Dbl angvel = fabs(av[0]);
-		if (angvel < 2.0)  // max rot vel allowed
+		if (!sph)
 		{
-		float t = 20000.f * doFlip * flip_mul;  // strength
+			MATHVECTOR<Dbl,3> av = GetAngularVelocity();  Orientation().RotateVector(av);
+			Dbl angvel = fabs(av[0]);
+			if (angvel < 2.0)  // max rot vel allowed
+			{
+				float t = 20000.f * doFlip * flip_mul;  // strength
 
-		if (pSet->game.flip_type == 1)  // fuel dec
-		{
-			boostFuel -= doFlip > 0.f ? doFlip * dt : -doFlip * dt;
-			if (boostFuel < 0.f)  boostFuel = 0.f;
-			if (boostFuel <= 0.f)  t = 0.0;
-		}
-		MATHVECTOR<Dbl,3> v(t,0,0);
-		Orientation().RotateVector(v);
-		ApplyTorque(v);
+				if (pSet->game.flip_type == 1)  // fuel dec
+				{
+					boostFuel -= doFlip > 0.f ? doFlip * dt : -doFlip * dt;
+					if (boostFuel < 0.f)  boostFuel = 0.f;
+					if (boostFuel <= 0.f)  t = 0.f;
+				}
+				MATHVECTOR<Dbl,3> v(t,0,0);
+				Orientation().RotateVector(v);
+				ApplyTorque(v);
+			}
+		}else
+		{	//  🔘 O  accel up,dn, no limit
+			float dmg = fDamage >= 80.f ? 0.f : (130.f - fDamage)*0.01f;
+			float t = doFlip * flip_mul * dmg *
+				(doFlip > 0.f ? 1.1f : 0.9f) *  // grav
+				hov.engineForce * body.GetMass() * 12.f * 3.f;  // strength
+			
+			MATHVECTOR<Dbl,3> v(0,0,t);
+			ApplyForce(v);
 		}
 	}
 
 	///***  💨 boost  -------------------------------------------
-	if (vtype != V_Sphere &&
-		doBoost > 0.01f && pSet->game.boost_type > 0)
+	if (doBoost > 0.01f && pSet->game.boost_type > 0)
 	{
 		/// <><> damage reduce
 		float dmg = fDamage >= 80.f ? 0.f : (130.f - fDamage)*0.01f;
@@ -544,9 +556,20 @@ void CARDYNAMICS::UpdateBody(Dbl dt, Dbl drive_torque[])
 		if (boostVal > 0.01f)
 		{
 			float f = body.GetMass() * boostVal * 12.f * pSet->game.boost_power;  // power
-			MATHVECTOR<Dbl,3> v(f,0,0);
-			Orientation().RotateVector(v);
-			ApplyForce(v);
+			if (vtype != V_Sphere)
+			{
+				MATHVECTOR<Dbl,3> v(f,0,0);
+				Orientation().RotateVector(v);
+				ApplyForce(v);
+			}else
+			{	//  🔘 O
+				float dmg = fDamage > 50.f ? 1.f - (fDamage-50.f)*0.02f : 1.f;
+				float f = doBoost * dmg *
+					-hov.engineForce * body.GetMass() * 12.f * 0.8f;  // strength
+				// if (pipe)  pst *= hov.steerDampP;
+				MATHVECTOR<Dbl,3> v(f * cosf(sphereYaw), -f * sinf(sphereYaw), 0);
+				ApplyForce(v);
+			}
 		}
 	}else
 		boostVal = 0.f;
@@ -1026,7 +1049,7 @@ void CARDYNAMICS::SimulateSpaceship(Dbl dt)
 }
 
 
-///  🔘 Sphere
+///  🔘 Sphere  O
 ///..........................................................................................................
 void CARDYNAMICS::SimulateSphere(Dbl dt)
 {
@@ -1084,6 +1107,8 @@ void CARDYNAMICS::SimulateSphere(Dbl dt)
 
 	float hh = 1.f + 1.0f * sqrt(h);  // factor, faster steer with handbrake
 	sphereYaw += steerValue * hh * dt * pst * PI_d/180.f;
+
+	//  accel
 	MATHVECTOR<Dbl,3> dir(cosf(sphereYaw), -sinf(sphereYaw), 0);
 	// if (nn)  // meh
 	// {	auto n = ct.GetNormal();

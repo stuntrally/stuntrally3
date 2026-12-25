@@ -192,14 +192,15 @@ void COLLISION_WORLD::Update(double dt, bool profiling)
 		Vector3 vel(vcar[0], vcar[2], -vcar[1]);
 		Vector3 norm(hit.norm.getX(), hit.norm.getZ(), -hit.norm.getY());
 		float vlen = vel.length(), normvel = abs(vel.dotProduct(norm));
+		bool sph = cd->vtype == V_Sphere, dmg = cd->damageMul;
 
-		if (cd->vtype == V_Sphere)  // no damage when rolling
+		if (sph)  // no damage when rolling
 		{
 			//LogO("vlen "+fToStr(vlen,2,4)+"  nv "+fToStr(normvel,2,4)+"  f "+fToStr(force,2,4));
-			if (force > 11.f)  // hit
-			{	vlen = normvel*0.2f;  force = normvel*0.2f;  normvel *= 0.2f;  }
+			if (force > 31.f / dmg)  // hit, par
+			{	vlen = normvel*0.1f * dmg;  force = normvel*0.1f * dmg;  normvel *= 0.1f * dmg;  }
 			else  // quiet
-			{	vlen *= 0.02f;  normvel *= 0.02f;  force *= 0.1f;  }
+			{	vlen *= 0.02f * dmg;  normvel *= 0.02f * dmg;  force *= 0.1f * dmg;  }
 		}
 		//  Sparks emit params
 		cd->vHitPos = Vector3(hit.pos.getX(), hit.pos.getZ(), -hit.pos.getY());
@@ -217,7 +218,7 @@ void COLLISION_WORLD::Update(double dt, bool profiling)
 		(-cd->GetOrientation()).RotateVector(cN);
 		cd->vHitCarN = Vector3(cN[0],cN[1],cN[2]);  cd->vHitCarN.normalise();
 		//----  factors
-		if (cd->vtype != V_Sphere)
+		if (!sph)
 		{
 			float sx = cd->vHitCarN.x, sy = cd->vHitCarN.y, sz = cd->vHitCarN.z;
 			float nx = fabs(sx), ny = fabs(sy), nz = fabs(sz);
@@ -225,8 +226,8 @@ void COLLISION_WORLD::Update(double dt, bool profiling)
 			cd->vHitDmgN.y = (1.f-nx) * ny * (1.f-nz) * 0.3f;  // side y
 			cd->vHitDmgN.z = (1.f-nx) * (1.f-ny) * nz * (sz > 0 ? 1.0f : 0.1f);  // top z+
 			cd->fHitDmgA = cd->vHitDmgN.x + cd->vHitDmgN.y + cd->vHitDmgN.z;
-		}else
-			cd->fHitDmgA = 0.5f;
+		}else  // O sphere
+			cd->fHitDmgA = 0.1f * dmg;
 		//--------
 
 		//  hit force for sound

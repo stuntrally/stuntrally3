@@ -108,6 +108,8 @@ bool CAR::Load(class App* pApp1,
 	cd.coll_friction = 0.4f;  cf.GetParam("collision.friction",  cd.coll_friction);
 	cd.coll_flTrig_H = 0.f;   cf.GetParam("collision.fluidTrigH",cd.coll_flTrig_H);
 	cd.coll_flTrig_H -= cd.com_ofs_H;  //|
+
+	cd.damageMul = 1.f;  cf.GetParam("collision.damageMul", cd.damageMul);
 	
 	//  buoyancy  dim
 	cd.buoy_X = 1.2f;   cf.GetParam("collision.buoy_X", cd.buoy_X);
