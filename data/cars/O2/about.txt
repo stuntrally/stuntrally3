@@ -1,0 +1,8 @@
+
+Author: Aiekick
+License: CC-BY 4.0
+https://sketchfab.com/3d-models/blob-85af955981f642f9aefc3f7eb4ca7ac1
+
+
+Remesh, import, material, vehicle sim & settings by CryHam
+Uses terrain texture metal_29norm.jpg, CC0

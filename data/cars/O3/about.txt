@@ -1,0 +1,7 @@
+
+Author: CryHam
+License: CC-BY 4.0
+https://github.com/stuntrally/blendfiles/tree/master/cars/O3
+
+Model, material, vehicle code and setup by CryHam
+Uses terrain texture metal_29norm.jpg, CC0

@@ -9,7 +9,8 @@
 	<color type="ExtremeFast" color="#8060FF" />
 	<color type="Asphalt"     color="#FF9090" />
 
-	<color type="Other"       color="#D0E0E8" />
+	<color type="Other"       color="#D0B0D0" />
+	<color type="Sphere"      color="#D0E0E8" />
 	<color type="Spaceship"   color="#80A0C0" />
 
 	<color type="Hovercraft"  color="#C04080" />
@@ -31,7 +32,8 @@
 <c id="U8"  o="8" m="Caterpillar" v="2.7" r="2" w="4" d="4" s="2.5"  y="2086" t="Slow"        b="0" j="1" l="4" p="3" u="0"  e="0.90" n="0.94"  a="stundif" />
 <c id="UV"  o="4" m="Bear"        v="2.1" r="2" w="5" d="5" s="2.8"  y="2008" t="Extreme"     b="0" j="0" l="1" p="1" u="0"  e="0.90" n="1.00"  a="greyoxide" />
 <c id="MO"  o="4" m="Rhino"       v="2.7" r="1" w="6" d="6" s="2.9"  y="2005" t="Extreme"     b="0" j="0" l="3" p="3" u="0"  e="0.97" n="0.96"  a="aleksandr.yatsenco" />
- 
+
+
 <c id="FN"  o="4" m="Coyote"      v="2.4" r="2" w="3" d="3" s="3.3"  y="2000" t="Gravel"      b="0" j="0" l="0" p="0" u="0"  e="1.00" n="1.005" a="Neubi" />
 <c id="S8"  o="4" m="Squirrel"    v="2.0" r="3" w="3" d="3" s="3.4"  y="2008" t="Gravel"      b="0" j="0" l="0" p="0" u="0"  e="0.96" n="1.00"  a="lubomircenovsky" />
 <c id="ES"  o="4" m="Fox"         v="1.2" r="4" w="3" d="3" s="3.5"  y="2006" t="Gravel"      b="0" j="0" l="0" p="0" u="0"  e="1.00" n="1.01"  a="VeTi" />
@@ -39,14 +41,17 @@
  
 <c id="TW"  o="4" m="Gorilla"     v="2.1" r="3" w="6" d="5" s="3.7"  y="2011" t="Extreme"     b="0" j="0" l="0" p="0" u="0"  e="0.93" n="0.94"  a="irokrhus" />
 <c id="TU"  o="4" m="Lizard"      v="2.4" r="3" w="5" d="4" s="3.8"  y="2012" t="Extreme"     b="0" j="0" l="0" p="0" u="0"  e="0.96" n="0.99"  a="carlospanganiban,ChrisKuhn" />
- 
+
+
 <c id="SZ"  o="4" m="Weasel"      v="2.4" r="4" w="3" d="3" s="4.1"  y="1996" t="Gravel"      b="0" j="0" l="0" p="0" u="0"  e="0.97" n="1.03"  a="cobe571" />
 <c id="XZ"  o="4" m="Wolf"        v="2.0" r="4" w="3" d="3" s="4.4"  y="2007" t="Asphalt"     b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.04"  a="Neubi" />
  
-<c id="3B"  o="3" m="Scorpion"    v="2.7" r="2" w="6" d="6" s="4.8"  y="2153" t="Extreme"     b="0" j="1" l="2" p="4" u="0"  e="1.00" n="1.07"  a="Valery Kharitonov" />
+<c id="3B"  o="3" m="Scorpion"    v="2.7" r="2" w="6" d="6" s="4.8"  y="2083" t="Extreme"     b="0" j="1" l="2" p="4" u="0"  e="1.00" n="1.07"  a="Valery Kharitonov" />
 <c id="BV"  o="2" m="Buffalo"     v="2.6" r="3" w="2" d="3" s="5.1"  y="2081" t="Extreme"     b="0" j="0" l="0" p="1" u="0"  e="1.01" n="1.04"  a="gakpoenya" />
 <c id="BE"  o="2" m="Gazelle"     v="2.7" r="3" w="1" d="3" s="5.2"  y="2034" t="Gravel"      b="1" j="0" l="0" p="1" u="0"  e="0.99" n="1.03"  a="TooManyDemons" />
- 
+
+
+<c id="NG"  o="4" m="Panther"     v="2.0" r="5" w="3" d="3" s="5.3"  y="2017" t="GravelFast"  b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.05"  a="hartwelkisaka" />
 <c id="SX"  o="4" m="Jaguar"      v="2.0" r="5" w="3" d="3" s="5.3"  y="2017" t="GravelFast"  b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.05"  a="Socksthecat" />
 <c id="LF"  o="4" m="Tiger"       v="3.4" r="4" w="3" d="4" s="5.5"  y="2015" t="Asphalt"     b="1" j="1" l="1" p="1" u="0"  e="0.97" n="1.03"  a="MasterLife" />
 
@@ -59,20 +64,23 @@
 <c id="U6"  o="6" m="Beetle"      v="2.7" r="3" w="4" d="5" s="6.5"  y="2075" t="ExtremeFast" b="0" j="0" l="0" p="0" u="0"  e="1.09" n="1.16"  a="gakpoenya, carlospanganiban, CryHam" />
 <c id="U7"  o="6" m="Cricket"     v="3.4" r="4" w="4" d="4" s="6.7"  y="2078" t="ExtremeFast" b="0" j="0" l="0" p="0" u="0"  e="1.09" n="1.16"  a="CryHam, gakpoenya, irokrhus" />
 
+
 <c id="V2"  o="0" m="Swan"        v="2.4" r="3" w="4" d="2" s="6.8"  y="2116" t="Spaceship"   b="0" j="0" l="4" p="6" u="1"  e="1.00" n="1.13"  a="sypro" />
 <c id="Q1"  o="1" m="Owl"         v="3.1" r="4" w="2" d="3" s="6.9"  y="2305" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.20" n="1.33"  a="Multipainkiller Studio" />
 <c id="V1"  o="0" m="Duck"        v="2.4" r="2" w="3" d="3" s="7.0"  y="2123" t="Spaceship"   b="0" j="0" l="4" p="6" u="1"  e="1.04" n="1.16"  a="benja" />
 
 <c id="R1"  o="4" m="Eagle"       v="3.1" r="4" w="4" d="2" s="7.5"  y="2231" t="Hover"       b="0" j="0" l="0" p="0" u="0"  e="1.10" n="1.13"  a="Unity Fan youtube channel" />
 <c id="O"   o="1" m="Rabbit"      v="2.4" r="4" w="2" d="3" s="7.6"  y="2085" t="Other"       b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="CryHam" />
-<c id="V3"  o="0" m="Hawk"        v="2.4" r="3" w="4" d="3" s="7.8"  y="2148" t="Spaceship"   b="0" j="0" l="4" p="6" u="1"  e="1.10" n="1.20"  a="jumahsafarty" />
-<c id="Q5"  o="1" m="Toucan"      v="3.4" r="4" w="2" d="3" s="7.9"  y="2319" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="Aiekick" />
+<c id="V3"  o="0" m="Hawk"        v="2.4" r="3" w="4" d="3" s="7.7"  y="2148" t="Spaceship"   b="0" j="0" l="4" p="6" u="1"  e="1.10" n="1.20"  a="jumahsafarty" />
+<c id="Q5"  o="1" m="Toucan"      v="3.4" r="4" w="2" d="3" s="7.8"  y="2319" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="Aiekick" />
 
 <c id="R2"  o="4" m="Crow"        v="3.1" r="4" w="3" d="2" s="8.0"  y="2236" t="Hover"       b="0" j="0" l="0" p="0" u="0"  e="1.22" n="1.28"  a="Unity Fan youtube channel" />
 <c id="R3"  o="4" m="Falcon"      v="3.1" r="4" w="4" d="2" s="8.1"  y="2239" t="Hover"       b="0" j="0" l="0" p="0" u="0"  e="1.22" n="1.23"  a="Unity Fan youtube channel" />
+<c id="Q4"  o="1" m="Jay"         v="3.4" r="4" w="2" d="3" s="8.3"  y="2319" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="MRowa" />
 
-<c id="Q4"  o="1" m="Jay"         v="3.4" r="4" w="2" d="3" s="8.2"  y="2319" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="MRowa" />
+<c id="O2"  o="1" m="Ostrich"     v="3.4" r="4" w="2" d="3" s="8.5"  y="2091" t="Other"       b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="Aiekick, CryHam" />
 <c id="Q2"  o="1" m="Sparrow"     v="3.4" r="4" w="2" d="3" s="8.6"  y="2316" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="z1Rome" />
+<c id="O3"  o="1" m="Emu"         v="3.4" r="4" w="2" d="3" s="9.0"  y="2094" t="Other"       b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="CryHam" />
 <c id="Q3"  o="1" m="Swallow"     v="3.1" r="4" w="2" d="3" s="9.1"  y="2321" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="3dsofsan" />
 
 	<!--  e and n - are the vehicle time multipliers for simultation modes - easy and normal

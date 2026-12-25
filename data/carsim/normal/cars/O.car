@@ -37,9 +37,12 @@ exhaust-mirror-second = 0
 #  collision shape params
 #---------------------------
 [ collision ]
+radius = 1.0
+radius2mul = 0.5
+damageMul = 0.1
+
 com_ofs_L = 0.0
 com_ofs_H = 0.0
-radius = 1.0
 width = 1.0
 height = 1.0
 posLrear = -1.0
@@ -49,7 +52,7 @@ offsetW = 0.0
 offsetH = 0.0
 start-offsetY = 0.8
 fluidTrigH = 0.0
-friction = 1.9
+friction = 0.1
 
 
 #---------------------------
