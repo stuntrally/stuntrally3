@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 20:29+0100\n"
+"POT-Creation-Date: 2026-12-25 13:03+0100\n"
 "PO-Revision-Date: 2024-03-25 16:01+0000\n"
 "Last-Translator: Balázs Meskó <meskobalazs@mailbox.org>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/stunt-rally-3/"
@@ -1374,6 +1374,11 @@ msgid "Other"
 msgstr "Egyéb"
 
 #. MAIN  Vehicle types 
+msgctxt "CarType_Sphere"
+msgid "Sphere"
+msgstr ""
+
+#. MAIN  Vehicle types 
 #: data/gui/Game_Options.layout:1188 ..Options.View.Graphics.Lights.Check
 msgctxt "CarType_Spaceship"
 msgid "Spaceship"
@@ -1579,6 +1584,16 @@ msgstr ""
 #. Vehicle  Names  from animals 
 msgctxt "Jay"
 msgid "Jay"
+msgstr ""
+
+#. Vehicle  Names  from animals 
+msgctxt "Emu"
+msgid "Emu"
+msgstr ""
+
+#. Vehicle  Names  from animals 
+msgctxt "Ostrich"
+msgid "Ostrich"
 msgstr ""
 
 #. Vehicle  Names  from animals 
@@ -8110,6 +8125,19 @@ msgid ""
 msgstr ""
 
 #. Game Vehicle descriptions 
+msgctxt "CarDesc_O2"
+msgid ""
+"A faster and improved stabilized sphere. Big and heavy. Quicker and less "
+"bouncy."
+msgstr ""
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_O3"
+msgid ""
+"Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds."
+msgstr ""
+
+#. Game Vehicle descriptions 
 #: src/game/Gui_UtilCar.cpp:256
 msgctxt "CarDesc_Pipes"
 msgid "NOTE: Currently impossible to use in pipes."
@@ -8170,7 +8198,7 @@ msgid "First working prototype of antigravity hovering drone. Not very fast."
 msgstr ""
 
 #. Game Vehicle descriptions 
-msgctxt "CarDesc_Q4"
+msgctxt "CarDesc_Q5"
 msgid ""
 "Second working antigravity drone, adapted from extraterrestrial origin. "
 "Rather sluggish and goes sideways. Also hard to see which way it is. Has "
@@ -8178,8 +8206,8 @@ msgid ""
 msgstr ""
 
 #. Game Vehicle descriptions 
-msgctxt "CarDesc_Q5"
-msgid "Very fast antigravity drone. Very agile, needs quick reactions."
+msgctxt "CarDesc_Q4"
+msgid "Extremely fast antigravity drone. Very agile, needs quick reactions."
 msgstr ""
 
 #. Game Vehicle descriptions 
