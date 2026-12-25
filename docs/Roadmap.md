@@ -10,15 +10,20 @@ Priorities (from highest) marked as:
 ### 3.4
 
 add new tracks to champs, challs  
-add collects  
+add collects on tracks
 add fields
 
 fields how to video
 
-### 3.5
+set cars.xml time factors for new veh: LF,U7, O2,3, Q2,4,5..
 
-🌧️ Ambient [Sounds](Tasks.md#sounds): rain, wind, forest etc  
+more Ambient [Sounds](Tasks.md#sounds): *wind*, shore waves, forest birds, etc  
+2nd sound option, seek random
+
 📦 object *hit* sounds🔊  
+
+
+### 3.5
 
 ! `auto` road/ter Surface: **Particles**, trail, fix clr, **sounds**, from `presets.xml` not per track  
 new road particles  
@@ -31,7 +36,7 @@ MadMntnDark then load Temple - jng tex bad grn-blue
 
 win *installer* needs admin for vcredist, drop ask, or elevate on run  
 
-gui trk filter, new tab adv with sld:  clr Y viol when filtered, trk list bckgr hq 5,6  
+gui trk filter, new *tab* adv with sld:  trk list bckgr hq 5,6  
 btns: best quality 5,6, no stunts, easiest, hardest, most loops, jumps, pipes, new in last ver, short fun, alien, villages, etc
 
 ----

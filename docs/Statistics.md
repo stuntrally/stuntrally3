@@ -17,7 +17,7 @@ Link to calculate [date difference](https://www.timeanddate.com/date/durationres
 
 |Version  | Date   |Days| MB  |g|e |Tracks |new  | ren |del| Scn  |New Sceneries  |Vehicles|new |New Vehicles| major Changes         |
 |---------|--------|----|-----|-|--|-------|-----|-----|---|------|---------------|--------|----|------------|-----------------------|
-|**3.4**  |--.--'27| -  |2785?| |  |**261**|`+29`|     |   |  40  |               | **38** | +5 | LF, U7, Q2,Q4,Q5  | `Fields`🎆, Ambient🔊   |
+|**3.4**  |--.--'27|>727|2800?| |  |**261**|`+29`|     |   |  40  |               | **40** |`+7`| LF, U7, Q2,Q4,Q5, O2,O3  | `Fields`🎆, Ambient🔊   |
 |**3.3**  |29.12'24| 97 |2668 |2|  |**232**|  +3 |     |   |  40  |               |   33   |    |            | Effects, SSAO, Sounds🔊 |
 |**3.2**  |23.09'24| 151|2552 | |  |  229  |     |`129`|   |**40**|rem DesertMud  |   33   |    |            | `Vegetation`🌳🪴🍄, Collection💎   |
 |**3.1**  |25.04'24| 127|2391 | |3 |**229**|  +1 | >50 |   |  41  |     | **33** |`+8`| R1,R2,R3, Q1,Q3, H1,H2, YG | `Skies`⛅🌌, `Hovers`🚤, RoR export |
