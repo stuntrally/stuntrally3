@@ -298,6 +298,7 @@
 	<Tag name="CarType_Asphalt">Asphalt</Tag>
 
 	<Tag name="CarType_Other">Other</Tag>
+	<Tag name="CarType_Sphere">Sphere</Tag>
 	<Tag name="CarType_Spaceship">Spaceship</Tag>
 
 	<Tag name="CarType_Hovercraft">Hovercraft</Tag>
@@ -354,6 +355,10 @@
 	<Tag name="Owl">Owl</Tag>
 	<Tag name="Toucan">Toucan</Tag>
 	<Tag name="Jay">Jay</Tag>
+
+	<Tag name="Emu">Emu</Tag>
+	<Tag name="Ostrich">Ostrich</Tag>
+
 	<Tag name="Sparrow">Sparrow</Tag>
 	<Tag name="Swallow">Swallow</Tag>
 
@@ -1800,6 +1805,8 @@
 	<Tag name="CarDesc_V3">A big and heavy spaceship. Very good acceleration at start and strong braking. But doesn't reach high speeds.</Tag>
 
 	<Tag name="CarDesc_O">An experimental, perfectly stabilized, rotating sphere. Uses advanced spacecraft propulsion to easily move in any direction. Very fast but very bouncy.</Tag>
+	<Tag name="CarDesc_O2">A faster and improved stabilized sphere. Big and heavy. Quicker and less bouncy.</Tag>
+	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds.</Tag>
 	<Tag name="CarDesc_Pipes">NOTE: Currently impossible to use in pipes.</Tag>
 
 	<Tag name="CarDesc_H1">Slow hovercraft, powered with only one propeller for hovering and thrust. Slower speed. Goes sideways much after turning. Needs boost to jump over. Fun to drive but very loud and inefficient. Brakes added.</Tag>
@@ -1812,8 +1819,8 @@
 	<Tag name="CarDesc_HoverHandbrake">Handbrake pushes down and lets steer more.</Tag>
 
 	<Tag name="CarDesc_Q1">First working prototype of antigravity hovering drone. Not very fast.</Tag>
-	<Tag name="CarDesc_Q4">Second working antigravity drone, adapted from extraterrestrial origin. Rather sluggish and goes sideways. Also hard to see which way it is. Has only small red lights on top and bottom.</Tag>
-	<Tag name="CarDesc_Q5">Very fast antigravity drone. Very agile, needs quick reactions.</Tag>
+	<Tag name="CarDesc_Q5">Second working antigravity drone, adapted from extraterrestrial origin. Rather sluggish and goes sideways. Also hard to see which way it is. Has only small red lights on top and bottom.</Tag>
+	<Tag name="CarDesc_Q4">Extremely fast antigravity drone. Very agile, needs quick reactions.</Tag>
 
 	<Tag name="CarDesc_Q2">Incredibly fast drone. Small and very agile, needs quick reactions to race.</Tag>
 	<Tag name="CarDesc_Q3">Incredibly fast antigravity drone. Very agile, needs quick reactions. Press throttle sparingly and briefly at first.</Tag>
