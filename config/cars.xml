@@ -70,20 +70,20 @@
 <c id="V1"  o="0" m="Duck"        v="2.4" r="2" w="3" d="3" s="7.0"  y="2123" t="Spaceship"   b="0" j="0" l="4" p="6" u="1"  e="1.04" n="1.16"  a="benja" />
 
 <c id="R1"  o="4" m="Eagle"       v="3.1" r="4" w="4" d="2" s="7.5"  y="2231" t="Hover"       b="0" j="0" l="0" p="0" u="0"  e="1.10" n="1.13"  a="Unity Fan youtube channel" />
-<c id="O"   o="1" m="Rabbit"      v="2.4" r="4" w="2" d="3" s="7.6"  y="2085" t="Other"       b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="CryHam" />
+<c id="O"   o="1" m="Rabbit"      v="2.4" r="4" w="2" d="3" s="7.6"  y="2085" t="Sphere"      b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="CryHam" />
 <c id="V3"  o="0" m="Hawk"        v="2.4" r="3" w="4" d="3" s="7.7"  y="2148" t="Spaceship"   b="0" j="0" l="4" p="6" u="1"  e="1.10" n="1.20"  a="jumahsafarty" />
-<c id="Q5"  o="1" m="Toucan"      v="3.4" r="4" w="2" d="3" s="7.8"  y="2319" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="Aiekick" />
+<c id="Q5"  o="1" m="Toucan"      v="3.4" r="4" w="2" d="3" s="7.8"  y="2319" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"   a="Aiekick" />
 
 <c id="R2"  o="4" m="Crow"        v="3.1" r="4" w="3" d="2" s="8.0"  y="2236" t="Hover"       b="0" j="0" l="0" p="0" u="0"  e="1.22" n="1.28"  a="Unity Fan youtube channel" />
 <c id="R3"  o="4" m="Falcon"      v="3.1" r="4" w="4" d="2" s="8.1"  y="2239" t="Hover"       b="0" j="0" l="0" p="0" u="0"  e="1.22" n="1.23"  a="Unity Fan youtube channel" />
-<c id="Q4"  o="1" m="Jay"         v="3.4" r="4" w="2" d="3" s="8.3"  y="2319" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="MRowa" />
+<c id="Q4"  o="1" m="Jay"         v="3.4" r="4" w="2" d="3" s="8.3"  y="2319" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.22" n="1.23"   a="MRowa" />
 
-<c id="O2"  o="1" m="Ostrich"     v="3.4" r="4" w="2" d="3" s="8.5"  y="2091" t="Other"       b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="Aiekick, CryHam" />
-<c id="Q2"  o="1" m="Sparrow"     v="3.4" r="4" w="2" d="3" s="8.6"  y="2316" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="z1Rome" />
-<c id="O3"  o="1" m="Emu"         v="3.4" r="4" w="2" d="3" s="9.0"  y="2094" t="Other"       b="0" j="0" l="4" p="4" u="0"  e="1.10" n="1.17"  a="CryHam" />
+<c id="O2"  o="1" m="Ostrich"     v="3.4" r="4" w="2" d="3" s="8.5"  y="2091" t="Sphere"      b="0" j="0" l="4" p="4" u="0"  e="1.50" n="1.54"   a="Aiekick, CryHam" />
+<c id="Q2"  o="1" m="Sparrow"     v="3.4" r="4" w="2" d="3" s="8.6"  y="2316" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.50" n="1.55"   a="z1Rome" />
+<c id="O3"  o="1" m="Emu"         v="3.4" r="4" w="2" d="3" s="9.0"  y="2094" t="Sphere"      b="0" j="0" l="4" p="4" u="0"  e="1.51" n="1.56"   a="CryHam" />
 <c id="Q3"  o="1" m="Swallow"     v="3.1" r="4" w="2" d="3" s="9.1"  y="2321" t="Drone"       b="0" j="0" l="1" p="1" u="0"  e="1.51" n="1.57"  a="3dsofsan" />
 
-	<!--  e and n - are the vehicle time multipliers for simultation modes - easy and normal
+	<!--  e and n - are the vehicle time multipliers for simultation modes - easy and normal   // todo...^
 		Less means bigger track time (more points, easier to qualify).
 		Track time is divided by this factor for a vehicle.
 		This way each vehicle can be 1st on a track despite different engine power.

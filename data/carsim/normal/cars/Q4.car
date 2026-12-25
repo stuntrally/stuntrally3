@@ -83,9 +83,9 @@ buoy_Mul = 1.0
 hAbove = 2.0
 hRayLen = 4.0
 
-steerForce = 21
-steerDamp = 5
-steerDampP = 5
+steerForce = 31
+steerDamp = 11
+steerDampP = 13
 
 engineForce = 27
 engineVelDec = 0.0025

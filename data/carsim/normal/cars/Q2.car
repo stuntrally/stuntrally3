@@ -20,12 +20,12 @@ lights = 1
 brake-pos0 = 0.37,-0.46, 0.33
 brake-pos1 =-0.37,-0.46, 0.33
 brake-size = 0.76
-brake-color = 1, 0.1, 0
+brake-color = 1, 0.2, 0
 brake-lit0 = 1
 brake-lit1 = 1
 reverse-pos0 = 0.02,-0.63, 0.15
 reverse-size = 0.8
-reverse-color = 1.0, 1, 1.02
+reverse-color = 0.5, 1, 1.0
 reverse-lit0 = 1.0
 
 [ model_ofs ]
@@ -49,17 +49,17 @@ com_ofs_H = -0.4
 radius = 0.2
 width = 0.4
 height = 0.7
-posLrear = -0.5
-posLfront = 0.7
+posLrear = -0.7
+posLfront = 0.3
 
 FrontWm = 0.85
 FrWmul  = 1.0
 FrHmul  = 1.0
-TopWmul = 1.0
+TopWmul = 1.1
 
-TopFr    = 0.4
+TopFr    = 0.3
 TopMid   =-0.3
-TopBack  =-0.9
+TopBack  =-0.8
 
 TopFrHm  = 0.4
 TopMidHm = 0.5
@@ -68,7 +68,7 @@ TopBackHm = 0.4
 offsetL = 0.0
 offsetW = 0.0
 offsetH = 0.2
-start-offsetY = 1.0
+start-offsetY = 0.87
 fluidTrigH = -0.0
 friction = 0.02
 
@@ -83,7 +83,7 @@ buoy_Mul = 1.0
 hAbove = 2.0
 hRayLen = 4.0
 
-steerForce = 41
+steerForce = 36
 steerDamp = 10
 steerDampP = 10
 
@@ -309,17 +309,17 @@ hinge = 0,0,0
 # (for car total mass and inertia) also use engine mass and position
 #---------------------------
 [ particle-00 ]  # front
-mass = 53.0
+mass = 45.0
 position =  0.7, 1.1, -0.06
 
 [ particle-01 ]
-mass = 53.0
+mass = 45.0
 position = -0.7, 1.1, -0.06
 
 [ particle-02 ]  # rear
-mass = 53.0
+mass = 45.0
 position =  0.7, -1.1, -0.06
 
 [ particle-03 ]
-mass = 53.0
+mass = 45.0
 position = -0.7, -1.1, -0.06

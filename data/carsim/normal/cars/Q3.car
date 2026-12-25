@@ -49,7 +49,7 @@ com_ofs_H = -0.4
 radius = 0.2
 width = 0.6
 height = 0.7
-posLrear = -0.5
+posLrear = -0.7
 posLfront = 0.7
 
 FrontWm = 0.85
@@ -57,18 +57,18 @@ FrWmul  = 1.0
 FrHmul  = 1.0
 TopWmul = 1.0
 
-TopFr    = 0.4
-TopMid   =-0.3
-TopBack  =-0.9
+TopFr    = 0.6
+TopMid   =-0.1
+TopBack  =-0.8
 
 TopFrHm  = 0.6
 TopMidHm = 0.8
 TopBackHm = 0.6
 
-offsetL = 0.0
+offsetL = -0.3
 offsetW = 0.0
 offsetH = 0.2
-start-offsetY = 1.0
+start-offsetY = 0.95
 fluidTrigH = -0.0
 friction = 0.02
 

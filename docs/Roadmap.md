@@ -14,17 +14,17 @@ add collects on tracks
 add fields  
 
 fields how to video  
-teleport set sphere dir  
+teleport set sphere dir!  
 
 set cars.xml time factors for new veh: LF,U7, O2,3, Q2,4,5
 
 
-new sounds for O, Q, boost, particles
+🔊 new sounds for O,Q, engine, boost,  particles
 
 more Ambient [Sounds](Tasks.md#sounds): *wind*, shore waves, forest birds, etc  
 2nd sound option, seek random  
 
-📦 object *hit* sounds🔊  
+📦 object *hit* sounds  
 
 
 ### 3.5

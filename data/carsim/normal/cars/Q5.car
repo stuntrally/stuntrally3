@@ -68,7 +68,7 @@ TopBackHm = 0.6
 offsetL = 0.0
 offsetW = 0.0
 offsetH = 0.2
-start-offsetY = 1.0
+start-offsetY = 0.94
 fluidTrigH = -0.0
 friction = 0.02
 
@@ -115,7 +115,7 @@ hov_rise = 120
 #  engine
 #---------------------------
 [ engine ]
-sound = drone_q3
+sound = drone_q1
 position = 0.0, 0.52, 0.25
 mass = 230.0
 rpm-limit = 8000

@@ -42,12 +42,12 @@ interior-z = 0
 #---------------------------
 [ collision ]
 com_ofs_L = 0.0
-com_ofs_H = -0.0
+com_ofs_H = -0.6
 radius = 0.2
 width = 0.6
 height = 0.7
 posLrear = -0.5
-posLfront = 0.5
+posLfront = 0.4
 
 FrontWm = 0.5
 FrWmul  = 1.0
@@ -88,15 +88,15 @@ engineForce = 21
 engineVelDec = 0.003
 brakeForce  = 22
 
-dampAirRes = 32
-dampSide = 2800
+dampAirRes = 62
+dampSide = 2600
 dampUp = 1050
 dampDn = 3150
 dampPmul = 2.86
 
 alignTqP = 42, 42, 32
 alignTq  = 21, 21, 21
-pitchTq = 30
+pitchTq = 40
 rollTq = 0
 roll = 3
 
@@ -113,7 +113,7 @@ hov_rise = 120
 #---------------------------
 [ engine ]
 sound = drone_q1
-position = 0.0, 0.52, 0.25
+position = 0.0, 0.52, 0.05
 mass = 230.0
 rpm-limit = 8000
 inertia = 0.30
@@ -307,16 +307,16 @@ hinge = -1.1, 0, 0
 #---------------------------
 [ particle-00 ]  # front
 mass = 53.0
-position =  0.7, 1.1, -0.06
+position =  0.7, 1.1, -0.16
 
 [ particle-01 ]
 mass = 53.0
-position = -0.7, 1.1, -0.06
+position = -0.7, 1.1, -0.16
 
 [ particle-02 ]  # rear
 mass = 53.0
-position =  0.7, -1.17, -0.06
+position =  0.7, -1.17, -0.16
 
 [ particle-03 ]
 mass = 53.0
-position = -0.7, -1.17, -0.06
+position = -0.7, -1.17, -0.16

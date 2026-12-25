@@ -39,7 +39,7 @@ exhaust-mirror-second = 0
 [ collision ]
 radius = 1.0
 radius2mul = 0.5
-damageMul = 0.1
+damageMul = 3.5
 
 com_ofs_L = 0.0
 com_ofs_H = 0.0
