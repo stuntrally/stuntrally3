@@ -1,0 +1,6 @@
+
+Author: TRYFIELD
+License: CC-BY 4.0
+https://sketchfab.com/3d-models/sci-fi-drone-bike-c880a2c7f03244c3aa218f32e0fe0286
+
+Import, decimate, UV unwrap, AO bake, materials, vehicle sim & settings by CryHam
