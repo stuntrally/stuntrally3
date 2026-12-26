@@ -16,7 +16,8 @@ add fields
 fields how to video  
 teleport set sphere dir!  
 
-set cars.xml time factors for new veh: LF,U7, O2,3, Q2,4,5
+easy sim .car for new veh LF,U7, O2,3, Q2,4,5, RY
+set cars.xml time factors for new veh
 
 
 🔊 new sounds for O,Q, engine, boost,  particles

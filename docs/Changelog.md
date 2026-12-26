@@ -5,10 +5,11 @@ WIP means work in progress, unfinished, still being developed.
 
 
 - **29 New tracks**
-- 7 New **vehicles**
+- 8 New **vehicles**
   - 1 new car: [LF](../data/cars/_previews/LF.jpg), new fast 6-wheeled: [U7](../data/cars/_previews/U7.jpg)
   - 3 new drones: [Q2](../data/cars/_previews/Q2.jpg), [Q4](../data/cars/_previews/Q4.jpg), [Q5](../data/cars/_previews/Q5.jpg)
   - 2 new spheres [O2](../data/cars/_previews/O2.jpg), [O3](../data/cars/_previews/O3.jpg)
+  - 1 new hoverbike [RY](../data/cars/_previews/RY.jpg)
   - Renewed vehicle preview images
 - New Gameplay element: **Fields**🎆, on few tracks (SciFi, Anomaly and rarely other)  
   - Few types of areas, that will affect vehicle (if it's inside), by color:  
