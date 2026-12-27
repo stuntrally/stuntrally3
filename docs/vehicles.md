@@ -16,7 +16,7 @@ Priorities:  ! high, ^ normal
 or https://sketchfab.com/3d-models/custom-2017-nissan-gtr-a79151120b524854a958ce46a3b064a8
 or https://blendswap.com/blend/17732
 
-- ! S4, https://sketchfab.com/3d-models/subaru-impreza-wrx-sti-2004-custom-08296bc950364621b6174a3078bb19e0  
+- ! [WIP] S4, https://sketchfab.com/3d-models/subaru-impreza-wrx-sti-2004-custom-08296bc950364621b6174a3078bb19e0  
 not https://sketchfab.com/3d-models/generic-toyama-xr-sedan-a161542c38ac44fca3b1c283f6d986bb
 
 ### fast
@@ -29,8 +29,6 @@ not https://sketchfab.com/3d-models/generic-toyama-xr-sedan-a161542c38ac44fca3b1
 
 ### 6 wheeled
 
-- ^ https://sketchfab.com/3d-models/wildlife-protection-special-vehicle-4be4022ad8884ded9ca959f9a89ca9ed
-- https://sketchfab.com/3d-models/mars-rover-fa3ea873b12e4dd69ac970fd7c6fb066
 
 ### trucks
 
@@ -43,8 +41,6 @@ not https://sketchfab.com/3d-models/generic-toyama-xr-sedan-a161542c38ac44fca3b1
 - https://sketchfab.com/3d-models/baja-eb080dfeddfd45558fb7fd09f476031a
 
 ### hover
-
-- https://blendswap.com/blend/17964
 
 
 ## 🗒️Lists

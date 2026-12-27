@@ -16,28 +16,26 @@ And having each data (mesh, texture, sound) listed with that info in a txt file.
 
 Data still needed to be replaced (updated):
 
-- ✅Done  
-🌦️**Skies**, from [_skies-old.txt](../data/textures/skies/_skies-old.txt). This is a big one. Need some more good, variations too for regular nature tracks (since we lots, there should be enough skies and variations).  
-And same for other planets skies🌌. Now there is [_skies-new.txt](../data/textures/skies/_skies-new.txt).
-- ✅Done  
-🌳**Meshes**. Best: all from trees-old/ dir. Surely tree.07 and tree.09. Different new ones for jungle and other like oak etc for forests.  
-Also for adding new trees there is a [trees todo](trees.md) with big list of models to try.  
-Still *todo*: `fir*.mesh`
-- `grass1` **texture** and all based on it (`grassForest`, etc)
+- 🔊**Sounds**  
+Todo: all VDrift sounds and all *combustion engine* sounds.  
+I already used [engine-sim](https://github.com/stuntrally/stuntrally3/issues/7) to replace *engines*. This is *bad*, not CC-*. **Info below** in last 2 posts.  
+More todo, rest of VDrift: `bump_*.wav`, `surface/*`  
 - 🛣️**Roads**  
-I based oldest roads on some asphalt **texture** from VDrift I'm not sure which. Best if we replace and BTW make it look better. Maybe mix some gravel or grass on side and center to be more real, etc. Don't do it manually in GIMP/Krita. Use our `.json` material feature: add detail maps and just create a blending pattern like our `alpha*` textures to blend between two or more.
+I based oldest roads on some asphalt **texture** from VDrift I'm not sure which.  
+Best if we replace them and BTW make it look better. Maybe mix some gravel or grass on side and center to be more real, etc.  
+For driving traces - don't do it manually in GIMP/Krita. Use our `.json` material feature:  
+add detail maps and just create a blending pattern like our `alpha*` textures to blend between two or more.
+- 🌳**Meshes**  
+Still *todo*: `fir*.mesh`  
+As for adding new trees there is a [trees todo](trees.md) with big list of models to try.  
+- `grass1` **texture** and all based on it (`grassForest`, etc)
 - Likely *todo*:  
 `waveNM.png, water_nh.png, water_nh.png`, I can't remember, maybe from Ogre.
-- Not done  
-🔊**Sounds**. All VDrift sounds I believe.  
-Already used [engine-sim](https://github.com/stuntrally/stuntrally3/issues/7) to replace engines. Isn't ideal (no exhaust there) but with more work could do.  
-More info for sound [tasks here](https://forum.freegamedev.net/viewtopic.php?f=81&t=18532#p110261).  
-**More** *todo*: rest of VDrift: bump_*.wav, surface/*  
-**More info below** in last post. This is *bad*, not CC-*.
 - There were some **textures** in cars, like: underside, rear lamps (of XZ, possibly other old cars),  
 maybe more, that were likely based on some unlicensed found images/pictures on intenet.  
 To fix either drop whole car (we have new, better quality [in todo](vehicles.md)) or remodel that part with mesh instead.
 - Check if *fonts* are okay with [Free Software licenses](https://www.gnu.org/licenses/license-list.en.html#Fonts), replace if not.
+- Check **all** models once again, to make sure all were fully made by author, including textures, etc.
 
 
 ## Sounds
@@ -61,7 +59,7 @@ Ugh. Okay so after talking with Speed Dreams team ([on matrix](https://speed-dre
 So all engine sounds in SR3 are bad then.
 Only solution would be using those few, short, crappy, bad recordings from freesound from real cars driving by, with uneven rpm or volume, echo etc. Just like in Speed Dreams, so maybe just use those from SD then.
 
-If we had *Content Manager* (info and [task here](Tasks.md#content-manager)), so downloadable content in game, we could still allow users (including me) to use those sounds, signifying this license issue.
+If we had **Content Manager** (info and [task here](Tasks.md#content-manager)), so downloadable content in game, we could still allow users (including me) to use those sounds, signifying this license issue.
 Obviously, true Free Software with only CC content can't have it, and Content Manager would also solve any car issues. There could be a SR3 version (as default) with only hovering Sci-Fi cars, not even real cars at all.
 
 Seems like the way to go would be:
@@ -73,3 +71,21 @@ Seems like the way to go would be:
 6. Then possibly finding a source for downloadable content for game. Implementing Content Manager. Putting any non free stuff there/elsewhere.
 
 But I'll end this on a sad note, I'm [not developing](status.md) SR3, so this is either not happeing or very far future.
+
+
+- CryHam · 27 Dec 2026  *update*
+
+Regarding engine **sounds**:
+
+So all **combustion engine** sounds in SR3 are bad then.  
+Here are few ideas on how to replace them:
+- **1st** way: Using those few, short, crappy, bad recordings from freesound, from real cars driving by, with uneven rpm or volume, echo etc. Getting most what can be from them for looping. Just like it was done for Speed Dreams.
+- **2nd** way, just use those from Speed Dreams. A few cars, rest don't really fit.
+- **3rd** way, would be to learn engine-sim setup files and remaking needed setups.  
+I'm not sure if those few setups included in engine-sim sources are MIT just as code. IIRC I didn't use them, but if so maybe could be good as base.  
+**But** since engine-sim binary is for Windows, and I also don't like engine-sim flaws: crappy noise for explosions, no muffler params, lots to do after to get few sounds and equalize them, for game etc. Nobody seems to develop it FOSS. So I'd drop it.
+- **4th** way: There are other engine sound simulators, also web based. Even worse sounding, funny not real. If badly needed, could be used.
+
+This is if we want SR data to be fully CC.  
+With addons or content manager implemented (or just a basic manual way), IMO there still sould be a way to get current sounds in game.  
+SR vehicles go more into SciFi and concept ones, so it's less cars % now, and more electric, hover, drones, spheres, etc.
