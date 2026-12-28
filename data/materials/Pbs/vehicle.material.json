@@ -5131,6 +5131,513 @@
 			}
 		},
 
+		"M6_0" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"paint" : true,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_body_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.2,
+				"texture" : "M6_body_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [1.0, 1.0, 1.0],
+				"texture" : "M6_body_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.7,
+				"texture" : "M6_body_rough.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"user_values" :
+			{
+				"0" : [0, 0.5, 1, 0.2],
+				"1" : [0, 1, 0, 0.5],
+				"2" : [1, 0.5, 0, 0.7]
+			}
+		},
+
+		"M6_1" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"paint" : true,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_body_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.2,
+				"texture" : "M6_body_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [1.0, 1.0, 1.0],
+				"texture" : "M6_body_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.7,
+				"texture" : "M6_body_rough.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"user_values" :
+			{
+				"0" : [0, 0.5, 1, 0.2],
+				"1" : [0, 1, 0, 0.5],
+				"2" : [1, 0.5, 0, 0.7]
+			}
+		},
+
+		"M6_2" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"paint" : true,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_body_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.2,
+				"texture" : "M6_body_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [1.0, 1.0, 1.0],
+				"texture" : "M6_body_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.7,
+				"texture" : "M6_body_rough.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"user_values" :
+			{
+				"0" : [0, 0.5, 1, 0.2],
+				"1" : [0, 1, 0, 0.5],
+				"2" : [1, 0.5, 0, 0.7]
+			}
+		},
+
+		"M6_3" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"paint" : true,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_body_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.2,
+				"texture" : "M6_body_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [1.0, 1.0, 1.0],
+				"texture" : "M6_body_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.7,
+				"texture" : "M6_body_rough.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"user_values" :
+			{
+				"0" : [0, 0.5, 1, 0.2],
+				"1" : [0, 1, 0, 0.5],
+				"2" : [1, 0.5, 0, 0.7]
+			}
+		},
+
+		"M6_4" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"paint" : true,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_body_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.2,
+				"texture" : "M6_body_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [1.0, 1.0, 1.0],
+				"texture" : "M6_body_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.7,
+				"texture" : "M6_body_rough.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"user_values" :
+			{
+				"0" : [0, 0.5, 1, 0.2],
+				"1" : [0, 1, 0, 0.5],
+				"2" : [1, 0.5, 0, 0.7]
+			}
+		},
+
+		"M6_5" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"paint" : true,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_body_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.2,
+				"texture" : "M6_body_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [1.0, 1.0, 1.0],
+				"texture" : "M6_body_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.7,
+				"texture" : "M6_body_rough.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"user_values" :
+			{
+				"0" : [0, 0.5, 1, 0.2],
+				"1" : [0, 1, 0, 0.5],
+				"2" : [1, 0.5, 0, 0.7]
+			}
+		},
+
+		"M6_G" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"paint" : true,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_body_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.2,
+				"texture" : "M6_body_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [1.0, 1.0, 1.0],
+				"texture" : "M6_body_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.7,
+				"texture" : "M6_body_rough.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"user_values" :
+			{
+				"0" : [0, 0.5, 1, 0.2],
+				"1" : [0, 1, 0, 0.5],
+				"2" : [1, 0.5, 0, 0.7]
+			}
+		},
+
+		"M6_body" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"reflect" : true,
+			"diffuse" :
+			{
+				"value" : [0.2, 0.2, 0.2],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_body_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 0.4,
+				"texture" : "M6_body_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.9, 0.9, 0.9],
+				"texture" : "M6_body_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [0.2, 0.2, 0.2],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.3,
+				"texture" : "M6_body_rough.jpg",
+				"sampler" : "Sampler_10"
+			}
+		},
+
+		"M6_low" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"reflect" : true,
+			"diffuse" :
+			{
+				"value" : [1, 1, 1],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_low_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 1.0,
+				"texture" : "M6_low_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [1, 1, 1],
+				"texture" : "M6_low_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.8,
+				"texture" : "M6_low_rough.jpg",
+				"sampler" : "Sampler_10"
+			}
+		},
+
+		"M6_rack" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"reflect" : true,
+			"diffuse" :
+			{
+				"value" : [0.7, 0.7, 0.7],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_rack_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 1.0,
+				"texture" : "M6_rack_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.4, 0.4, 0.4],
+				"texture" : "M6_rack_met.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [1, 1, 1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 1.0,
+				"texture" : "M6_rack_rough.jpg",
+				"sampler" : "Sampler_10"
+			}
+		},
+
+		"M6_wheel" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"reflect" : true,
+			"diffuse" :
+			{
+				"value" : [0.1, 0.25, 0.4],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_wheel_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 1.0,
+				"texture" : "M6_wheel_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.4, 0.7, 1.0],
+				"texture" : "M6_wheel_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"fresnel" :
+			{
+				"value" : [0.1, 0.1, 0.1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 1.0,
+				"texture" : "M6_wheel_rough.jpg",
+				"sampler" : "Sampler_10"
+			}
+		},
+
+		"M6_tire" :
+		{
+			"macroblock" : "Macroblock_0",
+			"blendblock" : "Blendblock_0",
+			"shadow_const_bias" : 0.01,
+			"workflow" : "specular_ogre",
+			"diffuse" :
+			{
+				"value" : [0.06, 0.06, 0.06],
+				"background" : [1, 1, 1, 1],
+				"texture" : "M6_wheel_diff.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"normal" :
+			{
+				"value" : 1.0,
+				"texture" : "M6_wheel_norm.jpg",
+				"sampler" : "Sampler_10"
+			},
+			"specular" :
+			{
+				"value" : [0.2, 0.2, 0.2]
+			},
+			"fresnel" :
+			{
+				"value" : [0.1, 0.1, 0.1],
+				"mode" : "coloured"
+			},
+			"roughness" :
+			{
+				"value" : 0.7,
+				"texture" : "M6_wheel_rough.jpg",
+				"sampler" : "Sampler_10"
+			}
+		},
+
 		"MO_0" :
 		{
 			"macroblock" : "Macroblock_2",
