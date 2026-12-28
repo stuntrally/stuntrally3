@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 22:29+0100\n"
+"POT-Creation-Date: 2026-12-28 20:07+0100\n"
 "PO-Revision-Date: 2023-11-11 10:05+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/stunt-rally-3/"
@@ -1490,6 +1490,11 @@ msgid "Gazelle"
 msgstr ""
 
 #. Vehicle  Names  from animals 
+msgctxt "Lynx"
+msgid "Lynx"
+msgstr ""
+
+#. Vehicle  Names  from animals 
 msgctxt "Jaguar"
 msgid "Jaguar"
 msgstr ""
@@ -1507,6 +1512,16 @@ msgstr ""
 #. Vehicle  Names  from animals 
 msgctxt "Panther"
 msgid "Panther"
+msgstr ""
+
+#. Vehicle  Names  from animals 
+msgctxt "Spider"
+msgid "Spider"
+msgstr ""
+
+#. Vehicle  Names  from animals 
+msgctxt "Hippo"
+msgid "Hippo"
 msgstr ""
 
 #. Vehicle  Names  from animals 
@@ -1550,6 +1565,16 @@ msgid "Cobra"
 msgstr ""
 
 #. Vehicle  Names  from animals 
+msgctxt "Viper"
+msgid "Viper"
+msgstr ""
+
+#. Vehicle  Names  from animals 
+msgctxt "Mamba"
+msgid "Mamba"
+msgstr ""
+
+#. Vehicle  Names  from animals 
 msgctxt "Eagle"
 msgid "Eagle"
 msgstr ""
@@ -1577,6 +1602,11 @@ msgstr ""
 #. Vehicle  Names  from animals 
 msgctxt "Jay"
 msgid "Jay"
+msgstr ""
+
+#. Vehicle  Names  from animals 
+msgctxt "Crane"
+msgid "Crane"
 msgstr ""
 
 #. Vehicle  Names  from animals 
@@ -8011,6 +8041,14 @@ msgid ""
 msgstr ""
 
 #. Game Vehicle descriptions 
+msgctxt "CarDesc_W6"
+msgid ""
+"Quite large, 6 wheeled vehicle. Originally for wildlife protection. Now fit "
+"for racing with powerful electric engines. It can also do stunts and explore "
+"other planets."
+msgstr ""
+
+#. Game Vehicle descriptions 
 msgctxt "CarDesc_FN"
 msgid ""
 "Another good rally car, suited for all tracks. Is not that long and thus "
@@ -8092,6 +8130,13 @@ msgid ""
 "Big extreme bike with advanced electric engine. Extremely fast and light. "
 "Also great for exploring other planets. Doesn't handle bad jump landings and "
 "bumps."
+msgstr ""
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_M6"
+msgid ""
+"Big, 6 wheeled exploration vehicle. Rather fast for its size and able to "
+"race."
 msgstr ""
 
 #. Game Vehicle descriptions 
@@ -8177,7 +8222,8 @@ msgstr ""
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_O3"
 msgid ""
-"Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds."
+"Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds "
+"and it may penetrate instead of hitting."
 msgstr ""
 
 #. Game Vehicle descriptions 
@@ -8209,6 +8255,14 @@ msgid ""
 msgstr ""
 
 #. Game Vehicle descriptions 
+msgctxt "CarDesc_H3"
+msgid ""
+"Extremely fast hovercraft, powered by twin jet engines. Reverse and braking "
+"added. Smooth and fit for all tracks, except underwater. But still really "
+"loud."
+msgstr ""
+
+#. Game Vehicle descriptions 
 #: src/game/Gui_UtilCar.cpp:261
 msgctxt "CarDesc_Hovercraft"
 msgid "Does hover over water, but can be forced under if on side."
@@ -8233,6 +8287,13 @@ msgctxt "CarDesc_R3"
 msgid ""
 "Antigravity hovering car. Long, fast, easy to drive. Suited for all tracks "
 "and stunts."
+msgstr ""
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_RY"
+msgid ""
+"Extremely fast hover bike. Small, narrow, arrow shaped. Unknown "
+"extraterrestrial origin. Extremely fast, but goes sideways more."
 msgstr ""
 
 #. Game Vehicle descriptions 

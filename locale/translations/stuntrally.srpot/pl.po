@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 22:29+0100\n"
+"POT-Creation-Date: 2026-12-28 20:07+0100\n"
 "PO-Revision-Date: 2026-12-25 15:51+0000\n"
 "Last-Translator: Crystal Hammer <cryham@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/stunt-rally-3/"
@@ -1500,6 +1500,11 @@ msgid "Gazelle"
 msgstr "Gazela"
 
 #. Vehicle  Names  from animals 
+msgctxt "Lynx"
+msgid "Lynx"
+msgstr ""
+
+#. Vehicle  Names  from animals 
 msgctxt "Jaguar"
 msgid "Jaguar"
 msgstr "Jaguar"
@@ -1518,6 +1523,16 @@ msgstr "Lampart"
 msgctxt "Panther"
 msgid "Panther"
 msgstr "Pantera"
+
+#. Vehicle  Names  from animals 
+msgctxt "Spider"
+msgid "Spider"
+msgstr ""
+
+#. Vehicle  Names  from animals 
+msgctxt "Hippo"
+msgid "Hippo"
+msgstr ""
 
 #. Vehicle  Names  from animals 
 msgctxt "Beetle"
@@ -1560,6 +1575,16 @@ msgid "Cobra"
 msgstr "Kobra"
 
 #. Vehicle  Names  from animals 
+msgctxt "Viper"
+msgid "Viper"
+msgstr ""
+
+#. Vehicle  Names  from animals 
+msgctxt "Mamba"
+msgid "Mamba"
+msgstr ""
+
+#. Vehicle  Names  from animals 
 msgctxt "Eagle"
 msgid "Eagle"
 msgstr "Orzeł"
@@ -1588,6 +1613,11 @@ msgstr "Tukan"
 msgctxt "Jay"
 msgid "Jay"
 msgstr "Sójka"
+
+#. Vehicle  Names  from animals 
+msgctxt "Crane"
+msgid "Crane"
+msgstr ""
 
 #. Vehicle  Names  from animals 
 msgctxt "Emu"
@@ -8023,6 +8053,14 @@ msgstr ""
 "planet. Ale ma złą aerodynamikę i utyka w błocie."
 
 #. Game Vehicle descriptions 
+msgctxt "CarDesc_W6"
+msgid ""
+"Quite large, 6 wheeled vehicle. Originally for wildlife protection. Now fit "
+"for racing with powerful electric engines. It can also do stunts and explore "
+"other planets."
+msgstr ""
+
+#. Game Vehicle descriptions 
 msgctxt "CarDesc_FN"
 msgid ""
 "Another good rally car, suited for all tracks. Is not that long and thus "
@@ -8129,6 +8167,13 @@ msgstr ""
 "Wielki motor z zaawansowanym silnikiem elektrycznym. Ekstremalnie szybki i "
 "lekki. Również świetny do zwiedzania innych planet. Nie daje rady złym "
 "lądowaniom po skoku ani wybojom."
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_M6"
+msgid ""
+"Big, 6 wheeled exploration vehicle. Rather fast for its size and able to "
+"race."
+msgstr ""
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_SX"
@@ -8240,10 +8285,9 @@ msgstr ""
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_O3"
 msgid ""
-"Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds."
+"Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds "
+"and it may penetrate instead of hitting."
 msgstr ""
-"Ekstremalnie szybka, gęsta, mała sfera. Dalej staje się sprężysta przy "
-"najwyższych prędkościach."
 
 #. Game Vehicle descriptions 
 #: src/game/Gui_UtilCar.cpp:258
@@ -8282,6 +8326,14 @@ msgstr ""
 "i do wyczynów. Dodano hamulce."
 
 #. Game Vehicle descriptions 
+msgctxt "CarDesc_H3"
+msgid ""
+"Extremely fast hovercraft, powered by twin jet engines. Reverse and braking "
+"added. Smooth and fit for all tracks, except underwater. But still really "
+"loud."
+msgstr ""
+
+#. Game Vehicle descriptions 
 #: src/game/Gui_UtilCar.cpp:261
 msgctxt "CarDesc_Hovercraft"
 msgid "Does hover over water, but can be forced under if on side."
@@ -8313,6 +8365,13 @@ msgid ""
 msgstr ""
 "Antygrawitacyjne unoszące się auto. Długie, szybkie i łatwe w prowadzeniu. "
 "Nadaje się na wszystkie trasy i wyczyny."
+
+#. Game Vehicle descriptions 
+msgctxt "CarDesc_RY"
+msgid ""
+"Extremely fast hover bike. Small, narrow, arrow shaped. Unknown "
+"extraterrestrial origin. Extremely fast, but goes sideways more."
+msgstr ""
 
 #. Game Vehicle descriptions 
 #: src/game/Gui_UtilCar.cpp:264
@@ -9650,6 +9709,14 @@ msgstr "Wysokość terenu ponad którą model nie wystąpi."
 msgctxt "TipLTrFlDepth"
 msgid "Maximal depth in fluid allowed (set 0 to exclude from fluids)."
 msgstr "Maks. dopuszczalna głębokość w cieczy (0 by wykluczyć całkowicie)"
+
+#~ msgctxt "CarDesc_O3"
+#~ msgid ""
+#~ "Extremely fast, dense, small sphere. Still becomes bouncy at highest "
+#~ "speeds."
+#~ msgstr ""
+#~ "Ekstremalnie szybka, gęsta, mała sfera. Dalej staje się sprężysta przy "
+#~ "najwyższych prędkościach."
 
 #~ msgctxt "godrays"
 #~ msgid "God Rays"
