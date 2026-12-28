@@ -1781,7 +1781,7 @@
 	<Tag name="CarDesc_U8">Big and heavy exploration vehicle with 8 wheel drive, close to a bus. Great on all planets for whole team. It is fast but very long and can't do loops, pipes or jumps.</Tag>
 	<Tag name="CarDesc_MO">Huge and heavy monster truck. Does terrain and jumps very well. But due to size, it has problems in everything narrow, even bridges.</Tag>
 	<Tag name="CarDesc_UV">This big wheeled utility vehicle is powered by 4 electic engines. Suited for nearly all tracks, except when narrow. Great for exploring other planets. But has bad aerodynamics and gets stuck in mud.</Tag>
-	<Tag name="CarDesc_W6">Quite large, 6 wheeled vehicle. Originally for wildlife protection. Now fit for racing with powerful electric engines. It can also do stunts and slowly explore other planets.</Tag>
+	<Tag name="CarDesc_W6">Quite large, 6 wheeled vehicle. Originally for wildlife protection. Now fit for racing with powerful electric engines. It can also do stunts and explore other planets.</Tag>
 
 	<Tag name="CarDesc_FN">Another good rally car, suited for all tracks. Is not that long and thus easier to steer.</Tag>
 	<Tag name="CarDesc_S8">Good rally car, drivable on all tracks, but shorter and more steerable.</Tag>

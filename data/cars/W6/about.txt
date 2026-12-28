@@ -1,0 +1,11 @@
+
+Author: angelo raffaele catalano
+License: CC-BY 4.0
+https://sketchfab.com/3d-models/wildlife-protection-special-vehicle-4be4022ad8884ded9ca959f9a89ca9ed
+
+Wheels from - SR vehicle U8
+Author: stundif
+License: CC-BY
+https://www.blendswap.com/blend/6408
+
+Import, uv unwrap, settings by CryHam
