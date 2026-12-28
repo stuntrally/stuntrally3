@@ -1814,7 +1814,7 @@
 
 	<Tag name="CarDesc_O">An experimental, perfectly stabilized, rotating sphere. Uses advanced spacecraft propulsion to easily move in any direction. Very fast but very bouncy.</Tag>
 	<Tag name="CarDesc_O2">A faster and improved stabilized sphere. Big and heavy. Quicker and less bouncy.</Tag>
-	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds.</Tag>
+	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds and it may penetrate instead of hitting.</Tag>
 	<Tag name="CarDesc_Pipes">NOTE: Currently impossible to use in pipes.</Tag>
 	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
 
@@ -1826,7 +1826,7 @@
 	<Tag name="CarDesc_R1">First antigravity hovering car. Fast and rather easy to drive. But somewhat big and bulky, goes more sideways.</Tag>
 	<Tag name="CarDesc_R2">Antigravity hovering car. Small, fast, agile and easy to drive. For all tracks and stunts.</Tag>
 	<Tag name="CarDesc_R3">Antigravity hovering car. Long, fast, easy to drive. Suited for all tracks and stunts.</Tag>
-	<Tag name="CarDesc_RY">Extremely fast hover bike. Small, narrow, arrow shaped. Unknown extraterrestrial origin.</Tag>
+	<Tag name="CarDesc_RY">Extremely fast hover bike. Small, narrow, arrow shaped. Unknown extraterrestrial origin. Extremely fast, but goes sideways more.</Tag>
 	<Tag name="CarDesc_HoverHandbrake">Handbrake pushes down and lets steer more.</Tag>
 
 	<Tag name="CarDesc_Q1">First working prototype of antigravity hovering drone. Not very fast.</Tag>

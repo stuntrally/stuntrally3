@@ -5,7 +5,7 @@ Future plans for vehicles, models list etc.
 
 ## 🔗Links
 
-Newest edition of this *to do* list, from 22.12.2026, last updated: 24.12.2026
+Newest edition of this *to do* list, from 22.12.2026, last updated: 28.12.2026
 
 Legend:  [WIP] - already started  
 Priorities:  ! high, ^ normal
@@ -21,24 +21,26 @@ not https://sketchfab.com/3d-models/generic-toyama-xr-sedan-a161542c38ac44fca3b1
 
 ### fast
 
-- ^ LT, fast, electrc:  https://sketchfab.com/3d-models/lamborghini-terzor-9e6d7703a9a84eb8b6bdc2f653cd16c0  
-
-- ^ Formula 1 - 360E concept, https://blendswap.com/blend/21366
-
+- ^ C1, Formula 1 - 360E concept, https://blendswap.com/blend/21366
+- ^ LT, asphalt, electric:  https://sketchfab.com/3d-models/lamborghini-terzor-9e6d7703a9a84eb8b6bdc2f653cd16c0  
 - fast, electrc:  TYPE 4 - Concept Car,  https://blendswap.com/blend/33230
 
-### 6 wheeled
+### bikes
 
+- ^ BX, https://sketchfab.com/3d-models/f61-cheetax-9795814d10d14b59b46d740b0c52d27c
 
 ### trucks
 
-- ^ Semi Truck - cab, https://blendswap.com/blend/11229
+- ^ ST, Semi Truck - cab, https://blendswap.com/blend/11229
 
 ### big wheels
 
-- ^ https://sketchfab.com/3d-models/pickup-truck-6839976d5b18430fb2398f9d42661163
+- ^ TP, Trophy truck, https://sketchfab.com/3d-models/pickup-truck-6839976d5b18430fb2398f9d42661163
 - https://sketchfab.com/3d-models/dodge-chalenger-offroad-1738869517464b20a1da4ff7fc6b98a8
 - https://sketchfab.com/3d-models/baja-eb080dfeddfd45558fb7fd09f476031a
+
+### 6 wheeled
+
 
 ### hover
 
@@ -52,6 +54,7 @@ https://sketchfab.com/cryham/collections
 - https://sketchfab.com/cryham/collections/vehicles-in-stunt-rally-already-b478078f853644349fe0758b3c448170  
 
 and on blendswap (older, safer):  
+It has only likes (no playlists), so there are both done and todo:  
 https://blendswap.com/profile/28453?tab=likes
 
 
@@ -175,3 +178,8 @@ Hovercrafts (H1, H2) do hover over fluids, but if you turn it to side (with flip
 Then Hover cars (R1, R2, R3) and drones (Q1, Q3) with handbrake steer more and drop down. Hover cars get buoyancy and go into mud and drones ignore fluids completely (that's the best antigravity).
 
 This should work and be in Track Drivability but I can't test each combination value. So if you see any bad value for vehicle - track pair, let me know. It's a problem if Drivability shows high % but you can't drive a vehicle on a track.
+
+----
+- CryHam · 28 Dec 2026
+
+Added many new vehicles recently, details in [changelog](Changelog.md).

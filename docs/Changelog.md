@@ -5,25 +5,23 @@ WIP means work in progress, unfinished, still being developed.
 
 
 - **29 New tracks**
-- 9 New **vehicles**
-  - 1 car: [LF](../data/cars/_previews/LF.jpg)
-  - 3 6-wheeled: fast [U7](../data/cars/_previews/U7.jpg)  
-  - 3 drones: [Q2](../data/cars/_previews/Q2.jpg), [Q4](../data/cars/_previews/Q4.jpg), [Q5](../data/cars/_previews/Q5.jpg)
-  - 2 spheres: [O2](../data/cars/_previews/O2.jpg), [O3](../data/cars/_previews/O3.jpg)
-  - 1 hovercraft: [H3](../data/cars/_previews/H3.jpg)
-  - 1 hoverbike: [RY](../data/cars/_previews/RY.jpg)
+- 11 New **vehicles** (marked very fast with ^)
+  - 1 Car: [LF](../data/cars/_previews/LF.jpg)
+  - 3 6-Wheeled: [U7](../data/cars/_previews/U7.jpg) Cricket^, [M6](../data/cars/_previews/M6.jpg) Spider, [W6](../data/cars/_previews/W6.jpg) Hippo  
+  - 3 Drones: [Q2](../data/cars/_previews/Q2.jpg) Sparrow^, [Q4](../data/cars/_previews/Q4.jpg) Jay, [Q5](../data/cars/_previews/Q5.jpg) Toucan, 2 Spheres: [O2](../data/cars/_previews/O2.jpg) Ostrich, [O3](../data/cars/_previews/O3.jpg) Emu^
+  - 1 Hovercraft: [H3](../data/cars/_previews/H3.jpg) Viper^, 1 Hoverbike: [RY](../data/cars/_previews/RY.jpg) Crane^
   - Renewed vehicle preview images
 - New Gameplay element: **Fields**🎆, on few tracks (SciFi, Anomaly and rarely other)  
-  - Few types of areas, that will affect vehicle (if it's inside), by color:  
-  🟦blue: accelerate, 🟨yellow: antigravity, 🟩green: damping, 🟥red: teleport, to other location.
-  - Gravity can be spherical (pull or push), e.g. on MiniMoons or Test-Fields tracks.
+  - Areas that will affect vehicle (if it's inside). Few types (by color):  
+  🟦blue: accelerate, 🟨yellow: antigravity, 🟩green: damping (slow down), 🟥red: teleport, to other location.
+  - Gravity can be spherical (pull or push), e.g. on [TinyMoons](https://cryham.org/stuntrally/tracks/?id=Sur12-TinyMoons) or [TestC17-Moons](https://cryham.org/stuntrally/tracks/?id=Sur12-TestC17-Moons) tracks.
 - Game
   - Added **ambient sounds**🔊 on some tracks (all with rain, wind, etc.)
   - 🔘Sphere: added boost,
     - flip controls (Q,W) now accelerate down, up
 - Hud
   - New **gauges** (for speed, rpm), recolored and with glow, now 14 total
-  - Gauges and minimap layouts - changeable location on screen
+  - Gauges and minimap layouts - changeable type and location on screen
 - Gui
   - Track tab extended
     - added halfpipe % icon (green) above pipe (yellow), and on-pipe (red)
@@ -38,8 +36,8 @@ WIP means work in progress, unfinished, still being developed.
       hide removes (big, on FloatingIslands) Objects  
       from roadDensity for vegetation, and from road preview for minimap
   - manual world size, in scene.xml <terrains size=""
-    - e.g. for FloatingIslands, hard to edit, also game has bad: minimap, pacenotes, racing line
-  - added all pages from game's Help, also to editor, after Input
+    - e.g. for [FloatingIslands](https://cryham.org/stuntrally/tracks/?id=Sur10-FloatingIslands), hard to edit, also game has bad: minimap, pacenotes, racing line
+  - added all tabs from game's Help, also to editor, after Input
 - Added game command line arguments: prv, prvfar, prvnear
   - to start with preview camera setup for making vehicle preview images
 - Updated **docs** (a lot) and screenshots
