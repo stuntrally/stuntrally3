@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-28 20:07+0100\n"
-"PO-Revision-Date: 2024-04-27 14:21+0000\n"
-"Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
+"PO-Revision-Date: 2026-12-29 21:52+0000\n"
+"Last-Translator: Crystal Hammer <cryham@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/stunt-rally-3/"
 "stunt-rally-3/es/>\n"
 "Language: es\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : ((n != 0 && n % 1000000 == "
 "0) ? 1 : 2);\n"
-"X-Generator: Weblate 5.5.1\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. General 
 #: data/gui/Editor_Help.layout:1091 ..Help.Support.Text
@@ -391,7 +391,7 @@ msgstr "Oro"
 #: ..NewGame-GameTypes.Button src/game/Gui_Util.cpp:176:192
 msgctxt "SplitScreen"
 msgid "Split Screen"
-msgstr ""
+msgstr "Pantalla dividida"
 
 #. MAIN  Game  Modes 
 #: data/gui/Game.layout:1790 ..SingleRace.Tab data/gui/Game_Main.layout:342
@@ -1369,7 +1369,7 @@ msgstr "Otro"
 #. MAIN  Vehicle types 
 msgctxt "CarType_Sphere"
 msgid "Sphere"
-msgstr ""
+msgstr "Esfera"
 
 #. MAIN  Vehicle types 
 #: data/gui/Game_Options.layout:1188 ..Options.View.Graphics.Lights.Check
@@ -1472,7 +1472,7 @@ msgstr "Lobo"
 #. Vehicle  Names  from animals 
 msgctxt "Tiger"
 msgid "Tiger"
-msgstr ""
+msgstr "Tigre"
 
 #. Vehicle  Names  from animals 
 msgctxt "Scorpion"
@@ -1492,7 +1492,7 @@ msgstr "Gacela"
 #. Vehicle  Names  from animals 
 msgctxt "Lynx"
 msgid "Lynx"
-msgstr ""
+msgstr "Lince"
 
 #. Vehicle  Names  from animals 
 msgctxt "Jaguar"
@@ -1512,17 +1512,17 @@ msgstr "Leopardo"
 #. Vehicle  Names  from animals 
 msgctxt "Panther"
 msgid "Panther"
-msgstr ""
+msgstr "Pantera"
 
 #. Vehicle  Names  from animals 
 msgctxt "Spider"
 msgid "Spider"
-msgstr ""
+msgstr "Araña"
 
 #. Vehicle  Names  from animals 
 msgctxt "Hippo"
 msgid "Hippo"
-msgstr ""
+msgstr "Hipopótamo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Beetle"
@@ -1532,7 +1532,7 @@ msgstr "Escarabajo"
 #. Vehicle  Names  from animals 
 msgctxt "Cricket"
 msgid "Cricket"
-msgstr ""
+msgstr "Grillo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Swan"
@@ -1567,7 +1567,7 @@ msgstr "Cobra"
 #. Vehicle  Names  from animals 
 msgctxt "Viper"
 msgid "Viper"
-msgstr ""
+msgstr "Víbora"
 
 #. Vehicle  Names  from animals 
 msgctxt "Mamba"
@@ -1587,7 +1587,7 @@ msgstr "Cuervo"
 #. Vehicle  Names  from animals 
 msgctxt "Falcon"
 msgid "Falcon"
-msgstr ""
+msgstr "Halcón"
 
 #. Vehicle  Names  from animals 
 msgctxt "Owl"
@@ -1597,27 +1597,27 @@ msgstr "Búho"
 #. Vehicle  Names  from animals 
 msgctxt "Toucan"
 msgid "Toucan"
-msgstr ""
+msgstr "Tucán"
 
 #. Vehicle  Names  from animals 
 msgctxt "Jay"
 msgid "Jay"
-msgstr ""
+msgstr "Arrendajo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Crane"
 msgid "Crane"
-msgstr ""
+msgstr "Grulla"
 
 #. Vehicle  Names  from animals 
 msgctxt "Emu"
 msgid "Emu"
-msgstr ""
+msgstr "Emú"
 
 #. Vehicle  Names  from animals 
 msgctxt "Ostrich"
 msgid "Ostrich"
-msgstr ""
+msgstr "Avestruz"
 
 #. Vehicle  Names  from animals 
 msgctxt "Sparrow"
@@ -1627,7 +1627,7 @@ msgstr "Gorrión"
 #. Vehicle  Names  from animals 
 msgctxt "Swallow"
 msgid "Swallow"
-msgstr ""
+msgstr "Golondrina"
 
 #. Editor  status 
 #: src/editor/App_SceneInitEd.cpp:290
@@ -1894,7 +1894,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Jungle"
 msgid "Jungle"
-msgstr ""
+msgstr "Selva"
 
 #. Scenery names 
 msgctxt "SC_JungleDark"
@@ -1904,7 +1904,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Desert"
 msgid "Desert"
-msgstr ""
+msgstr "Desierto"
 
 #. Scenery names 
 msgctxt "SC_DesertMud"
@@ -1914,7 +1914,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Savanna"
 msgid "Savanna"
-msgstr ""
+msgstr "Sabana"
 
 #. Scenery names 
 msgctxt "SC_SavannaDry"
@@ -1924,7 +1924,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Winter"
 msgid "Winter"
-msgstr ""
+msgstr "Invierno"
 
 #. Scenery names 
 msgctxt "SC_WinterWet"
@@ -1934,7 +1934,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Forest"
 msgid "Forest"
-msgstr ""
+msgstr "Bosque"
 
 #. Scenery names 
 msgctxt "SC_ForestMntn"
@@ -1954,7 +1954,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Island"
 msgid "Island"
-msgstr ""
+msgstr "Isla"
 
 #. Scenery names 
 msgctxt "SC_IslandDark"
@@ -1979,12 +1979,12 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Canyon"
 msgid "Canyon"
-msgstr ""
+msgstr "Cañón"
 
 #. Scenery names 
 msgctxt "SC_Autumn"
 msgid "Autumn"
-msgstr ""
+msgstr "Otoño"
 
 #. Scenery names 
 msgctxt "SC_AutumnDark"
@@ -1994,12 +1994,12 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Moss"
 msgid "Moss"
-msgstr ""
+msgstr "Musgo"
 
 #. Scenery names 
 msgctxt "SC_Volcanic"
 msgid "Volcanic"
-msgstr ""
+msgstr "Volcánico"
 
 #. Scenery names 
 msgctxt "SC_VolcanicDark"
@@ -2014,12 +2014,12 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Mars"
 msgid "Mars"
-msgstr ""
+msgstr "Marte"
 
 #. Scenery names 
 msgctxt "SC_Crystals"
 msgid "Crystals"
-msgstr ""
+msgstr "Cristales"
 
 #. Scenery names 
 msgctxt "SC_GreeceWhite"
@@ -2029,12 +2029,12 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Toxic"
 msgid "Toxic"
-msgstr ""
+msgstr "Tóxico"
 
 #. Scenery names 
 msgctxt "SC_Surreal"
 msgid "Surreal"
-msgstr ""
+msgstr "Surrealista"
 
 #. Scenery names 
 msgctxt "SC_Alien"
@@ -2049,7 +2049,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Stone"
 msgid "Stone"
-msgstr ""
+msgstr "Piedra"
 
 #. Scenery names 
 #: data/gui/Game.layout:2008 ..SingleRace.Championship.Tab :2035
@@ -2075,7 +2075,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Marble"
 msgid "Marble"
-msgstr ""
+msgstr "Mármol"
 
 #. Scenery names 
 #, fuzzy
@@ -2088,7 +2088,7 @@ msgstr "Conduccion"
 #. Scenery names 
 msgctxt "SC_Anomaly"
 msgid "Anomaly"
-msgstr ""
+msgstr "Anomalía"
 
 #. Scenery names 
 msgctxt "SC_PostApo"
@@ -2118,7 +2118,7 @@ msgstr "Cambiar"
 #. Vehicle Paint names 
 msgctxt "P_Yellow"
 msgid "Yellow"
-msgstr ""
+msgstr "Amarillo"
 
 #. Vehicle Paint names 
 msgctxt "P_Lime"
@@ -2150,12 +2150,12 @@ msgstr ""
 #: data/gui/MaterialEditor.layout:89 ..MaterialEditor.Main.Text :123:163
 msgctxt "P_Blue"
 msgid "Blue"
-msgstr ""
+msgstr "Azul"
 
 #. Vehicle Paint names 
 msgctxt "P_Cyan"
 msgid "Cyan"
-msgstr ""
+msgstr "Cian"
 
 #. Vehicle Paint names 
 msgctxt "P_Teal"
@@ -2165,7 +2165,7 @@ msgstr ""
 #. Vehicle Paint names 
 msgctxt "P_Violet"
 msgid "Violet"
-msgstr ""
+msgstr "Violeta"
 
 #. Vehicle Paint names 
 msgctxt "P_Magenta"
@@ -2180,12 +2180,12 @@ msgstr ""
 #. Vehicle Paint names 
 msgctxt "P_Black"
 msgid "Black"
-msgstr ""
+msgstr "Negro"
 
 #. Vehicle Paint names 
 msgctxt "P_White"
 msgid "White"
-msgstr ""
+msgstr "Blanco"
 
 #. Vehicle Paint names 
 #: data/gui/Game.layout:1096 ..SingleRace.Setup.Paint.Tab
@@ -2201,17 +2201,17 @@ msgstr ""
 #. Vehicle Paint names 
 msgctxt "P_Ice"
 msgid "Ice"
-msgstr ""
+msgstr "Hielo"
 
 #. Vehicle Paint names 
 msgctxt "P_Fire"
 msgid "Fire"
-msgstr ""
+msgstr "Fuego"
 
 #. Vehicle Paint names 
 msgctxt "P_Rainbow"
 msgid "Rainbow"
-msgstr ""
+msgstr "Arcoíris"
 
 #. Vehicle Paint names 
 msgctxt "P_Silver"
