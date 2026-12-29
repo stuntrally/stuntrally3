@@ -8,17 +8,17 @@ msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-28 20:07+0100\n"
-"PO-Revision-Date: 2024-04-27 17:07+0000\n"
-"Last-Translator: Mattia <mattia.mari@proton.me>\n"
+"PO-Revision-Date: 2026-12-29 21:52+0000\n"
+"Last-Translator: Crystal Hammer <cryham@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/stunt-rally-3/"
 "stunt-rally-3/it/>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
-"1 : 2;\n"
-"X-Generator: Weblate 5.5.1\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 "
+": 2;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. General 
 #: data/gui/Editor_Help.layout:1091 ..Help.Support.Text
@@ -134,7 +134,7 @@ msgstr "Sfida"
 #: ..NewGame-Difficulty.Button :256
 msgctxt "HowToPlay"
 msgid "How To Play"
-msgstr ""
+msgstr "Come si gioca"
 
 #. MAIN  Menu 
 #: data/gui/Game_Main.layout:71 ..StuntRally##{GameVersion}.Button
@@ -177,7 +177,7 @@ msgstr "Indietro"
 #: data/gui/Game_Main.layout:119 ..StuntRally##{GameVersion}.Button
 msgctxt "TrackEditor"
 msgid "Track Editor"
-msgstr ""
+msgstr "Editor di tracce"
 
 #. MAIN  Menu 
 #: data/gui/Game_Main.layout:124 ..StuntRally##{GameVersion}.Button
@@ -212,26 +212,26 @@ msgstr ""
 #: data/gui/Editor_Help.layout:1001 ..Help.Tab data/gui/Game_Help.layout:73
 msgctxt "Support"
 msgid "Support"
-msgstr ""
+msgstr "Supporto"
 
 #. MAIN  Menu 
 #: data/gui/Editor_Help.layout:1147 ..Help.Tab data/gui/Game_Help.layout:238
 msgctxt "Contributing"
 msgid "Contributing"
-msgstr ""
+msgstr "Contribuire"
 
 #. MAIN  Menu 
 #: data/gui/Editor_Help.layout:1172 ..Help.Tab data/gui/Game_Help.layout:263
 msgctxt "Credits"
 msgid "Credits"
-msgstr ""
+msgstr "Crediti"
 
 #. How To Play 
 #: data/gui/Game_Help.layout:496 ..HowToPlay.Button
 #: :503:510:517:524:531:538:545 data/gui/Game_Replay.layout:246 ..Window
 msgctxt "Lesson"
 msgid "Lesson"
-msgstr ""
+msgstr "Lezione"
 
 #. How To Play 
 #: data/gui/Game_Help.layout:484 ..HowToPlay.Text
@@ -273,7 +273,7 @@ msgstr ""
 #: data/gui/Game_Help.layout:105
 msgctxt "Homepage"
 msgid "Homepage"
-msgstr ""
+msgstr "Pagina iniziale"
 
 #. MAIN  Help links 
 #: data/gui/Editor_Help.layout:1033 ..Help.Support.Button
@@ -325,7 +325,7 @@ msgstr ""
 #: data/gui/Game_Help.layout:149
 msgctxt "Donations"
 msgid "Donations"
-msgstr ""
+msgstr "Donazioni"
 
 #. MAIN  Championship  buttons 
 #: data/gui/Game.layout:2155 ..SingleRace.Championship.Button :2166:2177:2188
@@ -388,7 +388,7 @@ msgstr "Oro"
 #: ..NewGame-GameTypes.Button src/game/Gui_Util.cpp:176:192
 msgctxt "SplitScreen"
 msgid "Split Screen"
-msgstr ""
+msgstr "Schermo diviso"
 
 #. MAIN  Game  Modes 
 #: data/gui/Game.layout:1790 ..SingleRace.Tab data/gui/Game_Main.layout:342
@@ -409,7 +409,7 @@ msgstr "Multigiocatore"
 #: src/game/Gui_Util.cpp:175:176
 msgctxt "Collection"
 msgid "Collection"
-msgstr ""
+msgstr "Collezione"
 
 #. MAIN  Game  Modes 
 #: src/game/Gui_InitGames.cpp:95
@@ -423,7 +423,7 @@ msgstr ""
 #: src/game/Gui_Util.cpp:171
 msgctxt "Career"
 msgid "Career"
-msgstr ""
+msgstr "Carriera"
 
 #. Game  Split screen 
 #: data/gui/Game.layout:1701 ..SingleRace.SplitScreen.Text
@@ -726,7 +726,7 @@ msgstr "Nuovo gioco"
 #: data/gui/Game_Main.layout:149 ..NewGame-Difficulty.Button :286..Window
 msgctxt "GameTypes"
 msgid "Game Types"
-msgstr ""
+msgstr "Tipologie di gioco"
 
 #. MAIN  Track 
 #: data/gui/Editor.layout:3029 ..Editor.Vegetation.Road.Advanced.Text
@@ -750,7 +750,7 @@ msgstr "Trova"
 #: src/common/GuiCom_Track.cpp:248
 msgctxt "ViewList"
 msgid "List"
-msgstr ""
+msgstr "Lista"
 
 #. MAIN  Track 
 #: src/common/GuiCom_Track.cpp:248
@@ -1007,14 +1007,14 @@ msgstr "Consentito"
 #: src/game/Gui_Init.cpp:473
 msgctxt "Vehicle"
 msgid "Vehicle"
-msgstr ""
+msgstr "Veicolo"
 
 #. Vehicle 
 #: src/game/Gui_Replay.cpp:151 src/game/Gui_InitGames.cpp:80:94
 #: src/game/Challenges.cpp:580 src/game/Collections.cpp:238
 msgctxt "Vehicles"
 msgid "Vehicles"
-msgstr ""
+msgstr "Veicoli"
 
 #. TIP  Vehicle 
 msgctxt "TipCarsList"
@@ -1265,13 +1265,13 @@ msgstr "Tipo"
 #: :898..SingleRace.Vehicle.Text :2619..SingleRace.Track.Text
 msgctxt "TrackDrivability"
 msgid "Track Drivability"
-msgstr ""
+msgstr "Guidabilità in pista"
 
 #. MAIN  Vehicle basic stats 
 #: src/game/Gui_UtilCar.cpp:290
 msgctxt "Undrivable"
 msgid "Undrivable"
-msgstr ""
+msgstr "Impossibile da guidare"
 
 #. MAIN  Vehicle Stats 
 #: src/game/Gui_UtilCar.cpp:435
@@ -1369,7 +1369,7 @@ msgstr "Altro"
 #. MAIN  Vehicle types 
 msgctxt "CarType_Sphere"
 msgid "Sphere"
-msgstr ""
+msgstr "Sfera"
 
 #. MAIN  Vehicle types 
 #: data/gui/Game_Options.layout:1188 ..Options.View.Graphics.Lights.Check
@@ -1397,137 +1397,137 @@ msgstr ""
 #. Vehicle  Names  from animals 
 msgctxt "Turtle"
 msgid "Turtle"
-msgstr ""
+msgstr "Tartaruga"
 
 #. Vehicle  Names  from animals 
 msgctxt "Elephant"
 msgid "Elephant"
-msgstr ""
+msgstr "Elefante"
 
 #. Vehicle  Names  from animals 
 msgctxt "Alligator"
 msgid "Alligator"
-msgstr ""
+msgstr "Alligatore"
 
 #. Vehicle  Names  from animals 
 msgctxt "Bison"
 msgid "Bison"
-msgstr ""
+msgstr "Bisonte"
 
 #. Vehicle  Names  from animals 
 msgctxt "Caterpillar"
 msgid "Caterpillar"
-msgstr ""
+msgstr "Bruco"
 
 #. Vehicle  Names  from animals 
 msgctxt "Rhino"
 msgid "Rhino"
-msgstr ""
+msgstr "Rinoceronte"
 
 #. Vehicle  Names  from animals 
 msgctxt "Bear"
 msgid "Bear"
-msgstr ""
+msgstr "Orso"
 
 #. Vehicle  Names  from animals 
 msgctxt "Coyote"
 msgid "Coyote"
-msgstr ""
+msgstr "Coyote"
 
 #. Vehicle  Names  from animals 
 msgctxt "Squirrel"
 msgid "Squirrel"
-msgstr ""
+msgstr "Scoiattolo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Fox"
 msgid "Fox"
-msgstr ""
+msgstr "Volpe"
 
 #. Vehicle  Names  from animals 
 msgctxt "Hyena"
 msgid "Hyena"
-msgstr ""
+msgstr "Iena"
 
 #. Vehicle  Names  from animals 
 msgctxt "Gorilla"
 msgid "Gorilla"
-msgstr ""
+msgstr "Gorilla"
 
 #. Vehicle  Names  from animals 
 msgctxt "Lizard"
 msgid "Lizard"
-msgstr ""
+msgstr "Lucertola"
 
 #. Vehicle  Names  from animals 
 msgctxt "Weasel"
 msgid "Weasel"
-msgstr ""
+msgstr "Donnola"
 
 #. Vehicle  Names  from animals 
 msgctxt "Wolf"
 msgid "Wolf"
-msgstr ""
+msgstr "Lupo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Tiger"
 msgid "Tiger"
-msgstr ""
+msgstr "Tigre"
 
 #. Vehicle  Names  from animals 
 msgctxt "Scorpion"
 msgid "Scorpion"
-msgstr ""
+msgstr "Scorpione"
 
 #. Vehicle  Names  from animals 
 msgctxt "Buffalo"
 msgid "Buffalo"
-msgstr ""
+msgstr "Bufalo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Gazelle"
 msgid "Gazelle"
-msgstr ""
+msgstr "Gazzella"
 
 #. Vehicle  Names  from animals 
 msgctxt "Lynx"
 msgid "Lynx"
-msgstr ""
+msgstr "Lince"
 
 #. Vehicle  Names  from animals 
 msgctxt "Jaguar"
 msgid "Jaguar"
-msgstr ""
+msgstr "Giaguaro"
 
 #. Vehicle  Names  from animals 
 msgctxt "Puma"
 msgid "Puma"
-msgstr ""
+msgstr "Puma"
 
 #. Vehicle  Names  from animals 
 msgctxt "Leopard"
 msgid "Leopard"
-msgstr ""
+msgstr "Leopardo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Panther"
 msgid "Panther"
-msgstr ""
+msgstr "Pantera"
 
 #. Vehicle  Names  from animals 
 msgctxt "Spider"
 msgid "Spider"
-msgstr ""
+msgstr "Ragno"
 
 #. Vehicle  Names  from animals 
 msgctxt "Hippo"
 msgid "Hippo"
-msgstr ""
+msgstr "Ippopotamo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Beetle"
 msgid "Beetle"
-msgstr ""
+msgstr "Scarafaggio"
 
 #. Vehicle  Names  from animals 
 msgctxt "Cricket"
@@ -1537,37 +1537,37 @@ msgstr ""
 #. Vehicle  Names  from animals 
 msgctxt "Swan"
 msgid "Swan"
-msgstr ""
+msgstr "Cigno"
 
 #. Vehicle  Names  from animals 
 msgctxt "Duck"
 msgid "Duck"
-msgstr ""
+msgstr "Anatra"
 
 #. Vehicle  Names  from animals 
 msgctxt "Hawk"
 msgid "Hawk"
-msgstr ""
+msgstr "Falco"
 
 #. Vehicle  Names  from animals 
 msgctxt "Rabbit"
 msgid "Rabbit"
-msgstr ""
+msgstr "Coniglio"
 
 #. Vehicle  Names  from animals 
 msgctxt "Python"
 msgid "Python"
-msgstr ""
+msgstr "Pitone"
 
 #. Vehicle  Names  from animals 
 msgctxt "Cobra"
 msgid "Cobra"
-msgstr ""
+msgstr "Cobra"
 
 #. Vehicle  Names  from animals 
 msgctxt "Viper"
 msgid "Viper"
-msgstr ""
+msgstr "Vipera"
 
 #. Vehicle  Names  from animals 
 msgctxt "Mamba"
@@ -1577,27 +1577,27 @@ msgstr ""
 #. Vehicle  Names  from animals 
 msgctxt "Eagle"
 msgid "Eagle"
-msgstr ""
+msgstr "Aquila"
 
 #. Vehicle  Names  from animals 
 msgctxt "Crow"
 msgid "Crow"
-msgstr ""
+msgstr "Corvo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Falcon"
 msgid "Falcon"
-msgstr ""
+msgstr "Falco"
 
 #. Vehicle  Names  from animals 
 msgctxt "Owl"
 msgid "Owl"
-msgstr ""
+msgstr "Gufo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Toucan"
 msgid "Toucan"
-msgstr ""
+msgstr "Tucano"
 
 #. Vehicle  Names  from animals 
 msgctxt "Jay"
@@ -1612,17 +1612,17 @@ msgstr ""
 #. Vehicle  Names  from animals 
 msgctxt "Emu"
 msgid "Emu"
-msgstr ""
+msgstr "Emu"
 
 #. Vehicle  Names  from animals 
 msgctxt "Ostrich"
 msgid "Ostrich"
-msgstr ""
+msgstr "Struzzo"
 
 #. Vehicle  Names  from animals 
 msgctxt "Sparrow"
 msgid "Sparrow"
-msgstr ""
+msgstr "Passero"
 
 #. Vehicle  Names  from animals 
 msgctxt "Swallow"
@@ -2041,17 +2041,17 @@ msgstr "GreciaBianca"
 #. Scenery names 
 msgctxt "SC_Toxic"
 msgid "Toxic"
-msgstr ""
+msgstr "Tossico"
 
 #. Scenery names 
 msgctxt "SC_Surreal"
 msgid "Surreal"
-msgstr ""
+msgstr "Surreale"
 
 #. Scenery names 
 msgctxt "SC_Alien"
 msgid "Alien"
-msgstr ""
+msgstr "Alieno"
 
 #. Scenery names 
 msgctxt "SC_Other"
@@ -2087,7 +2087,7 @@ msgstr ""
 #. Scenery names 
 msgctxt "SC_Marble"
 msgid "Marble"
-msgstr ""
+msgstr "Marmo"
 
 #. Scenery names 
 #, fuzzy
@@ -2100,7 +2100,7 @@ msgstr "Sterzare"
 #. Scenery names 
 msgctxt "SC_Anomaly"
 msgid "Anomaly"
-msgstr ""
+msgstr "Anomalia"
 
 #. Scenery names 
 msgctxt "SC_PostApo"
@@ -2165,12 +2165,12 @@ msgstr ""
 #: data/gui/MaterialEditor.layout:89 ..MaterialEditor.Main.Text :123:163
 msgctxt "P_Blue"
 msgid "Blue"
-msgstr ""
+msgstr "Blu"
 
 #. Vehicle Paint names 
 msgctxt "P_Cyan"
 msgid "Cyan"
-msgstr ""
+msgstr "Ciano"
 
 #. Vehicle Paint names 
 msgctxt "P_Teal"
@@ -2180,7 +2180,7 @@ msgstr ""
 #. Vehicle Paint names 
 msgctxt "P_Violet"
 msgid "Violet"
-msgstr ""
+msgstr "Violetto"
 
 #. Vehicle Paint names 
 msgctxt "P_Magenta"
@@ -2195,7 +2195,7 @@ msgstr ""
 #. Vehicle Paint names 
 msgctxt "P_Black"
 msgid "Black"
-msgstr ""
+msgstr "Nero"
 
 #. Vehicle Paint names 
 #, fuzzy
@@ -2219,17 +2219,17 @@ msgstr ""
 #. Vehicle Paint names 
 msgctxt "P_Ice"
 msgid "Ice"
-msgstr ""
+msgstr "Ghiaccio"
 
 #. Vehicle Paint names 
 msgctxt "P_Fire"
 msgid "Fire"
-msgstr ""
+msgstr "Fuoco"
 
 #. Vehicle Paint names 
 msgctxt "P_Rainbow"
 msgid "Rainbow"
-msgstr ""
+msgstr "Arcobaleno"
 
 #. Vehicle Paint names 
 #, fuzzy
