@@ -209,10 +209,13 @@
 	<Tag name="Scorpion">Скорпион</Tag>
 	<Tag name="Buffalo">Буйвол</Tag>
 	<Tag name="Gazelle">Газель</Tag>
+	<Tag name="Lynx">Lynx</Tag>
 	<Tag name="Jaguar">Ягуар</Tag>
 	<Tag name="Puma">Пума</Tag>
 	<Tag name="Leopard">Леопард</Tag>
 	<Tag name="Panther">Panther</Tag>
+	<Tag name="Spider">Spider</Tag>
+	<Tag name="Hippo">Hippo</Tag>
 	<Tag name="Beetle">Жук</Tag>
 	<Tag name="Cricket">Cricket</Tag>
 	<Tag name="Swan">Лебедь</Tag>
@@ -221,12 +224,15 @@
 	<Tag name="Rabbit">Кролик</Tag>
 	<Tag name="Python">Питон</Tag>
 	<Tag name="Cobra">Кобра</Tag>
+	<Tag name="Viper">Viper</Tag>
+	<Tag name="Mamba">Mamba</Tag>
 	<Tag name="Eagle">Орел</Tag>
 	<Tag name="Crow">Ворон</Tag>
 	<Tag name="Falcon">Сокол</Tag>
 	<Tag name="Owl">Сова</Tag>
 	<Tag name="Toucan">Toucan</Tag>
 	<Tag name="Jay">Jay</Tag>
+	<Tag name="Crane">Crane</Tag>
 	<Tag name="Emu">Emu</Tag>
 	<Tag name="Ostrich">Ostrich</Tag>
 	<Tag name="Sparrow">Воробей</Tag>
@@ -1189,6 +1195,7 @@
 	<Tag name="CarDesc_U8">Большой и тяжелый исследовательский автомобиль с приводом на 8 колес, близкий к автобусу. Отлично подходит для всей команды на всех планетах. Она быстрая, но очень длинная и не может делать петли, трубы или прыжки.</Tag>
 	<Tag name="CarDesc_MO">Огромный и тяжелый монстр-трак. Отлично справляется с рельефом и прыжками. Но из-за размеров у него возникают проблемы на всех узких участках, даже на мостах.</Tag>
 	<Tag name="CarDesc_UV">Универсальная машина с большими колёсами, снабжена 4 электродвигателями. Подходит для почти всех трасс, за исключением узких. Очень хорошая для исследования других планет. Но плохая аэродинамика и застревает в грязи.</Tag>
+	<Tag name="CarDesc_W6">Quite large, 6 wheeled vehicle. Originally for wildlife protection. Now fit for racing with powerful electric engines. It can also do stunts and explore other planets.</Tag>
 	<Tag name="CarDesc_FN">Другое хорошее авто для ралли, подходит для всех трасс. Не такой длинный и таким образом легче в управлении.</Tag>
 	<Tag name="CarDesc_S8">Хороший раллийный автомобиль, пригодный для езды по всем трассам, но более короткий и управляемый.</Tag>
 	<Tag name="CarDesc_ES">Лучшее авто для ралли в игре, великолепное, по опыту, управление на всех трассах. Хотя немного высокий.</Tag>
@@ -1201,8 +1208,8 @@
 	<Tag name="CarDesc_3B">Очень быстрый, футуристический гоночный автомобиль. Для управления используются 3 стабилизированные сферы. Не лучший вариант для мостов, грязи или труб.</Tag>
 	<Tag name="CarDesc_BE">Велосипед нормального размера. Легкий, быстрый и очень маневренный. Будучи маленьким, он не любит неровности рельефа.</Tag>
 	<Tag name="CarDesc_BV">Большой экстремальный мотоцикл с усовершенствованным электродвигателем. Чрезвычайно быстр и лёгок. Ещё очень хорош для исследования других планет. Не любит плохие приземления и удары.</Tag>
+	<Tag name="CarDesc_M6">Big, 6 wheeled exploration vehicle. Rather fast for its size and able to race.</Tag>
 	<Tag name="CarDesc_SX">Очень тюнингованный и мощный автомобиль. Пригоден для езды по всем трассам. Не лучший вариант на кочках. Может легко прокрутить колеса.</Tag>
-	<Tag name="CarDesc_PH">Еще один чрезвычайно мощный и быстрый автомобиль. Только для быстрых гладких трасс, из-за длины и низкой подвески.</Tag>
 	<Tag name="CarDesc_Y7">Экстремально быстрое авто. Не давите на газ слишком долго. Управляем только на быстрых, гладких трассах.</Tag>
 	<Tag name="CarDesc_YG">Чрезвычайно быстрый автомобиль. Не длинный и довольно проворный. Плох на ухабистой местности. Легко прокручивает колеса, даже на гравии.</Tag>
 	<Tag name="CarDesc_U6">Невероятно быстрая, 6 колес с усовершенствованным электрическим двигателем. Отлично подходит для гонок на всех планетах. Внимание: он может легко прокрутить колеса, у него только 1 передача. Кроме того, у него высокий центр масс, а это значит, что после неудачной посадки он закончит движение колесами вверх.</Tag>
@@ -1212,14 +1219,17 @@
 	<Tag name="CarDesc_V3">Большой и тяжелый космический корабль. Очень хорошее ускорение на старте и сильное торможение. Но не достигает высоких скоростей.</Tag>
 	<Tag name="CarDesc_O">Экспериментальная, совершенно стабильная, вращающаяся сфера. Использует движущую силу продвинутого космического аппарата для лёгкого передвижения в любом направлении. Очень быстрая, но очень пружинистая.</Tag>
 	<Tag name="CarDesc_O2">A faster and improved stabilized sphere. Big and heavy. Quicker and less bouncy.</Tag>
-	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds.</Tag>
+	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds and it may penetrate instead of hitting.</Tag>
 	<Tag name="CarDesc_Pipes">ПРИМЕЧАНИЕ: не для труб.</Tag>
+	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
 	<Tag name="CarDesc_H1">Медленное судно на воздушной подушке, оснащенное только одним пропеллером, обеспечивающим зависание и тягу. Низкая скорость. После поворота сильно заваливается набок. Требуется ускорение, чтобы перепрыгнуть. Весело ездить, но очень шумно и неэффективно. Добавлены тормоза.</Tag>
 	<Tag name="CarDesc_H2">Быстрое гоночное судно на воздушной подушке, оснащенное двумя пропеллерами и двигателями. Один для парящего движения, другой для тяги. Обычная скорость и все еще ходит из стороны в сторону, но меньше. Может нуждаться в ускорении, чтобы перепрыгнуть. Весело управлять и выполнять трюки. Добавлены тормоза.</Tag>
+	<Tag name="CarDesc_H3">Extremely fast hovercraft, powered by twin jet engines. Reverse and braking added. Smooth and fit for all tracks, except underwater. But still really loud.</Tag>
 	<Tag name="CarDesc_Hovercraft">Парит над водой, но его можно загнать под воду, если он лежит на боку.</Tag>
 	<Tag name="CarDesc_R1">Первый антигравитационный парящий автомобиль. Быстрый и довольно простой в управлении. Но несколько великоват и громоздок, больше ходит боком.</Tag>
 	<Tag name="CarDesc_R2">Антигравитационный парящий автомобиль. Маленький, быстрый, маневренный и простой в управлении. Для любых трасс и трюков.</Tag>
 	<Tag name="CarDesc_R3">Антигравитационный парящий автомобиль. Длинный, быстрый, легкий в управлении. Подходит для любых трасс и трюков.</Tag>
+	<Tag name="CarDesc_RY">Extremely fast hover bike. Small, narrow, arrow shaped. Unknown extraterrestrial origin. Extremely fast, but goes sideways more.</Tag>
 	<Tag name="CarDesc_HoverHandbrake">Ручной тормоз нажимается и дает возможность больше рулить.</Tag>
 	<Tag name="CarDesc_Q1">Первый рабочий прототип антигравитационного парящего дрона. Не очень быстрый.</Tag>
 	<Tag name="CarDesc_Q5">Second working antigravity drone, adapted from extraterrestrial origin. Rather sluggish and goes sideways. Also hard to see which way it is. Has only small red lights on top and bottom.</Tag>
@@ -1409,7 +1419,8 @@
 	<Tag name="LANG_nl_NL">Nederlands (nl)</Tag>
 	<Tag name="LANG_hu_HU">Magyar (hu)</Tag>
 	<Tag name="LANG_ja">日本語 (ja)</Tag>
-	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
+	<Tag name="CarDesc_S4">Very good rally car. Drivable on all tracks.</Tag>
+	<Tag name="CarDesc_NG">Very powerful car with tuned engine. Drivable on all tracks.</Tag>
 	<Tag name="GameVersion">3.4</Tag>
 	<Tag name="PageURL">https://cryham.org/stuntrally/</Tag>
 

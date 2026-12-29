@@ -209,10 +209,13 @@
 	<Tag name="Scorpion">Skorpion</Tag>
 	<Tag name="Buffalo">Bawół</Tag>
 	<Tag name="Gazelle">Gazela</Tag>
+	<Tag name="Lynx">Ryś</Tag>
 	<Tag name="Jaguar">Jaguar</Tag>
 	<Tag name="Puma">Puma</Tag>
 	<Tag name="Leopard">Lampart</Tag>
 	<Tag name="Panther">Pantera</Tag>
+	<Tag name="Spider">Pająk</Tag>
+	<Tag name="Hippo">Hipopotam</Tag>
 	<Tag name="Beetle">Chrząszcz</Tag>
 	<Tag name="Cricket">Świerszcz</Tag>
 	<Tag name="Swan">Łabędź</Tag>
@@ -221,12 +224,15 @@
 	<Tag name="Rabbit">Królik</Tag>
 	<Tag name="Python">Pyton</Tag>
 	<Tag name="Cobra">Kobra</Tag>
+	<Tag name="Viper">Żmija</Tag>
+	<Tag name="Mamba">Mamba</Tag>
 	<Tag name="Eagle">Orzeł</Tag>
 	<Tag name="Crow">Kruk</Tag>
 	<Tag name="Falcon">Sokół</Tag>
 	<Tag name="Owl">Sowa</Tag>
 	<Tag name="Toucan">Tukan</Tag>
 	<Tag name="Jay">Sójka</Tag>
+	<Tag name="Crane">Żuraw</Tag>
 	<Tag name="Emu">Emu</Tag>
 	<Tag name="Ostrich">Struś</Tag>
 	<Tag name="Sparrow">Wróbel</Tag>
@@ -1189,6 +1195,7 @@
 	<Tag name="CarDesc_U8">Wielki i ciężki pojazd do eksploracji z napędem na 8 kół, bliski autobusu. Świetny na wszystkich planetach dla całej grupy. Jest szybki ale bardzo długi i nie nadaje się do wyczynów jak pętle, rury i skoki.</Tag>
 	<Tag name="CarDesc_MO">Wielki i ciężki monster truck. Radzi sobie bardzo dobrze z terenem i skokami. Ale przez rozmiar, ma problemy wszędzie gdzie ciasno, nawet na mostach.</Tag>
 	<Tag name="CarDesc_UV">Ten pojazd użytkowy z wielkimi kołami, napędzają 4 silniki elektryczne. Dobry na większość tras gdy nie jest wąsko. Świetny do zwiedzania innych planet. Ale ma złą aerodynamikę i utyka w błocie.</Tag>
+	<Tag name="CarDesc_W6">Quite large, 6 wheeled vehicle. Originally for wildlife protection. Now fit for racing with powerful electric engines. It can also do stunts and explore other planets.</Tag>
 	<Tag name="CarDesc_FN">Kolejne dobre auto rajdowe, na wszystkie trasy. Nie jest długie i przez to bardziej sterowne.</Tag>
 	<Tag name="CarDesc_S8">Dobre auto rajdowe, na wszystkie trasy. Krótsze i przez to bardziej sterowne.</Tag>
 	<Tag name="CarDesc_ES">Najlepsze auto rajdowe w grze, świetnie się prowadzi na wszystkich trasach. Jednak trochę wysokie.</Tag>
@@ -1201,8 +1208,8 @@
 	<Tag name="CarDesc_3B">Bardzo szybki, futurystyczny pojazd wyśligowy. Napęd składa się z 3 stabilizowanych sfer. Nie najlepszy do mostów, błota i rur.</Tag>
 	<Tag name="CarDesc_BE">Motor normalnej wielkości. Lekki, szybki i zwinny. Jest mały i stąd nie lubi wybojów terenu.</Tag>
 	<Tag name="CarDesc_BV">Wielki motor z zaawansowanym silnikiem elektrycznym. Ekstremalnie szybki i lekki. Również świetny do zwiedzania innych planet. Nie daje rady złym lądowaniom po skoku ani wybojom.</Tag>
+	<Tag name="CarDesc_M6">Big, 6 wheeled exploration vehicle. Rather fast for its size and able to race.</Tag>
 	<Tag name="CarDesc_SX">Bardzo dostosowany i mocny samochód. Może jeździć na wszystkich trasach. Nie najlepszy na wyboje. Może łatwo kręcić kołami w miejscu.</Tag>
-	<Tag name="CarDesc_PH">Kolejny ekstremalnie mocny i szybki samochód. Tylko do płaskich, gładkich tras, z powodu długości i niskiego zawieszenia.</Tag>
 	<Tag name="CarDesc_Y7">Ekstremalnie szybkie auto. Nie trzymaj gazu za długo. Jeździ dobrze tylko po szybkich, gładkich trasach.</Tag>
 	<Tag name="CarDesc_YG">Ekstremalnie szybki samochód. Nie długi i dość zwrotny. Zły na wybojach. Może kręcić kołami w miejscu łatwo, nawet na szutrze.</Tag>
 	<Tag name="CarDesc_U6">Niesamowicie szybki, sześcio kołowy pojazd z zaawansowanym silnikiem elektrycznym. Świetny do wyścigów na wszystkich planetach. Uwaga: łatwo kręci kołami w miejscu, ma tylko 1 bieg. Ma również wysoki środek ciężkości i może skończyć kołami do góry, po złych skokach.</Tag>
@@ -1212,14 +1219,17 @@
 	<Tag name="CarDesc_V3">Duży i ciężki statek. Bardzo dobre przyśpieszenie na początku i mocne hamowanie. Ale nie osiąga dużych prędkości.</Tag>
 	<Tag name="CarDesc_O">Eksperymentalna, idealnie stabilizowana, obracająca się sfera. Używa zaawansowanych napędów ze statków kosmicznych by łatwo poruszać się w dowolnym kierunku. Bardzo szybka ale bardzo skoczna.</Tag>
 	<Tag name="CarDesc_O2">Szybsza i ulepszona stabilizowana sfera. Duża i ciężka. Szybsza i mniej sprężysta.</Tag>
-	<Tag name="CarDesc_O3">Ekstremalnie szybka, gęsta, mała sfera. Dalej staje się sprężysta przy najwyższych prędkościach.</Tag>
+	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds and it may penetrate instead of hitting.</Tag>
 	<Tag name="CarDesc_Pipes">UWAGA: Obecnie niemożliwe do użycia w rurach.</Tag>
+	<Tag name="CarDesc_FlipUpDn">Kontrole przechylenia przyśpieszają w górę i dół.</Tag>
 	<Tag name="CarDesc_H1">Powolny poduszkowiec, napędzany tylko jednym śmigłem do zawisu i ciągu. Mniejsza prędkość. Znacznie idzie na bok po skręceniu. Wymaga dopalacza, aby przeskoczyć. Zabawny w prowadzeniu, ale bardzo głośny i nieefektywny. Dodano hamulce.</Tag>
 	<Tag name="CarDesc_H2">Szybki poduszkowiec wyścigowy, napędzany tylko dwoma śmigłami i silnikami. Jednym do zawisu i osobnym do ciągu. Normalna prędkość i mniej idzie na bok po skręceniu. Może wymagać dopalacza aby przeskoczyć. Zabawny w prowadzeniu i do wyczynów. Dodano hamulce.</Tag>
+	<Tag name="CarDesc_H3">Extremely fast hovercraft, powered by twin jet engines. Reverse and braking added. Smooth and fit for all tracks, except underwater. But still really loud.</Tag>
 	<Tag name="CarDesc_Hovercraft">Unosi się nad wodą, ale można go zmusić pod wodę, gdy jest bokiem.</Tag>
 	<Tag name="CarDesc_R1">Pierwsze antygrawitacyjne unoszące się auto. Szybkie i raczej łatwe w prowadzeniu. Ale trochę duże i masywne, leci więcej bokiem.</Tag>
 	<Tag name="CarDesc_R2">Antygrawitacyjne unoszące się auto. Małe, szybkie, zwrotne i łatwe w prowadzeniu. Na wszystkie trasy i wyczyny.</Tag>
 	<Tag name="CarDesc_R3">Antygrawitacyjne unoszące się auto. Długie, szybkie i łatwe w prowadzeniu. Nadaje się na wszystkie trasy i wyczyny.</Tag>
+	<Tag name="CarDesc_RY">Extremely fast hover bike. Small, narrow, arrow shaped. Unknown extraterrestrial origin. Extremely fast, but goes sideways more.</Tag>
 	<Tag name="CarDesc_HoverHandbrake">Ręczny pcha w dół i steruje szybciej.</Tag>
 	<Tag name="CarDesc_Q1">Pierwszy działający prototyp antygrawitacyjnego drona. Niezbyt szybki.</Tag>
 	<Tag name="CarDesc_Q5">Druga działająca drona antygrawitacyjna, zaadoptowana ze źródła pozaziemskiego. Raczej powolna i idzie bokiem. Trudno zobaczyć którą stroną jest. Ma tylko małe czerwone światełka na górze i dole.</Tag>
@@ -1409,7 +1419,8 @@
 	<Tag name="LANG_nl_NL">Nederlands (nl)</Tag>
 	<Tag name="LANG_hu_HU">Magyar (hu)</Tag>
 	<Tag name="LANG_ja">日本語 (ja)</Tag>
-	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
+	<Tag name="CarDesc_S4">Very good rally car. Drivable on all tracks.</Tag>
+	<Tag name="CarDesc_NG">Very powerful car with tuned engine. Drivable on all tracks.</Tag>
 	<Tag name="GameVersion">3.4</Tag>
 	<Tag name="PageURL">https://cryham.org/stuntrally/</Tag>
 

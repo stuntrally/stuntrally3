@@ -209,10 +209,13 @@
 	<Tag name="Scorpion">スコーピオン</Tag>
 	<Tag name="Buffalo">バッファロー</Tag>
 	<Tag name="Gazelle">ガゼル</Tag>
+	<Tag name="Lynx">Lynx</Tag>
 	<Tag name="Jaguar">ジャガー</Tag>
 	<Tag name="Puma">プーマ</Tag>
 	<Tag name="Leopard">ヒョウ</Tag>
 	<Tag name="Panther">Panther</Tag>
+	<Tag name="Spider">Spider</Tag>
+	<Tag name="Hippo">Hippo</Tag>
 	<Tag name="Beetle">甲虫</Tag>
 	<Tag name="Cricket">Cricket</Tag>
 	<Tag name="Swan">白鳥</Tag>
@@ -221,12 +224,15 @@
 	<Tag name="Rabbit">ラビット</Tag>
 	<Tag name="Python">パイソン</Tag>
 	<Tag name="Cobra">コブラ</Tag>
+	<Tag name="Viper">Viper</Tag>
+	<Tag name="Mamba">Mamba</Tag>
 	<Tag name="Eagle">イーグル</Tag>
 	<Tag name="Crow">カラス</Tag>
 	<Tag name="Falcon">ファルコン</Tag>
 	<Tag name="Owl">フクロウ</Tag>
 	<Tag name="Toucan">Toucan</Tag>
 	<Tag name="Jay">Jay</Tag>
+	<Tag name="Crane">Crane</Tag>
 	<Tag name="Emu">Emu</Tag>
 	<Tag name="Ostrich">Ostrich</Tag>
 	<Tag name="Sparrow">スズメ</Tag>
@@ -1189,6 +1195,7 @@
 	<Tag name="CarDesc_U8">Big and heavy exploration vehicle with 8 wheel drive, close to a bus. Great on all planets for whole team. It is fast but very long and can't do loops, pipes or jumps.</Tag>
 	<Tag name="CarDesc_MO">Huge and heavy monster truck. Does terrain and jumps very well. But due to size, it has problems in everything narrow, even bridges.</Tag>
 	<Tag name="CarDesc_UV">This big wheeled utility vehicle is powered by 4 electic engines. Suited for nearly all tracks, except when narrow. Great for exploring other planets. But has bad aerodynamics and gets stuck in mud.</Tag>
+	<Tag name="CarDesc_W6">Quite large, 6 wheeled vehicle. Originally for wildlife protection. Now fit for racing with powerful electric engines. It can also do stunts and explore other planets.</Tag>
 	<Tag name="CarDesc_FN">Another good rally car, suited for all tracks. Is not that long and thus easier to steer.</Tag>
 	<Tag name="CarDesc_S8">Good rally car, drivable on all tracks, but shorter and more steerable.</Tag>
 	<Tag name="CarDesc_ES">Best rally car in game, great driving experience on all tracks. A bit high though.</Tag>
@@ -1201,8 +1208,8 @@
 	<Tag name="CarDesc_3B">Very fast, futuristic racing vehicle. Uses 3 stabilized spheres to drive. Not the best for bridges, mud or pipes.</Tag>
 	<Tag name="CarDesc_BE">Normal size bike. Light, fast and very agile. Being small it does not like terrain bumps.</Tag>
 	<Tag name="CarDesc_BV">Big extreme bike with advanced electric engine. Extremely fast and light. Also great for exploring other planets. Doesn't handle bad jump landings and bumps.</Tag>
+	<Tag name="CarDesc_M6">Big, 6 wheeled exploration vehicle. Rather fast for its size and able to race.</Tag>
 	<Tag name="CarDesc_SX">Very tuned and powerful car. Drivable on all tracks. Not best on bumps. Can spin wheels easily.</Tag>
-	<Tag name="CarDesc_PH">Another extremely powerful and fast car. Only for fast smooth tracks, due to length and low suspension.</Tag>
 	<Tag name="CarDesc_Y7">Extremely fast car. Don't press throttle for too long. Drivable only on fast smooth tracks.</Tag>
 	<Tag name="CarDesc_YG">Extremely fast car. Not long and quite agile. Bad on bumpy terrain. Can spin wheels easily, even on gravel.</Tag>
 	<Tag name="CarDesc_U6">Incredibly fast, 6 wheels driving with advanced electric engine. Great for racing on all planets. Caution: it can spin wheels easily, it has 1 gear only. It also has high center of mass, meaning it will end with wheels up, after bad landings.</Tag>
@@ -1212,14 +1219,17 @@
 	<Tag name="CarDesc_V3">A big and heavy spaceship. Very good acceleration at start and strong braking. But doesn't reach high speeds.</Tag>
 	<Tag name="CarDesc_O">An experimental, perfectly stabilized, rotating sphere. Uses advanced spacecraft propulsion to easily move in any direction. Very fast but very bouncy.</Tag>
 	<Tag name="CarDesc_O2">A faster and improved stabilized sphere. Big and heavy. Quicker and less bouncy.</Tag>
-	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds.</Tag>
+	<Tag name="CarDesc_O3">Extremely fast, dense, small sphere. Still becomes bouncy at highest speeds and it may penetrate instead of hitting.</Tag>
 	<Tag name="CarDesc_Pipes">NOTE: Currently impossible to use in pipes.</Tag>
+	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
 	<Tag name="CarDesc_H1">Slow hovercraft, powered with only one propeller for hovering and thrust. Slower speed. Goes sideways much after turning. Needs boost to jump over. Fun to drive but very loud and inefficient. Brakes added.</Tag>
 	<Tag name="CarDesc_H2">Fast racing hovercraft, powered with two propellers and engines. One for hovering and separate for thrust. Normal speed and still goes sideways but less. May need boost to jump over. Fun to drive and do stunts. Brakes added.</Tag>
+	<Tag name="CarDesc_H3">Extremely fast hovercraft, powered by twin jet engines. Reverse and braking added. Smooth and fit for all tracks, except underwater. But still really loud.</Tag>
 	<Tag name="CarDesc_Hovercraft">Does hover over water, but can be forced under if on side.</Tag>
 	<Tag name="CarDesc_R1">First antigravity hovering car. Fast and rather easy to drive. But somewhat big and bulky, goes more sideways.</Tag>
 	<Tag name="CarDesc_R2">Antigravity hovering car. Small, fast, agile and easy to drive. For all tracks and stunts.</Tag>
 	<Tag name="CarDesc_R3">Antigravity hovering car. Long, fast, easy to drive. Suited for all tracks and stunts.</Tag>
+	<Tag name="CarDesc_RY">Extremely fast hover bike. Small, narrow, arrow shaped. Unknown extraterrestrial origin. Extremely fast, but goes sideways more.</Tag>
 	<Tag name="CarDesc_HoverHandbrake">Handbrake pushes down and lets steer more.</Tag>
 	<Tag name="CarDesc_Q1">First working prototype of antigravity hovering drone. Not very fast.</Tag>
 	<Tag name="CarDesc_Q5">Second working antigravity drone, adapted from extraterrestrial origin. Rather sluggish and goes sideways. Also hard to see which way it is. Has only small red lights on top and bottom.</Tag>
@@ -1409,7 +1419,8 @@
 	<Tag name="LANG_nl_NL">Nederlands (nl)</Tag>
 	<Tag name="LANG_hu_HU">Magyar (hu)</Tag>
 	<Tag name="LANG_ja">日本語 (ja)</Tag>
-	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
+	<Tag name="CarDesc_S4">Very good rally car. Drivable on all tracks.</Tag>
+	<Tag name="CarDesc_NG">Very powerful car with tuned engine. Drivable on all tracks.</Tag>
 	<Tag name="GameVersion">3.4</Tag>
 	<Tag name="PageURL">https://cryham.org/stuntrally/</Tag>
 
