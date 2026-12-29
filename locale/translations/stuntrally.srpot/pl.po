@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-28 20:07+0100\n"
-"PO-Revision-Date: 2026-12-25 15:51+0000\n"
+"PO-Revision-Date: 2026-12-29 21:52+0000\n"
 "Last-Translator: Crystal Hammer <cryham@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/stunt-rally-3/"
 "stunt-rally-3/pl/>\n"
@@ -1502,7 +1502,7 @@ msgstr "Gazela"
 #. Vehicle  Names  from animals 
 msgctxt "Lynx"
 msgid "Lynx"
-msgstr ""
+msgstr "Ryś"
 
 #. Vehicle  Names  from animals 
 msgctxt "Jaguar"
@@ -1527,12 +1527,12 @@ msgstr "Pantera"
 #. Vehicle  Names  from animals 
 msgctxt "Spider"
 msgid "Spider"
-msgstr ""
+msgstr "Pająk"
 
 #. Vehicle  Names  from animals 
 msgctxt "Hippo"
 msgid "Hippo"
-msgstr ""
+msgstr "Hipopotam"
 
 #. Vehicle  Names  from animals 
 msgctxt "Beetle"
@@ -1577,12 +1577,12 @@ msgstr "Kobra"
 #. Vehicle  Names  from animals 
 msgctxt "Viper"
 msgid "Viper"
-msgstr ""
+msgstr "Żmija"
 
 #. Vehicle  Names  from animals 
 msgctxt "Mamba"
 msgid "Mamba"
-msgstr ""
+msgstr "Mamba"
 
 #. Vehicle  Names  from animals 
 msgctxt "Eagle"
@@ -1617,7 +1617,7 @@ msgstr "Sójka"
 #. Vehicle  Names  from animals 
 msgctxt "Crane"
 msgid "Crane"
-msgstr ""
+msgstr "Żuraw"
 
 #. Vehicle  Names  from animals 
 msgctxt "Emu"
@@ -8299,7 +8299,7 @@ msgstr "UWAGA: Obecnie niemożliwe do użycia w rurach."
 #: src/game/Gui_UtilCar.cpp:256
 msgctxt "CarDesc_FlipUpDn"
 msgid "Flip controls accelerate up and down."
-msgstr ""
+msgstr "Kontrole przechylenia przyśpieszają w górę i dół."
 
 #. Game Vehicle descriptions 
 msgctxt "CarDesc_H1"
