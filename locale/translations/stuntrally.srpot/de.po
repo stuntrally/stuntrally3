@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: Stunt Rally\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-28 20:07+0100\n"
-"PO-Revision-Date: 2026-12-25 15:51+0000\n"
+"PO-Revision-Date: 2026-12-29 21:51+0000\n"
 "Last-Translator: Crystal Hammer <cryham@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/stunt-rally-3/"
 "stunt-rally-3/de/>\n"
@@ -1495,7 +1495,7 @@ msgstr "Gazelle"
 #. Vehicle  Names  from animals 
 msgctxt "Lynx"
 msgid "Lynx"
-msgstr ""
+msgstr "Luchs"
 
 #. Vehicle  Names  from animals 
 msgctxt "Jaguar"
@@ -1520,12 +1520,12 @@ msgstr "Panther"
 #. Vehicle  Names  from animals 
 msgctxt "Spider"
 msgid "Spider"
-msgstr ""
+msgstr "Spinne"
 
 #. Vehicle  Names  from animals 
 msgctxt "Hippo"
 msgid "Hippo"
-msgstr ""
+msgstr "Nilpferd"
 
 #. Vehicle  Names  from animals 
 msgctxt "Beetle"
@@ -1535,7 +1535,7 @@ msgstr "Käfer"
 #. Vehicle  Names  from animals 
 msgctxt "Cricket"
 msgid "Cricket"
-msgstr ""
+msgstr "Heimchen"
 
 #. Vehicle  Names  from animals 
 msgctxt "Swan"
@@ -1610,7 +1610,7 @@ msgstr "Häher"
 #. Vehicle  Names  from animals 
 msgctxt "Crane"
 msgid "Crane"
-msgstr ""
+msgstr "Kranich"
 
 #. Vehicle  Names  from animals 
 msgctxt "Emu"
@@ -1630,7 +1630,7 @@ msgstr "Sperling"
 #. Vehicle  Names  from animals 
 msgctxt "Swallow"
 msgid "Swallow"
-msgstr ""
+msgstr "Schwalbe"
 
 #. Editor  status 
 #: src/editor/App_SceneInitEd.cpp:290
