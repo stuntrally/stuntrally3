@@ -6,7 +6,7 @@ WIP means work in progress, unfinished, still being developed.
 
 - **29 New tracks**
 - 12 New **vehicles** (marked very fast with ^)
-  - 2 Car: [NG](../data/cars/_previews/NG.jpg), [LF](../data/cars/_previews/LF.jpg)
+  - 2 Cars: [NG](../data/cars/_previews/NG.jpg), [LF](../data/cars/_previews/LF.jpg)
   - 3 6-Wheeled: [U7](../data/cars/_previews/U7.jpg) Cricket^, [M6](../data/cars/_previews/M6.jpg) Spider, [W6](../data/cars/_previews/W6.jpg) Hippo  
   - 3 Drones: [Q2](../data/cars/_previews/Q2.jpg) Sparrow^, [Q4](../data/cars/_previews/Q4.jpg) Jay, [Q5](../data/cars/_previews/Q5.jpg) Toucan, 2 Spheres: [O2](../data/cars/_previews/O2.jpg) Ostrich, [O3](../data/cars/_previews/O3.jpg) Emu^
   - 1 Hovercraft: [H3](../data/cars/_previews/H3.jpg) Viper^, 1 Hoverbike: [RY](../data/cars/_previews/RY.jpg) Crane^

@@ -12,10 +12,6 @@ Priorities:  ! high, ^ normal
 
 ### gravel
 
-- ! [WIP] NG, https://sketchfab.com/3d-models/nissan-gt-6efe436ad3144dcf8a280daf2965c28d  
-or https://sketchfab.com/3d-models/custom-2017-nissan-gtr-a79151120b524854a958ce46a3b064a8
-or https://blendswap.com/blend/17732
-
 - ! [WIP] S4, https://sketchfab.com/3d-models/subaru-impreza-wrx-sti-2004-custom-08296bc950364621b6174a3078bb19e0  
 not https://sketchfab.com/3d-models/generic-toyama-xr-sedan-a161542c38ac44fca3b1c283f6d986bb
 

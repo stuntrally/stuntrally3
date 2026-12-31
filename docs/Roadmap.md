@@ -16,7 +16,7 @@ add fields
 fields how to video  
 teleport set sphere dir!  
 
-easy sim .car for new veh LF,U7, O2,3, Q2,4,5, RY
+easy sim .car for new veh NG,LF, RY,U7,H3, M6,W6, O2,3, Q2,4,5
 set cars.xml time factors for new veh
 
 
