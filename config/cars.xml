@@ -54,9 +54,9 @@
 <c id="M6"  o="6" m="Spider"       v="3.4" r="3" w="4" d="5" s="5.2"  y="2055" t="ExtremeFast" b="0" j="0" l="0" p="0" u="0"  e="1.09" n="1.16"  a="w82yuu" />
 
 
-<!-- <c id="S4"  o="4" m="Lynx"         v="3.4" r="5" w="3" d="3" s="5.3"  y="2017" t="GravelFast"  b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.05"  a="MAC ULT ARTS" /> -->
+<!-- <c id="S4"  o="4" m="Lynx"         v="3.4" r="5" w="3" d="3" s="5.25" y="2017" t="GravelFast"  b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.05"  a="MAC ULT ARTS" /> -->
 <c id="SX"  o="4" m="Jaguar"       v="2.0" r="5" w="3" d="3" s="5.3"  y="2017" t="GravelFast"  b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.05"  a="Socksthecat" />
-<!-- <c id="NG"  o="4" m="Panther"      v="2.0" r="5" w="3" d="3" s="5.4"  y="2017" t="GravelFast"  b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.05"  a="hartwelkisaka" /> -->
+<c id="NG"  o="4" m="Panther"      v="2.0" r="5" w="3" d="3" s="5.4"  y="2017" t="GravelFast"  b="1" j="0" l="0" p="0" u="0"  e="1.02" n="1.05"  a="hartwelkisaka" />
 <c id="LF"  o="4" m="Tiger"        v="3.4" r="4" w="3" d="4" s="5.5"  y="2015" t="Asphalt"     b="1" j="1" l="1" p="1" u="0"  e="0.97" n="1.03"  a="MasterLife" />
 
 <c id="YG"  o="4" m="Puma"         v="2.6" r="4" w="3" d="4" s="6.1"  y="2012" t="Asphalt"     b="2" j="1" l="1" p="0" u="0"  e="1.06" n="1.05"  a="ollitei" />
@@ -93,7 +93,7 @@
 	<!--  e and n - are the vehicle time multipliers for simultation modes - easy and normal   // todo...^
 		Less means bigger track time (more points, easier to qualify).
 		Track time is divided by this factor for a vehicle.
-		This way each vehicle can be 1st on a track despite different engine power.
+		This way each vehicle can be 1st on a track despite different engine power.  // todo: make own times for fastest hover,drones?
 		Made on For4-OSquare: drive a vehicle perfectly (no boost, no going off road)
 		then adjust it to have 1st place and about 12 points, spaceships 20. -->
 </cars>

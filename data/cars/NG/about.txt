@@ -1,0 +1,8 @@
+
+Author: hartwelkisaka
+License: CC-BY 4.0
+https://sketchfab.com/3d-models/nissan-gt-6efe436ad3144dcf8a280daf2965c28d
+
+Sort & merge parts, UV unwrap, AO bake,
+import, fixes and car settings by CryHam
+wheel textures from SX
