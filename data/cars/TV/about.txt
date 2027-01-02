@@ -1,0 +1,6 @@
+
+Authors: sam146
+License: CC-BY 4.0
+https://sketchfab.com/3d-models/batman-v-superman-batmobile-abea4cdb296f4fafab03a404e515c109
+
+Merge, unwrap, materials and settings by CryHam

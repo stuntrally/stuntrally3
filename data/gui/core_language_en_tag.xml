@@ -352,6 +352,7 @@
 	<Tag name="Cobra">Cobra</Tag>
 	<Tag name="Viper">Viper</Tag>
 	<Tag name="Mamba">Mamba</Tag>
+	<Tag name="Iguana">Iguana</Tag>
 
 	<Tag name="Eagle">Eagle</Tag>
 	<Tag name="Crow">Crow</Tag>
@@ -1792,17 +1793,21 @@
 	<Tag name="CarDesc_W6">Quite large, 6 wheeled vehicle. Originally for wildlife protection. Now fit for racing with powerful electric engines. It can also do stunts and explore other planets.</Tag>
 
 	<Tag name="CarDesc_SZ">Fastest car meant for gravel. Light and with a powerful engine. Has great aerodynamics and steerability.</Tag>
+	<Tag name="CarDesc_H1">Slow hovercraft, powered with only one propeller for hovering and thrust. Slower speed. Goes sideways much after turning. Needs boost to jump over. Fun to drive but very loud and inefficient. Brakes added.</Tag>
 	<Tag name="CarDesc_XZ">Very powerful engine fitted car, drivable on most tracks. Not best on bumps because of short and stiff suspension. So much torque also causes more wheels spin.</Tag>
-	<Tag name="CarDesc_LF">Quite powerful car. But long and has extremely low suspension, so it's not for stunts.</Tag>
 
 	<Tag name="CarDesc_3B">Very fast, futuristic racing vehicle. Uses 3 stabilized spheres to drive. Not the best for bridges, mud or pipes.</Tag>
-	<Tag name="CarDesc_BE">Normal size bike. Light, fast and very agile. Being small it does not like terrain bumps.</Tag>
 	<Tag name="CarDesc_BV">Big extreme bike with advanced electric engine. Extremely fast and light. Also great for exploring other planets. Doesn't handle bad jump landings and bumps.</Tag>
+	<Tag name="CarDesc_BE">Normal size bike. Light, fast and very agile. Being small it does not like terrain bumps.</Tag>
 	<Tag name="CarDesc_M6">Big, 6 wheeled exploration vehicle. Rather fast for its size and able to race.</Tag>
 
 	<Tag name="CarDesc_S4">Very good rally car. Drivable on all tracks.</Tag>
-	<Tag name="CarDesc_NG">Very powerful car with tuned engine. Drivable on all tracks.</Tag>
 	<Tag name="CarDesc_SX">Very tuned and powerful car. Drivable on all tracks. Not best on bumps. Can spin wheels easily.</Tag>
+	<Tag name="CarDesc_NG">Very powerful car with tuned engine. Drivable on all tracks.</Tag>
+	<Tag name="CarDesc_LF">Quite powerful car. But long and has extremely low suspension, so it's not for stunts.</Tag>
+
+	<Tag name="CarDesc_TV">Extreme vehicle reaching extreme speed. Has bigger wheels and very low chasis. Not best for jumps because of short suspension.</Tag>
+	<Tag name="CarDesc_H2">Fast racing hovercraft, powered with two propellers and engines. One for hovering and separate for thrust. Normal speed and still goes sideways but less. May need boost to jump over. Fun to drive and do stunts. Brakes added.</Tag>
 
 	<Tag name="CarDesc_Y7">Extremely fast car. Don't press throttle for too long. Drivable only on fast smooth tracks.</Tag>
 	<Tag name="CarDesc_YG">Extremely fast car. Not long and quite agile. Bad on bumpy terrain. Can spin wheels easily, even on gravel.</Tag>
@@ -1820,8 +1825,6 @@
 	<Tag name="CarDesc_Pipes">NOTE: Currently impossible to use in pipes.</Tag>
 	<Tag name="CarDesc_FlipUpDn">Flip controls accelerate up and down.</Tag>
 
-	<Tag name="CarDesc_H1">Slow hovercraft, powered with only one propeller for hovering and thrust. Slower speed. Goes sideways much after turning. Needs boost to jump over. Fun to drive but very loud and inefficient. Brakes added.</Tag>
-	<Tag name="CarDesc_H2">Fast racing hovercraft, powered with two propellers and engines. One for hovering and separate for thrust. Normal speed and still goes sideways but less. May need boost to jump over. Fun to drive and do stunts. Brakes added.</Tag>
 	<Tag name="CarDesc_H3">Extremely fast hovercraft, powered by twin jet engines. Reverse and braking added. Smooth and fit for all tracks, except underwater. But still really loud.</Tag>
 	<Tag name="CarDesc_Hovercraft">Does hover over water, but can be forced under if on side.</Tag>
 

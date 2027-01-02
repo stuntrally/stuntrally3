@@ -17,7 +17,7 @@ Link to calculate [date difference](https://www.timeanddate.com/date/durationres
 
 |Version  | Date   |Days| MB  |g|e |Tracks |new  | ren |del| Scn  | New Sceneries                                    |Vehicles|new  | New Vehicles               | major Changes            |
 |---------|--------|----|-----|-|--|-------|-----|-----|---|------|--------------------------------------------------|--------|-----|----------------------------|--------------------------|
-|**3.4**  |--.--'27|>727|2850?| |  |**261**|`+29`|     |   |  40  |                                                  | **45** |`+12`| NG,LF, U7,M6,W6,           | `Fields`🎆, Ambient🔊    |
+|**3.4**  |--.--'27|>727|2860?| |  |**261**|`+29`|     |   |  40  |                                                  | **46** |`+13`| NG,LF, TV, U7,M6,W6,       | `Fields`🎆, Ambient🔊    |
 |         |        |    |     | |  |       |     |     |   |      |                                                  |        |     | H3,RY, Q2,Q4,Q5, O2,O3     |                          |
 |**3.3**  |29.12'24| 97 |2668 |2|  |**232**|  +3 |     |   |  40  |                                                  |   33   |     |                            | Effects, SSAO, Sounds🔊  |
 |**3.2**  |23.09'24| 151|2552 | |  |  229  |     |`129`|   |**40**| rem DesertMud                                    |   33   |     |                            | `Vegetation`🌳🪴🍄, Collection💎   |
